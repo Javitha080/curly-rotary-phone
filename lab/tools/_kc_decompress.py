@@ -1,0 +1,10 @@
+import lzfse, pathlib
+src = pathlib.Path('lab/pulled/kernelcache.release.iphone13')
+data = src.read_bytes()
+idx = data.find(b'bvx2')
+print('size', len(data), 'bvx2 at', idx)
+out = lzfse.decompress(data[idx:])
+print('decompressed', len(out), 'head', out[:16].hex())
+dst = pathlib.Path('lab/pulled/kernelcache.24B156.bin')
+dst.write_bytes(out)
+print('wrote', dst, dst.stat().st_size)

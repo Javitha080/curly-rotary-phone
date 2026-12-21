@@ -1,0 +1,47 @@
+# === Secrets / device-identifying - NEVER publish ===
+# FCS key is supplied to CI as the FCS_KEY_PEM secret, never committed.
+analysis/fcs_key.pem
+lab/device-info.json
+lab/logs/
+lab/snapshots/
+lab/pulled/factory-activation-info-*
+*.shsh2
+*.shsh
+.playwright-mcp/
+session-*.md
+iPhone13,2_*.plist
+*_iPhone.log
+
+# === Oversized artifacts — GitHub hard-blocks files >100 MB ===
+analysis/OS_141-10105-224.dmg
+analysis/smoke.dmg
+analysis/update_ramdisk.bin
+analysis/restore_ramdisk.bin
+analysis/mtree_decoded.bin
+lab/pulled/141-10399-248.dmg
+lab/pulled/ramdisk/
+
+# === Extracted Apple content: not shipped wholesale ===
+# These trees are regenerable from the IPSW with scripts/apfs_walk.py --extract
+# (FINDINGS.md §line 329).  The subset the research actually cites stays
+# tracked on purpose — gitignore does not untrack what is already tracked, so
+# the 227 cited files below remain in the repo while the other ~1,692 stop
+# being added.  See scripts/prepublish_untrack.py.
+analysis/rootfs_extract/
+analysis/books_extract/
+analysis/bin_extract/
+analysis/extracted_certs/
+
+# === Regenerable bulk (extracted from the public IPSW / runtime installs) ===
+lab/venv-pmd3-10/
+
+# === Giant third-party clones (regainable from upstream) ===
+ipsw-diffs-main/
+Legacy-iOS-Kit-main/
+github reserchers/
+
+# === Tooling / scratch ===
+__pycache__/
+*.pyc
+*.pkl
+0x1002d7fe8/

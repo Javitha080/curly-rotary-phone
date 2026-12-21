@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ===================================================================
+     CRASH PAGE TEMPLATE  (C1 fills in the trigger)
+
+     Copy this file to  pages/crash-<name>.html  and serve it at
+     GET /crash/<name>.
+
+     Rules (spec §7):
+       * self-contained: no external scripts, no network except the beacon
+       * deterministic: no setTimeout / requestAnimationFrame timing races
+       * carries data-cve="<the CVE this page targets>"
+       * fires /beacon?stage=pre IMMEDIATELY before the triggering operation
+         so that a WebContent crash in syslog is attributable to this page
+
+     The harness logs the pre-beacon; if syslog then shows a WebContent
+     crash, AT6 is proven for that CVE.  Until C1 drops a real trigger, the
+     slot below does nothing.
+     =================================================================== -->
+<title>crash template</title>
+<style>
+ body{margin:0;padding:18px;background:#111;color:#eee;
+   -webkit-text-size-adjust:100%;font:15px/1.5 -apple-system,Roboto,sans-serif;}
+ h1{font-size:18px;color:#ff6b6b;margin:0 0 8px;}
+ .cve{display:inline-block;background:#ff4d4d;color:#fff;padding:3px 9px;
+   border-radius:5px;font-weight:700;font-size:13px;}
+ #log{white-space:pre-wrap;background:#000;padding:10px;margin-top:12px;
+   font-size:13px;color:#8f8;min-height:40px;}
+</style>
+</head>
+<body data-cve="CVE-XXXX-XXXXX">
+<h1>Crash page <span class="cve" id="cve">data-cve</span></h1>
+<p id="state">armed</p>
+<div id="log"></div>
+
+<script>
+(function () {
+  "use strict";
+  var root = document.body;
+  var cve = root.getAttribute("data-cve") || "unknown";
+  try { document.getElementById("cve").textContent = cve; } catch (e) {}
+  var logEl = document.getElementById("log");
+  function log(m) { try { logEl.textContent += m + "\n"; } catch (e) {} }
+
+  // Proof-of-life beacon so the harness knows this page loaded.
+  try { new Image().src = "/beacon?stage=load&cve=" + encodeURIComponent(cve); } catch (e) {}
+
+  // ---------------------------------------------------------------------
+  // PRE-BEACON: fire immediately before the trigger. If WebContent dies
+  // right after this line, the crash belongs to this CVE.
+  // ---------------------------------------------------------------------
+  try { new Image().src = "/beacon?stage=pre&cve=" + encodeURIComponent(cve); } catch (e) {}
+
+  // ---------------------------------------------------------------------
+  // TRIGGER SLOT  — C1 replaces this with the deterministic, self-contained
+  // payload for the chosen CVE.  Must not depend on timing.
+  // ---------------------------------------------------------------------
+  log("trigger slot empty (C1 has not dropped a payload for " + cve + ")");
+  document.getElementById("state").textContent = "no trigger";
+
+  // Example shape of a real trigger (do NOT ship this placeholder):
+  //   try {
+  //     ...deterministic memory-safety operation for the CVE...
+  //   } catch (e) { log("threw " + e); }
+  //   try { new Image().src = "/beacon?stage=post&cve=" + cve; } catch (e) {}
+})();
+</script>
+</body>
+</html>

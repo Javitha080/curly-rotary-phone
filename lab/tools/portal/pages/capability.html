@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capability probe</title>
+<style>
+ body{margin:0;padding:18px;background:#0b0b0f;color:#e8e8ef;
+   -webkit-text-size-adjust:100%;font:15px/1.5 -apple-system,Roboto,sans-serif;}
+ h1{font-size:20px;color:#ff6b6b;margin:0 0 12px;}
+ pre{white-space:pre-wrap;word-break:break-all;background:#15151c;padding:12px;
+   border-radius:8px;font-size:13px;}
+</style>
+</head>
+<body>
+<h1>Capability probe</h1>
+<pre id="out">collecting&hellip;</pre>
+<script>
+(function () {
+  "use strict";
+  var out = {};
+  function put(k, fn) { try { out[k] = fn(); } catch (e) { out[k] = "ERR:" + (e && e.name); } }
+
+  put("ua", function () { return navigator.userAgent; });
+  put("platform", function () { return navigator.platform; });
+  put("screen", function () { return innerWidth + "x" + innerHeight; });
+  put("dpr", function () { return devicePixelRatio; });
+  put("wasm", function () { return typeof WebAssembly; });
+  put("wasm_ok", function () {
+    if (typeof WebAssembly === "undefined" || !WebAssembly.validate) return "n/a";
+    return WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0]));
+  });
+  put("sab", function () { return typeof SharedArrayBuffer; });
+  put("bigint", function () { return typeof BigInt; });
+  put("sclone", function () { return typeof structuredClone; });
+  put("func", function () { return typeof Function("return 1"); });
+  put("i8", function () { return typeof Int8Array !== "undefined"; });
+  put("jit", function () {
+    var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+    var x = 0, n = 0, guard = 0;
+    while (true) {
+      for (var i = 0; i < 1000; i++) { x = (x + i) | 0; }
+      n += 1000;
+      var now = (window.performance && performance.now) ? performance.now() : Date.now();
+      if (now - t0 >= 10 || ++guard > 100000) break;
+    }
+    var ms = ((window.performance && performance.now) ? performance.now() : Date.now()) - t0;
+    return Math.round(n / (ms || 1)) + "ops/ms,x=" + x;
+  });
+  put("cookie", function () {
+    document.cookie = "ptcap=1;path=/";
+    return document.cookie || "(empty)";
+  });
+
+  var parts = [];
+  for (var k in out) {
+    if (Object.prototype.hasOwnProperty.call(out, k)) {
+      parts.push(k + "=" + encodeURIComponent(String(out[k])));
+    }
+  }
+  try { new Image().src = "/cap?" + parts.join("&") + "&stage=cap"; } catch (e) {}
+
+  try {
+    document.getElementById("out").textContent =
+      parts.map(function (p) { return decodeURIComponent(p); }).join("\n");
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

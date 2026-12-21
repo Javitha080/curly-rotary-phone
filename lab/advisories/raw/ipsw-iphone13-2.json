@@ -1,0 +1,52 @@
+{
+  "queried": "2026-12-07",
+  "identifier": "iPhone13,2",
+  "name": "iPhone 12",
+  "build_24B156": [
+    {
+      "version": "27.2.1",
+      "buildid": "24B156",
+      "signed": true,
+      "releasedate": "2026-11-09T18:27:47Z"
+    }
+  ],
+  "signed_now": [
+    {
+      "version": "27.2.1",
+      "buildid": "24B156",
+      "releasedate": "2026-11-09T18:27:47Z"
+    }
+  ],
+  "newest_by_release": [
+    {
+      "version": "27.2.1",
+      "buildid": "24B156",
+      "signed": true,
+      "releasedate": "2026-11-09T18:27:47Z"
+    },
+    {
+      "version": "27.2",
+      "buildid": "24B119",
+      "signed": false,
+      "releasedate": "2026-10-26T18:32:56Z"
+    },
+    {
+      "version": "27.0.1",
+      "buildid": "24A446",
+      "signed": false,
+      "releasedate": "2026-09-28T18:54:17Z"
+    },
+    {
+      "version": "27.0",
+      "buildid": "24A437",
+      "signed": false,
+      "releasedate": "2026-09-14T17:19:00Z"
+    },
+    {
+      "version": "26.6.2",
+      "buildid": "23G90",
+      "signed": false,
+      "releasedate": "2026-09-08T18:13:37Z"
+    }
+  ]
+}

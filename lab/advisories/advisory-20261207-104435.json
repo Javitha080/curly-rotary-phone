@@ -1,0 +1,579 @@
+{
+  "device": "27.2.1",
+  "records": [
+    {
+      "id": "CVE-2026-86950",
+      "verified": true,
+      "published": "2026-09-28T20:17:11.193",
+      "last_modified": "2026-10-27T12:29:30.297",
+      "status": "Analyzed",
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 18.7.11 and iPadOS 18.7.11, iOS 26.7.1 and iPadOS 26.7.1, macOS Sequoia 15.8.1, macOS Tahoe 26.7.1. Processing a maliciously crafted file may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.",
+      "metric": {
+        "version": "3.1",
+        "score": 8.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-787"
+      ],
+      "fixed_ios": [
+        "18.7.11",
+        "26.7.1"
+      ],
+      "fixed_nvd": [
+        "18.7.11",
+        "26.7.1"
+      ],
+      "fixed_apple": [],
+      "device_verdict": "device 27.2.1 >= fix 26.7.1 (appears patched); KEV since 2026-09-29",
+      "kev": {
+        "cveID": "CVE-2026-86950",
+        "vendorProject": "Apple",
+        "product": "Multiple Products",
+        "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "dateAdded": "2026-09-29",
+        "shortDescription": "Apple iOS, macOS, and iPadOS contain an out-of-bounds write vulnerability in CoreGraphics that may lead to arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-10-13",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://support.apple.com/en-us/149226 ; https://support.apple.com/en-us/149228 ; https://support.apple.com/en-us/149229 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-86950",
+        "cwes": [
+          "CWE-787"
+        ]
+      },
+      "ghsa": {
+        "id": "GHSA-3cf3-h799-fjvq",
+        "severity": "high",
+        "cvss": 8.8,
+        "summary": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in...",
+        "url": "https://github.com/advisories/GHSA-3cf3-h799-fjvq",
+        "published": "2026-09-28T21:31:18Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149225",
+        "https://support.apple.com/en-us/149226",
+        "https://support.apple.com/en-us/149228",
+        "https://support.apple.com/en-us/149229",
+        "http://seclists.org/fulldisclosure/2026/Sep/89",
+        "http://seclists.org/fulldisclosure/2026/Sep/90"
+      ]
+    },
+    {
+      "id": "CVE-2026-20700",
+      "verified": true,
+      "published": "2026-02-11T23:16:10.670",
+      "last_modified": "2026-06-17T10:17:43.440",
+      "status": "Analyzed",
+      "description": "A memory corruption issue was addressed with improved state management. This issue is fixed in iOS 26.3 and iPadOS 26.3, macOS Tahoe 26.3, tvOS 26.3, visionOS 26.3, watchOS 26.3. An attacker with memory write capability may be able to execute arbitrary code. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26. CVE-2025-14174 and CVE-2025-43529 were also issued in response to this report.",
+      "metric": {
+        "version": "3.1",
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-119"
+      ],
+      "fixed_ios": [
+        "26.3"
+      ],
+      "fixed_nvd": [
+        "26.3"
+      ],
+      "fixed_apple": [],
+      "device_verdict": "device 27.2.1 >= fix 26.3 (appears patched); KEV since 2026-02-12",
+      "kev": {
+        "cveID": "CVE-2026-20700",
+        "vendorProject": "Apple",
+        "product": "Multiple Products",
+        "vulnerabilityName": "Apple Multiple Buffer Overflow Vulnerability",
+        "dateAdded": "2026-02-12",
+        "shortDescription": "Apple iOS, macOS, tvOS, watchOS, and visionOS contain an improper restriction of operations within the bounds of a memory buffer vulnerability that could allow an attacker with memory write the capability to execute arbitrary code.",
+        "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2026-03-05",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://support.apple.com/en-us/126346 ; https://support.apple.com/en-us/126348 ; https://support.apple.com/en-us/126351 ; https://support.apple.com/en-us/126352 ; https://support.apple.com/en-us/126353 ; https://nvd.nist.gov/vuln/detail/CVE-2026-20700",
+        "cwes": [
+          "CWE-119"
+        ]
+      },
+      "ghsa": {
+        "id": "GHSA-j5x8-2r52-c3ff",
+        "severity": "high",
+        "cvss": 7.8,
+        "summary": "A memory corruption issue was addressed with improved state management. This issue is fixed in...",
+        "url": "https://github.com/advisories/GHSA-j5x8-2r52-c3ff",
+        "published": "2026-02-12T00:31:05Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/126346",
+        "https://support.apple.com/en-us/126348",
+        "https://support.apple.com/en-us/126351",
+        "https://support.apple.com/en-us/126352",
+        "https://support.apple.com/en-us/126353",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20700"
+      ]
+    },
+    {
+      "id": "CVE-2026-111497",
+      "verified": true,
+      "published": "2026-10-22T14:17:37.190",
+      "last_modified": "2026-12-03T21:17:53.297",
+      "status": "Analyzed",
+      "description": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
+      "metric": {
+        "version": "4.0",
+        "score": 9.2,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      },
+      "cwe": [
+        "CWE-252",
+        "CWE-787"
+      ],
+      "fixed_ios": [
+        "27.2.1"
+      ],
+      "fixed_nvd": [],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched); KEV since 2026-10-27",
+      "kev": {
+        "cveID": "CVE-2026-111497",
+        "vendorProject": "Google",
+        "product": "Brotli",
+        "vulnerabilityName": "Google Brotli Unchecked Return Value Vulnerability",
+        "dateAdded": "2026-10-27",
+        "shortDescription": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-11-10",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/google/brotli/releases/tag/v1.2.1 ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+        "cwes": [
+          "CWE-252",
+          "CWE-787"
+        ]
+      },
+      "ghsa": {
+        "id": "GHSA-9v8h-qqgm-4m35",
+        "severity": "critical",
+        "cvss": 9.8,
+        "summary": "Brotli: Out-of-bounds write in the Brotli decoder (\"Node2Shell\") also affects the PyPI Brotli package",
+        "url": "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
+        "published": "2026-10-22T15:32:49Z",
+        "packages": [
+          {
+            "ecosystem": "pip",
+            "name": "brotli",
+            "range": ">= 1.0.3, < 1.2.1",
+            "patched": "1.2.1"
+          },
+          {
+            "ecosystem": "pip",
+            "name": "brotlicffi",
+            "range": ">= 1.0.3, < 1.2.1.0",
+            "patched": "1.2.1.0"
+          }
+        ]
+      },
+      "references": [
+        "https://github.com/andybalholm/brotli/releases/tag/v1.2.7",
+        "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high",
+        "http://www.openwall.com/lists/oss-security/2026/10/23/25",
+        "http://www.openwall.com/lists/oss-security/2026/10/24/6",
+        "http://www.openwall.com/lists/oss-security/2026/10/26/12",
+        "http://www.openwall.com/lists/oss-security/2026/10/26/13"
+      ]
+    },
+    {
+      "id": "CVE-2026-113960",
+      "verified": true,
+      "published": "2026-11-09T22:18:25.760",
+      "last_modified": "2026-11-25T14:52:30.340",
+      "status": "Analyzed",
+      "description": "This issue was addressed by removing the vulnerable code. This issue is fixed in HomeView Software Version 27.2, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, visionOS 27.2.1, watchOS 27.2.1. A user added to an iMessage group may be able to access messages sent before they joined.",
+      "metric": {
+        "version": "3.1",
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+      },
+      "cwe": [
+        "CWE-284"
+      ],
+      "fixed_ios": [
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-82j8-q96m-4q36",
+        "severity": "medium",
+        "cvss": 6.5,
+        "summary": "This issue was addressed by removing the vulnerable code. This issue is fixed in iOS 26.7.3 and...",
+        "url": "https://github.com/advisories/GHSA-82j8-q96m-4q36",
+        "published": "2026-11-10T00:31:37Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720",
+        "https://support.apple.com/en-us/149722"
+      ]
+    },
+    {
+      "id": "CVE-2026-113961",
+      "verified": true,
+      "published": "2026-11-09T22:18:25.917",
+      "last_modified": "2026-11-12T22:18:21.267",
+      "status": "Undergoing Analysis",
+      "description": "An authorization issue was addressed with improved validation. This issue is fixed in HomeView Software Version 27.2, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, visionOS 27.2.1, watchOS 27.2.1. A remote attacker may be able to join an iMessage group chat and receive its messages.",
+      "metric": {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+      },
+      "cwe": [
+        "CWE-863"
+      ],
+      "fixed_ios": [
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-hwvf-hfm2-j57p",
+        "severity": "high",
+        "cvss": 7.5,
+        "summary": "An authorization issue was addressed with improved validation. This issue is fixed in iOS 26.7.3...",
+        "url": "https://github.com/advisories/GHSA-hwvf-hfm2-j57p",
+        "published": "2026-11-10T00:31:37Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720",
+        "https://support.apple.com/en-us/149722"
+      ]
+    },
+    {
+      "id": "CVE-2026-113963",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.087",
+      "last_modified": "2026-11-13T21:17:36.227",
+      "status": "Undergoing Analysis",
+      "description": "An authorization issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.2, iOS 27.2.1 and iPadOS 27.2.1, tvOS 27.2.1, visionOS 27.2.1, watchOS 27.2.1. An app may be able to access sensitive user data.",
+      "metric": {
+        "version": "3.1",
+        "score": 5.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+      },
+      "cwe": [
+        "CWE-863"
+      ],
+      "fixed_ios": [
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-5hj9-w8xj-5m8g",
+        "severity": "medium",
+        "cvss": 5.5,
+        "summary": "An authorization issue was addressed with improved state management. This issue is fixed in iOS...",
+        "url": "https://github.com/advisories/GHSA-5hj9-w8xj-5m8g",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149721",
+        "https://support.apple.com/en-us/149722",
+        "https://support.apple.com/en-us/149724",
+        "https://support.apple.com/en-us/149851"
+      ]
+    },
+    {
+      "id": "CVE-2026-113964",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.267",
+      "last_modified": "2026-11-13T21:17:36.400",
+      "status": "Undergoing Analysis",
+      "description": "A logic issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.2, iOS 18.7.12 and iPadOS 18.7.12, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, tvOS 27.2.1, visionOS 27.2.1, watchOS 26.6.1, watchOS 27.2.1. An attacker in Bluetooth range may be able to bypass the rate limit on pairing code attempts and pair with a device without user interaction.",
+      "metric": {
+        "version": "3.1",
+        "score": 5.4,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "cwe": [
+        "CWE-307"
+      ],
+      "fixed_ios": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-w2fc-wpwm-wgxv",
+        "severity": "medium",
+        "cvss": 5.4,
+        "summary": "A logic issue was addressed with improved state management. This issue is fixed in iOS 18.7.12...",
+        "url": "https://github.com/advisories/GHSA-w2fc-wpwm-wgxv",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149717",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720"
+      ]
+    },
+    {
+      "id": "CVE-2026-113965",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.457",
+      "last_modified": "2026-11-13T21:17:36.570",
+      "status": "Undergoing Analysis",
+      "description": "This issue was addressed with improved checks. This issue is fixed in HomeView Software Version 27.2, iOS 18.7.12 and iPadOS 18.7.12, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, tvOS 27.2.1, visionOS 27.2.1, watchOS 26.6.1, watchOS 27.2.1. A malicious Bluetooth device may be able to establish a pairing without user interaction.",
+      "metric": {
+        "version": "3.1",
+        "score": 5.4,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "cwe": [
+        "CWE-287"
+      ],
+      "fixed_ios": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-m33v-vr5f-7hvp",
+        "severity": "medium",
+        "cvss": 5.4,
+        "summary": "This issue was addressed with improved checks. This issue is fixed in iOS 18.7.12 and iPadOS 18.7...",
+        "url": "https://github.com/advisories/GHSA-m33v-vr5f-7hvp",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149717",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720"
+      ]
+    },
+    {
+      "id": "CVE-2026-113968",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.627",
+      "last_modified": "2026-11-13T21:17:36.737",
+      "status": "Undergoing Analysis",
+      "description": "A logic issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.2, iOS 18.7.12 and iPadOS 18.7.12, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, tvOS 27.2.1, visionOS 27.2.1, watchOS 26.6.1, watchOS 27.2.1. An attacker in Bluetooth range may be able to bypass the rate limit on pairing code attempts.",
+      "metric": {
+        "version": "3.1",
+        "score": 5.4,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "cwe": [
+        "CWE-307"
+      ],
+      "fixed_ios": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-gg7p-rm6x-wqpq",
+        "severity": "medium",
+        "cvss": 5.4,
+        "summary": "A logic issue was addressed with improved state management. This issue is fixed in iOS 18.7.12...",
+        "url": "https://github.com/advisories/GHSA-gg7p-rm6x-wqpq",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149717",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720"
+      ]
+    },
+    {
+      "id": "CVE-2026-113969",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.800",
+      "last_modified": "2026-12-04T14:29:16.160",
+      "status": "Analyzed",
+      "description": "A logic issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.2, iOS 18.7.12 and iPadOS 18.7.12, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, tvOS 27.2.1, visionOS 27.2.1, watchOS 26.6.1, watchOS 27.2.1. An attacker on the same network may be able to bypass the rate limit on AirPlay pairing code attempts.",
+      "metric": {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+      },
+      "cwe": [
+        "CWE-693"
+      ],
+      "fixed_ios": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-vxrj-93c2-8hqm",
+        "severity": "high",
+        "cvss": 7.5,
+        "summary": "A logic issue was addressed with improved state management. This issue is fixed in iOS 18.7.12...",
+        "url": "https://github.com/advisories/GHSA-vxrj-93c2-8hqm",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149717",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720"
+      ]
+    },
+    {
+      "id": "CVE-2026-113970",
+      "verified": true,
+      "published": "2026-11-09T22:18:26.903",
+      "last_modified": "2026-12-04T14:36:38.323",
+      "status": "Analyzed",
+      "description": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.2, iOS 18.7.12 and iPadOS 18.7.12, iOS 26.7.3 and iPadOS 26.7.3, iOS 27.2.1 and iPadOS 27.2.1, macOS Golden Gate 27.2.1, macOS Sequoia 15.8.3, macOS Tahoe 26.7.3, tvOS 27.2.1, visionOS 27.2.1, watchOS 26.6.1, watchOS 27.2.1. An attacker in Bluetooth range may be able to corrupt process memory.",
+      "metric": {
+        "version": "3.1",
+        "score": 8.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "cwe": [
+        "CWE-416"
+      ],
+      "fixed_ios": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_nvd": [
+        "18.7.12",
+        "26.7.3",
+        "27.2.1"
+      ],
+      "fixed_apple": [
+        "27.2.1"
+      ],
+      "device_verdict": "device 27.2.1 >= fix 27.2.1 (appears patched)",
+      "kev": null,
+      "ghsa": {
+        "id": "GHSA-rjw6-fgjr-4cxr",
+        "severity": "high",
+        "cvss": 8.8,
+        "summary": "A use-after-free issue was addressed with improved memory management. This issue is fixed in iOS...",
+        "url": "https://github.com/advisories/GHSA-rjw6-fgjr-4cxr",
+        "published": "2026-11-10T00:31:38Z",
+        "packages": []
+      },
+      "references": [
+        "https://support.apple.com/en-us/149715",
+        "https://support.apple.com/en-us/149716",
+        "https://support.apple.com/en-us/149717",
+        "https://support.apple.com/en-us/149718",
+        "https://support.apple.com/en-us/149719",
+        "https://support.apple.com/en-us/149720"
+      ]
+    }
+  ]
+}

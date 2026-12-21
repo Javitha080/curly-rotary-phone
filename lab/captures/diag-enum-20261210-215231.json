@@ -1,0 +1,631 @@
+{
+ "ts": "2026-12-10T21:52:31.592+05:30",
+ "udid": "<DEVICE_UDID>",
+ "probes": {
+  "All": {
+   "request": {
+    "Request": "All"
+   },
+   "response": {
+    "Diagnostics": {
+     "GasGauge": {
+      "CycleCount": 1025,
+      "FullChargeCapacity": 100,
+      "Status": "Success"
+     },
+     "HDMI": {
+      "Connection": "Unplugged",
+      "Status": "Success"
+     },
+     "NAND": {
+      "Status": "NANDInfoDeprecated"
+     },
+     "WiFi": {
+      "Status": "WifiInfoDeprecated"
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "GetAll": {
+   "request": {
+    "Request": "GetAll"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "Battery": {
+   "request": {
+    "Request": "Battery"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "GasGauge": {
+   "request": {
+    "Request": "GasGauge"
+   },
+   "response": {
+    "Diagnostics": {
+     "GasGauge": {
+      "CycleCount": 1025,
+      "FullChargeCapacity": 100,
+      "Status": "Success"
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "WiFi": {
+   "request": {
+    "Request": "WiFi"
+   },
+   "response": {
+    "Diagnostics": {
+     "WiFi": {
+      "Status": "WifiInfoDeprecated"
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "NAND": {
+   "request": {
+    "Request": "NAND"
+   },
+   "response": {
+    "Diagnostics": {
+     "NAND": {
+      "Status": "NANDInfoDeprecated"
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "Cloud": {
+   "request": {
+    "Request": "Cloud"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "Gestalt": {
+   "request": {
+    "Request": "Gestalt"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "MobileGestalt": {
+   "request": {
+    "Request": "MobileGestalt",
+    "MobileGestaltKeys": [
+     "ProductType",
+     "BuildVersion",
+     "DeviceClass"
+    ]
+   },
+   "response": {
+    "Diagnostics": {
+     "MobileGestalt": {
+      "Status": "MobileGestaltDeprecated"
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "IORegistry:power": {
+   "request": {
+    "Request": "IORegistry",
+    "EntryClass": "IOPMPowerSource"
+   },
+   "response": {
+    "Diagnostics": {
+     "IORegistry": {
+      "AdapterDetails": {
+       "AdapterID": 0,
+       "AdapterPowerTier": 1,
+       "AdapterVoltage": 5000,
+       "Current": 500,
+       "Description": "usb host",
+       "FamilyCode": -536854528,
+       "IsWireless": false,
+       "PMUConfiguration": 500,
+       "SharedSource": 0,
+       "Source": 0,
+       "Watts": 3
+      },
+      "AdapterInfo": 0,
+      "Amperage": 0,
+      "AppleChargeRateLimitIndex": 0,
+      "AppleRawAdapterDetails": [
+       {
+        "AdapterID": 0,
+        "AdapterPowerTier": 1,
+        "AdapterVoltage": 5000,
+        "Current": 500,
+        "Description": "usb host",
+        "FamilyCode": -536854528,
+        "IsWireless": false,
+        "PMUConfiguration": 500,
+        "SharedSource": 0,
+        "Source": 0,
+        "Watts": 3
+       },
+       {
+        "AdapterID": 0,
+        "AdapterPowerTier": 0,
+        "AdapterVoltage": 5000,
+        "Current": 0,
+        "Description": "batt",
+        "ErrorFlags": 0,
+        "IsWireless": false,
+        "PMUConfiguration": 500,
+        "SharedSource": 0,
+        "Source": 0,
+        "Watts": 0
+       }
+      ],
+      "AppleRawBatteryVoltage": 4267,
+      "AppleRawExternalConnected": true,
+      "AtCriticalLevel": false,
+      "AvgTimeToEmpty": 186,
+      "BatteryData": {
+       "AbsoluteCapacity": 2154,
+       "AppleRawCurrentCapacity": 2133,
+       "AppleRawMaxCapacity": 2251,
+       "AvgTimeToEmpty": 186,
+       "BatteryPower": 0,
+       "CurrentCapacity": 97,
+       "DesignCapacity": 2798,
+       "FullChargeCapacity": 2251,
+       "FullyCharged": 0,
+       "MaxCapacity": 100,
+       "NominalChargeCapacity": 2202,
+       "RemainingCapacity": 2133,
+       "TrueRemainingCapacity": 2132
+      },
+      "BatteryInstalled": true,
+      "BatteryInvalidWakeSeconds": 30,
+      "BatteryPackCount": 1,
+      "BatteryShutdownReason": {
+       "ShutDownTimestamp": 0,
+       "ShutDownUpoReboot": 0
+      },
+      "BestAdapterIndex": 0,
+      "BootPathUpdated": 1796798770,
+      "BootVoltage": 4253,
+      "ChargerConfiguration": 480,
+      "ChargerCount": 1,
+      "ChargerData": {
+       "IsCharging": 0,
+       "NotChargingReason": 256,
+       "PMUConfiguration": 500,
+       "PMUConfigured": 480,
+       "SlowChargingReason": 0,
+       "TimeChargingThermallyLimited": 219
+      },
+      "CurrentCapacity": 97,
+      "CycleCount": 1025,
+      "DeadBatteryBootData": {
+       "ActivePayloads": 1,
+       "GeneralPayload": {
+        "AdapterType": 0,
+        "AverageBattSkinTemp": 0,
+        "AverageBattVirtualTemp": 0,
+        "CloakEntryCount": 0,
+        "PrechargeCount": 0,
+        "StartBatteryCapacity": 0,
+        "StartBatteryVoltage": 0,
+        "TimeOnCharger": 0,
+        "VbusType": 0,
+        "WirelessChargingMode": 0
+       }
+      },
+      "ExternalChargeCapable": true,
+      "ExternalConnected": true,
+      "FullPathUpdated": 1796919536,
+      "FullyCharged": false,
+      "IOGeneralInterest": "IOCommand is not serializable",
+      "IOReportLegend": [
+       {
+        "IOReportChannelInfo": {
+         "IOReportChannelUnit": 0
+        },
+        "IOReportChannels": [
+         [
+          7167869599145487988,
+          6460407809,
+          "BatteryCycleCount"
+         ],
+         [
+          7881712903662169456,
+          6460407809,
+          "BatteryMaxTemp"
+         ],
+         [
+          7883953708359576944,
+          6460407809,
+          "BatteryMinTemp"
+         ],
+         [
+          7881713247109672052,
+          6460407809,
+          "BatteryMaxPackVoltage"
+         ],
+         [
+          7883954051807079540,
+          6460407809,
+          "BatteryMinPackVoltage"
+         ],
+         [
+          7881713191223763049,
+          6460407809,
+          "BatteryChargeCurrent"
+         ],
+         [
+          7881713195434927977,
+          6460407809,
+          "BatteryDischargeCurrent"
+         ],
+         [
+          7881713242914120048,
+          6460407809,
+          "BatteryOverChargedCurrent"
+         ],
+         [
+          7888177224529174896,
+          6460407809,
+          "BatteryOverDischargedCurrent"
+         ],
+         [
+          7881712902252946275,
+          6460407809,
+          "BatteryMaxFCC"
+         ],
+         [
+          7883953706950353763,
+          6460407809,
+          "BatteryMinFCC"
+         ],
+         [
+          7881713195586841716,
+          6460407809,
+          "BatteryMaxDeltaVoltage"
+         ],
+         [
+          7883954000284249204,
+          6460407809,
+          "BatteryMinDeltaVoltage"
+         ],
+         [
+          7809653424000299630,
+          6460407809,
+          "BatteryLowAvgCurrentLastRun"
+         ],
+         [
+          7521423047848587886,
+          6460407809,
+          "BatteryHighAvgCurrentLastRun"
+         ],
+         [
+          7881712903612359032,
+          6460407809,
+          "BatteryMaxQmax"
+         ],
+         [
+          7883953708309766520,
+          6460407809,
+          "BatteryMinQMax"
+         ],
+         [
+          8173296068204712771,
+          6460407809,
+          "BatteryQmaxUpdateSuccessCnt"
+         ],
+         [
+          8173296068204709443,
+          6460407809,
+          "BatteryQmaxUpdateFailCnt"
+         ],
+         [
+          7881712903628337208,
+          6460407809,
+          "BatteryMaxRa0-8"
+         ],
+         [
+          7883953708325744696,
+          6460407809,
+          "BatteryminRa0-8"
+         ],
+         [
+          7881712902253732152,
+          6460407809,
+          "BatteryMaxRa8"
+         ],
+         [
+          7883953706951139640,
+          6460407809,
+          "BatteryminRa8"
+         ],
+         [
+          7022914058020285808,
+          6460407809,
+          "BatteryAvgTemp"
+         ],
+         [
+          8387230210786946416,
+          6460407809,
+          "BatteryTempSamples"
+         ],
+         [
+          8247063023976672884,
+          6460407809,
+          "BatteryResetCnt"
+         ],
+         [
+          7380400846210821748,
+          6460407809,
+          "BatteryFlashWriteCnt"
+         ],
+         [
+          8242829161180393076,
+          6460407809,
+          "BatteryRDISCnt"
+         ],
+         [
+          7167869607987671405,
+          6460407809,
+          "BatteryCycleCntLastQmax"
+         ],
+         [
+          8390052652791393637,
+          6460407809,
+          "BatteryTotalOperatingTime"
+         ],
+         [
+          7957688366649270640,
+          6460407809,
+          "BatteryNominalChargeCapacity"
+         ],
+         [
+          7163086726697609572,
+          6460407809,
+          "BatteryChemID"
+         ],
+         [
+          7089075284462495847,
+          6460407809,
+          "BatteryIDChanged"
+         ]
+        ],
+        "IOReportGroupName": "Battery"
+       }
+      ],
+      "IOReportLegendPublic": true,
+      "InductiveData": {
+       "FirmwareMode": 0
+      },
+      "InstantAmperage": 1,
+      "IsCharging": false,
+      "Location": 0,
+      "ManufacturerData": "b'F8Y12012FDRQ27CA7\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+      "MaxCapacity": 100,
+      "PostChargeWaitSeconds": 120,
+      "PostDischargeWaitSeconds": 120,
+      "PowerDistribution": {
+       "IPDChargingAllowed": 0,
+       "IPDInputCurrent": 500,
+       "IPDInputPower": 2500,
+       "IPDInputVoltage": 5000,
+       "IPDRatio": 100,
+       "IPDRatioOverride": 255,
+       "IPDWattageOverride": 30000
+      },
+      "PowerTelemetryData": {
+       "AccumSystemEffectiveTotalLoad": 27565345,
+       "AccumSystemEffectiveTotalLoadCount": 49520,
+       "AccumulatedAdapterEfficiencyLoss": 5880402,
+       "AccumulatedBatteryDischarge": -8138043,
+       "AccumulatedBatteryPower": 9058296,
+       "AccumulatedSystemEnergyConsumed": 10752589,
+       "AccumulatedSystemLoad": 37871085,
+       "AccumulatedSystemPowerIn": 38791338,
+       "AccumulatedWallEnergyEstimate": 16632991,
+       "AdapterEfficiencyLoss": 89,
+       "AdapterEfficiencyLossAccumulatorCount": 49527,
+       "BatteryDischargeAccumulatorCount": 72590,
+       "BatteryPower": 0,
+       "BatteryPowerAccumulatorCount": 10217,
+       "PowerTelemetryErrorCount": 0,
+       "SystemCurrentIn": 103,
+       "SystemEffectiveTotalLoad": 447,
+       "SystemEnergyConsumed": 138,
+       "SystemLoad": 497,
+       "SystemLoadAccumulatorCount": 120980,
+       "SystemPowerIn": 497,
+       "SystemPowerInAccumulatorCount": 49518,
+       "SystemVoltageIn": 4831,
+       "WallEnergyEstimate": 227
+      },
+      "Serial": "F8Y121601P8Q688A3",
+      "SkipperNEIgnoreAtCritical": false,
+      "TimeRemaining": 0,
+      "UpdateTime": 1796919736,
+      "UserVisiblePathUpdated": 1796919736,
+      "Voltage": 4267,
+      "built-in": true
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "IORegistry:wifi": {
+   "request": {
+    "Request": "IORegistry",
+    "EntryName": "AppleBCMWLANSkywalkInterface"
+   },
+   "response": {
+    "Diagnostics": {
+     "IORegistry": {
+      "CFBundleIdentifier": "com.apple.DriverKit-AppleBCMWLAN",
+      "CFBundleIdentifierKernel": "com.apple.iokit.IOSkywalkFamily",
+      "IO80211APIUserClientProperties": {
+       "IOClass": "IOUserUserClient",
+       "IOUserClass": "IO80211APIUserClient"
+      },
+      "IO80211BSSID": "b'\\x00\\x00\\x00\\x00\\x00\\x00'",
+      "IO80211Band": "2.4 GHz",
+      "IO80211Channel": 10,
+      "IO80211ChannelBandwidth": 20,
+      "IO80211ChannelFrequency": 2457,
+      "IO80211DriverVersion": "AppleBCMWLANV3_driverkit-1582.9 \"AppleBCMWLANV3_driverkit-1582.9\" Oct  3 2026 15:40:08",
+      "IO80211HardwareVersion": "vendorid: 0x14e4\ndeviceid: 0x4433\nradiorev: 0xc50dd\nchipnum: 0x4387\nchiprev: 0x7\ncorerev: 0x55\nboardid: 0x91c\nboardvendor: 0x14e4\nboardrev: 0x1110\ndriverrev: 0x0\nucoderev: 0x5c60064\nbus: 0x0\n",
+      "IO80211InterfaceRole": "Infrastructure",
+      "IO80211RSNDone": true,
+      "IO80211SSID": "<SSID Redacted>",
+      "IOClass": "IOUserNetworkWLAN",
+      "IOInterfaceName": "en0",
+      "IOInterfaceNamePrefix": "en",
+      "IOInterfaceType": 6,
+      "IOInterfaceUnit": 0,
+      "IOMACAddress": "b'\\x94\\\\\\x9a\\x8b\\x83\\x03'",
+      "IOMatchCategory": "IODefaultMatchCategory",
+      "IOMatchedPersonality": {
+       "CFBundleIdentifier": "com.apple.DriverKit-AppleBCMWLAN",
+       "CFBundleIdentifierKernel": "com.apple.iokit.IOSkywalkFamily",
+       "IO80211APIUserClientProperties": {
+        "IOClass": "IOUserUserClient",
+        "IOUserClass": "IO80211APIUserClient"
+       },
+       "IO80211InterfaceRole": "Infrastructure",
+       "IOClass": "IOUserNetworkWLAN",
+       "IOPMAOTAllow": 128,
+       "IOPersonalityPublisher": "com.apple.DriverKit-AppleBCMWLAN",
+       "IOPropertyMatch": {
+        "IOUserClass": "AppleBCMWLANCore"
+       },
+       "IOProviderClass": "IOUserService",
+       "IOUserClass": "AppleBCMWLANSkywalkInterface",
+       "IOUserServerCDHash": "4cd2ca0d117e60f58ad8effbaaa8e93b03d72052",
+       "IOUserServerName": "com.apple.bcmwlan",
+       "IOUserServerOneProcess": true,
+       "IOUserServerPreserveUserspaceReboot": true,
+       "kOSBundleDextUniqueIdentifier": "b\"\\xbf@\\x14\\xf1&\\xad\\xcaaX\\xd1\\xb9\\x1aE\\x9fk\\xa0k\\xff'\\xb9l\\x10+\\x1c\\t\\xa3r\\xba\\xadd\\xd1^\""
+      },
+      "IOPMAOTAllow": 128,
+      "IOPMResetPowerStateOnWake": true,
+      "IOPersonalityPublisher": "com.apple.DriverKit-AppleBCMWLAN",
+      "IOPowerManagement": {
+       "CapabilityFlags": 2,
+       "CurrentPowerState": 3,
+       "DevicePowerState": 3,
+       "MaxPowerState": 3
+      },
+      "IOProbeScore": 0,
+      "IOPropertyMatch": {
+       "IOUserClass": "AppleBCMWLANCore"
+      },
+      "IOProviderClass": "IOUserService",
+      "IOServiceDEXTEntitlements": "com.apple.developer.driverkit.family.networking",
+      "IOUserClass": "AppleBCMWLANSkywalkInterface",
+      "IOUserClasses": [
+       "AppleBCMWLANSkywalkInterface",
+       "AppleBCMWLANInfraProtocol",
+       "IO80211InfraProtocol",
+       "IO80211InfraInterface",
+       "IO80211SkywalkInterface",
+       "IOUserNetworkWLAN",
+       "IOUserNetworkEthernet",
+       "IOService",
+       "OSObject"
+      ],
+      "IOUserServerCDHash": "4cd2ca0d117e60f58ad8effbaaa8e93b03d72052",
+      "IOUserServerName": "com.apple.bcmwlan",
+      "IOUserServerOneProcess": true,
+      "IOUserServerPreserveUserspaceReboot": true,
+      "built-in": true,
+      "kOSBundleDextUniqueIdentifier": "b\"\\xbf@\\x14\\xf1&\\xad\\xcaaX\\xd1\\xb9\\x1aE\\x9fk\\xa0k\\xff'\\xb9l\\x10+\\x1c\\t\\xa3r\\xba\\xadd\\xd1^\""
+     }
+    },
+    "Status": "Success"
+   }
+  },
+  "SupportedCommands": {
+   "request": {
+    "Request": "SupportedCommands"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "CommandList": {
+   "request": {
+    "Request": "CommandList"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "GetSupportedCommands": {
+   "request": {
+    "Request": "GetSupportedCommands"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "ProcessList": {
+   "request": {
+    "Request": "ProcessList"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "KillProcess": {
+   "request": {
+    "Request": "KillProcess"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "DarwinNotification": {
+   "request": {
+    "Request": "DarwinNotification"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "Activation": {
+   "request": {
+    "Request": "Activation"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "ActivationState": {
+   "request": {
+    "Request": "ActivationState"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  },
+  "BrickState": {
+   "request": {
+    "Request": "BrickState"
+   },
+   "response": {
+    "Status": "UnknownRequest"
+   }
+  }
+ }
+}

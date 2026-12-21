@@ -1,0 +1,17 @@
+{
+    "GasGauge": {
+        "CycleCount": 1025,
+        "FullChargeCapacity": 100,
+        "Status": "Success"
+    },
+    "HDMI": {
+        "Connection": "Unplugged",
+        "Status": "Success"
+    },
+    "NAND": {
+        "Status": "NANDInfoDeprecated"
+    },
+    "WiFi": {
+        "Status": "WifiInfoDeprecated"
+    }
+}

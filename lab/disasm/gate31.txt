@@ -1,0 +1,52 @@
+[*] Options: cfstrings ['0x1003f3be8']
+[*] SkipActivationRandomnessCheck: cfstrings ['0x1003f4568']
+[*] UseEnhancedValidation: cfstrings ['0x1003f4528']
+[*] UseFactoryCertificates: cfstrings ['0x1003f4508']
+[*] UseCommittedUIK: cfstrings ['0x1003f3c88']
+[*] ActivationRecord: cfstrings ['0x1003f4368']
+
+[*] slot scan in __DATA_CONST
+    0x1003d1428 -> Options
+    0x1003d1450 -> UseCommittedUIK
+    0x1003d1618 -> ActivationRecord
+    0x1003d16a0 -> UseFactoryCertificates
+    0x1003d16a8 -> UseEnhancedValidation
+    0x1003d16b8 -> SkipActivationRandomnessCheck
+
+[*] __TEXT refs to key slots
+    0x1002d9d9c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002d9f18  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x1002da680  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x1002dba0c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002dc31c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002de0c0  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002e5944  add -> 0x1003d1428  (Options)
+    0x1002e5d94  add -> 0x1003d1618  (ActivationRecord)
+    0x1002e5ebc  add -> 0x1003d1618  (ActivationRecord)
+    0x1002ed5f0  add -> 0x1003d1428  (Options)
+    0x1002efe3c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002f0008  add -> 0x1003d16a0  (UseFactoryCertificates)
+    0x1002f7f2c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1002fced0  add -> 0x1003d1618  (ActivationRecord)
+    0x1002fd164  add -> 0x1003d16a0  (UseFactoryCertificates)
+    0x1002fd194  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x1002ff004  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x100303630  add -> 0x1003d1450  (UseCommittedUIK)
+    0x100303dec  add -> 0x1003d1450  (UseCommittedUIK)
+    0x10030902c  add -> 0x1003d1450  (UseCommittedUIK)
+    0x10030af3c  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x10030af60  add -> 0x1003d16b8  (SkipActivationRandomnessCheck)
+    0x10030d0e0  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x10030d0fc  add -> 0x1003d16b8  (SkipActivationRandomnessCheck)
+    0x10031c750  add -> 0x1003d1428  (Options)
+    0x100321484  add -> 0x1003d1618  (ActivationRecord)
+    0x10032407c  add -> 0x1003d16a0  (UseFactoryCertificates)
+    0x100324178  add -> 0x1003d1450  (UseCommittedUIK)
+    0x1003241ec  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x1003250e0  add -> 0x1003d16a8  (UseEnhancedValidation)
+    0x100325180  add -> 0x1003d16b8  (SkipActivationRandomnessCheck)
+    0x10032afdc  add -> 0x1003d1450  (UseCommittedUIK)
+    0x10032d018  add -> 0x1003d16a0  (UseFactoryCertificates)
+    0x10032f5d0  add -> 0x1003d1450  (UseCommittedUIK)
+    0x10032f638  add -> 0x1003d1618  (ActivationRecord)
+[*] total refs: 35

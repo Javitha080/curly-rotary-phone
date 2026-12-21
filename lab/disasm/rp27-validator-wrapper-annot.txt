@@ -1,0 +1,76 @@
+0x0100186a20  ldp      x24, x23, [sp, #0x20]
+0x0100186a24  ldp      x26, x25, [sp, #0x10]
+0x0100186a28  ldp      x28, x27, [sp], #0x60
+0x0100186a2c  retab    
+0x0100186a30  brk      #1
+0x0100186a34  pacibsp  
+0x0100186a38  stp      x29, x30, [sp, #-0x10]!
+0x0100186a3c  mov      x29, sp
+0x0100186a40  ldp      x0, x1, [x20, #0x20]
+0x0100186a44  ldp      x2, x3, [x20, #0x30]
+0x0100186a48  bl       #0x100186550
+0x0100186a4c  ldp      x29, x30, [sp], #0x10
+0x0100186a50  retab    
+0x0100186a54  mov      x8, #0x656d
+0x0100186a58  movk     x8, #0xea00, lsl #48
+0x0100186a5c  ldrb     w9, [x20]
+0x0100186a60  mov      x10, #0x6564
+0x0100186a64  movk     x10, #0x6976, lsl #16
+0x0100186a68  movk     x10, #0x6563, lsl #32
+0x0100186a6c  movk     x10, #0x614e, lsl #48
+0x0100186a70  cmp      w9, #2
+0x0100186a74  mov      x11, #0x444b
+0x0100186a78  movk     x11, #0x7461, lsl #16
+0x0100186a7c  movk     x11, #0x61, lsl #32
+0x0100186a80  movk     x11, #0xed00, lsl #48
+0x0100186a84  mov      x12, #0x6564
+0x0100186a88  movk     x12, #0x6976, lsl #16
+0x0100186a8c  movk     x12, #0x6563, lsl #32
+0x0100186a90  movk     x12, #0x5249, lsl #48
+0x0100186a94  mov      x13, #0x6c62
+0x0100186a98  movk     x13, #0x6369, lsl #16
+0x0100186a9c  movk     x13, #0x654b, lsl #32
+0x0100186aa0  movk     x13, #0xef79, lsl #48
+0x0100186aa4  mov      x14, #0x6564
+0x0100186aa8  movk     x14, #0x6976, lsl #16
+0x0100186aac  movk     x14, #0x6563, lsl #32
+0x0100186ab0  movk     x14, #0x7550, lsl #48
+0x0100186ab4  csel     x12, x12, x14, eq
+0x0100186ab8  csel     x11, x11, x13, eq
+0x0100186abc  add      x13, x8, #0xcf8
+0x0100186ac0  mov      x14, #0x6469
+0x0100186ac4  movk     x14, #0x6e65, lsl #16
+0x0100186ac8  movk     x14, #0x6974, lsl #32
+0x0100186acc  movk     x14, #0x6966, lsl #48
+0x0100186ad0  cmp      w9, #0
+0x0100186ad4  csel     x10, x10, x14, eq
+0x0100186ad8  csel     x8, x8, x13, eq
+0x0100186adc  cmp      w9, #1
+0x0100186ae0  csel     x0, x12, x10, gt
+0x0100186ae4  csel     x1, x11, x8, gt
+0x0100186ae8  ret      
+0x0100186aec  pacibsp  
+0x0100186af0  stp      x20, x19, [sp, #-0x20]!
+0x0100186af4  stp      x29, x30, [sp, #0x10]
+0x0100186af8  add      x29, sp, #0x10
+0x0100186afc  mov      x19, x8
+0x0100186b00  bl       #0x10018ecac
+0x0100186b04  and      w8, w0, #0xff
+0x0100186b08  strb     w8, [x19]
+0x0100186b0c  ldp      x29, x30, [sp, #0x10]
+0x0100186b10  ldp      x20, x19, [sp], #0x20
+0x0100186b14  retab    
+0x0100186b18  mov      w9, #4
+0x0100186b1c  strb     w9, [x8]
+0x0100186b20  ret      
+0x0100186b24  pacibsp  
+0x0100186b28  stp      x20, x19, [sp, #-0x20]!
+0x0100186b2c  stp      x29, x30, [sp, #0x10]
+0x0100186b30  add      x29, sp, #0x10
+0x0100186b34  mov      x19, x0
+0x0100186b38  bl       #0x10018a308
+0x0100186b3c  mov      x1, x0
+0x0100186b40  mov      x0, x19
+0x0100186b44  ldp      x29, x30, [sp, #0x10]
+0x0100186b48  ldp      x20, x19, [sp], #0x20
+0x0100186b4c  autibsp  

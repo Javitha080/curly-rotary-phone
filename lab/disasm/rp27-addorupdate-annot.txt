@@ -1,0 +1,545 @@
+0x01000a1c7c  pacibsp  
+0x01000a1c80  sub      sp, sp, #0x90
+0x01000a1c84  stp      x28, x27, [sp, #0x30]
+0x01000a1c88  stp      x26, x25, [sp, #0x40]
+0x01000a1c8c  stp      x24, x23, [sp, #0x50]
+0x01000a1c90  stp      x22, x21, [sp, #0x60]
+0x01000a1c94  stp      x20, x19, [sp, #0x70]
+0x01000a1c98  stp      x29, x30, [sp, #0x80]
+0x01000a1c9c  add      x29, sp, #0x80
+0x01000a1ca0  mov      x22, x0
+0x01000a1ca4  bl       #0x1001b72cc  ; -> _objc_retain_x2
+0x01000a1ca8  mov      x19, x0
+0x01000a1cac  mov      x20, x0
+0x01000a1cb0  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1cb4  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1cb8  mov      x21, x0
+0x01000a1cbc  bl       #0x1001c38e0  ; -> [sel length]
+0x01000a1cc0  mov      x23, x0
+0x01000a1cc4  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1cc8  cmp      x23, #0x10
+0x01000a1ccc  b.ne     #0x1000a1f78
+0x01000a1cd0  mov      x0, x20
+0x01000a1cd4  bl       #0x1001c1100  ; -> [sel edPKData]
+0x01000a1cd8  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1cdc  mov      x21, x0
+0x01000a1ce0  bl       #0x1001c38e0  ; -> [sel length]
+0x01000a1ce4  mov      x23, x0
+0x01000a1ce8  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1cec  cmp      x23, #0x20
+0x01000a1cf0  b.ne     #0x1000a1fc8
+0x01000a1cf4  mov      x0, x20
+0x01000a1cf8  bl       #0x1001c2260  ; -> [sel identifier]
+0x01000a1cfc  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1d00  mov      x21, x0
+0x01000a1d04  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1d08  cbnz     x21, #0x1000a1d40
+0x01000a1d0c  adrp     x8, #0x100272000
+0x01000a1d10  ldr      x0, [x8, #0x448]
+0x01000a1d14  bl       #0x1001b7f00  ; -> [sel UUID]
+0x01000a1d18  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1d1c  mov      x21, x0
+0x01000a1d20  bl       #0x1001b7f20  ; -> [sel UUIDString]
+0x01000a1d24  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1d28  mov      x23, x0
+0x01000a1d2c  mov      x0, x20
+0x01000a1d30  mov      x2, x23
+0x01000a1d34  bl       #0x1001c8720  ; -> [sel setIdentifier:]
+0x01000a1d38  bl       #0x1001b71cc  ; -> _objc_release_x23
+0x01000a1d3c  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1d40  mov      x0, x20
+0x01000a1d44  bl       #0x1001c2440  ; -> [sel idsDeviceID]
+0x01000a1d48  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1d4c  mov      x21, x0
+0x01000a1d50  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1d54  cbnz     x21, #0x1000a1d78
+0x01000a1d58  mov      x0, x20
+0x01000a1d5c  bl       #0x1001c2260  ; -> [sel identifier]
+0x01000a1d60  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1d64  mov      x21, x0
+0x01000a1d68  mov      x0, x20
+0x01000a1d6c  mov      x2, x21
+0x01000a1d70  bl       #0x1001c87c0  ; -> [sel setIdsDeviceID:]
+0x01000a1d74  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1d78  str      xzr, [sp, #0x28]
+0x01000a1d7c  add      x3, sp, #0x28
+0x01000a1d80  mov      x0, x22
+0x01000a1d84  mov      w2, #0xf
+0x01000a1d88  bl       #0x1001c22a0  ; -> [sel identitiesOfType:error:]
+0x01000a1d8c  mov      x29, x29
+0x01000a1d90  bl       #0x1001b743c  ; -> _objc_unsafeClaimAutoreleasedReturnValue
+0x01000a1d94  ldr      x8, [sp, #0x28]
+0x01000a1d98  bl       #0x1001b73bc  ; -> _objc_retain_x8
+0x01000a1d9c  mov      x27, x0
+0x01000a1da0  ldr      x0, [x22, #0x80]
+0x01000a1da4  cbz      x0, #0x1000a202c
+0x01000a1da8  bl       #0x1001bff40  ; -> [sel count]
+0x01000a1dac  cbz      x0, #0x1000a206c
+0x01000a1db0  str      x27, [sp, #0x18]
+0x01000a1db4  mov      x24, #0
+0x01000a1db8  mov      x25, #-1
+0x01000a1dbc  ldr      x0, [x22, #0x80]
+0x01000a1dc0  mov      x2, x24
+0x01000a1dc4  bl       #0x1001c4740  ; -> [sel objectAtIndexedSubscript:]
+0x01000a1dc8  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1dcc  mov      x23, x0
+0x01000a1dd0  bl       #0x1001c2260  ; -> [sel identifier]
+0x01000a1dd4  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1dd8  mov      x26, x0
+0x01000a1ddc  mov      x0, x20
+0x01000a1de0  bl       #0x1001c2260  ; -> [sel identifier]
+0x01000a1de4  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1de8  mov      x27, x0
+0x01000a1dec  mov      x0, x26
+0x01000a1df0  mov      x2, x27
+0x01000a1df4  bl       #0x1001c3440  ; -> [sel isEqual:]
+0x01000a1df8  mov      x28, x0
+0x01000a1dfc  bl       #0x1001b720c  ; -> _objc_release_x27
+0x01000a1e00  bl       #0x1001b71fc  ; -> _objc_release_x26
+0x01000a1e04  mov      x0, x23
+0x01000a1e08  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1e0c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1e10  mov      x27, x0
+0x01000a1e14  mov      x0, x20
+0x01000a1e18  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1e1c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1e20  mov      x21, x0
+0x01000a1e24  mov      x0, x27
+0x01000a1e28  mov      x2, x21
+0x01000a1e2c  bl       #0x1001c3440  ; -> [sel isEqual:]
+0x01000a1e30  mov      x26, x0
+0x01000a1e34  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1e38  bl       #0x1001b720c  ; -> _objc_release_x27
+0x01000a1e3c  tbnz     w28, #0, #0x1000a1e44
+0x01000a1e40  cbz      w26, #0x1000a1e88
+0x01000a1e44  mov      x0, x23
+0x01000a1e48  bl       #0x1001c1100  ; -> [sel edPKData]
+0x01000a1e4c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1e50  mov      x21, x0
+0x01000a1e54  mov      x0, x20
+0x01000a1e58  bl       #0x1001c1100  ; -> [sel edPKData]
+0x01000a1e5c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1e60  mov      x26, x0
+0x01000a1e64  mov      x0, x21
+0x01000a1e68  mov      x2, x26
+0x01000a1e6c  bl       #0x1001c3440  ; -> [sel isEqual:]
+0x01000a1e70  mov      x27, x0
+0x01000a1e74  bl       #0x1001b71fc  ; -> _objc_release_x26
+0x01000a1e78  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1e7c  tbz      w27, #0, #0x1000a213c
+0x01000a1e80  cmn      x25, #1
+0x01000a1e84  csel     x25, x24, x25, eq
+0x01000a1e88  bl       #0x1001b71cc  ; -> _objc_release_x23
+0x01000a1e8c  add      x24, x24, #1
+0x01000a1e90  ldr      x0, [x22, #0x80]
+0x01000a1e94  bl       #0x1001bff40  ; -> [sel count]
+0x01000a1e98  cmp      x24, x0
+0x01000a1e9c  b.lo     #0x1000a1dbc
+0x01000a1ea0  bl       #0x1001b72bc  ; -> _objc_retain_x19
+0x01000a1ea4  cmn      x25, #1
+0x01000a1ea8  ldr      x27, [sp, #0x18]
+0x01000a1eac  b.eq     #0x1000a2070
+0x01000a1eb0  mov      x26, x0
+0x01000a1eb4  ldr      x0, [x22, #0x80]
+0x01000a1eb8  mov      x2, x25
+0x01000a1ebc  bl       #0x1001c4740  ; -> [sel objectAtIndexedSubscript:]
+0x01000a1ec0  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1ec4  mov      x20, x0
+0x01000a1ec8  bl       #0x1001c05c0  ; -> [sel dateAdded]
+0x01000a1ecc  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1ed0  mov      x23, x0
+0x01000a1ed4  mov      x0, x20
+0x01000a1ed8  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1edc  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1ee0  mov      x24, x0
+0x01000a1ee4  bl       #0x1001b72dc  ; -> _objc_retain_x20
+0x01000a1ee8  mov      x20, x0
+0x01000a1eec  bl       #0x1001b71fc  ; -> _objc_release_x26
+0x01000a1ef0  mov      x0, x26
+0x01000a1ef4  bl       #0x1001c05c0  ; -> [sel dateAdded]
+0x01000a1ef8  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1efc  mov      x21, x0
+0x01000a1f00  mov      x0, x20
+0x01000a1f04  mov      x2, x21
+0x01000a1f08  bl       #0x1001c7d80  ; -> [sel setDateAdded:]
+0x01000a1f0c  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1f10  mov      x0, x26
+0x01000a1f14  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1f18  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1f1c  mov      x21, x0
+0x01000a1f20  mov      x0, x20
+0x01000a1f24  mov      x2, x21
+0x01000a1f28  bl       #0x1001c8000  ; -> [sel setDeviceIRKData:]
+0x01000a1f2c  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a1f30  ldr      x0, [x22, #0x80]
+0x01000a1f34  mov      x2, x20
+0x01000a1f38  mov      x3, x25
+0x01000a1f3c  bl       #0x1001c91e0  ; -> [sel setObject:atIndexedSubscript:]
+0x01000a1f40  adrp     x8, #0x100292000
+0x01000a1f44  ldr      w8, [x8, #0xb50]
+0x01000a1f48  cmp      w8, #0x1e
+0x01000a1f4c  b.gt     #0x1000a1f6c
+0x01000a1f50  cmn      w8, #1
+0x01000a1f54  b.ne     #0x1000a22f0
+0x01000a1f58  adrp     x0, #0x100292000
+0x01000a1f5c  add      x0, x0, #0xb50
+0x01000a1f60  mov      w1, #0x1e
+0x01000a1f64  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a1f68  cbnz     w0, #0x1000a22f0
+0x01000a1f6c  bl       #0x1001b719c  ; -> _objc_release_x20
+0x01000a1f70  mov      w26, #0
+0x01000a1f74  b        #0x1000a20d8
+0x01000a1f78  adrp     x8, #0x100292000
+0x01000a1f7c  ldr      w8, [x8, #0xb50]
+0x01000a1f80  cmp      w8, #0x5a
+0x01000a1f84  b.gt     #0x1000a1fa4
+0x01000a1f88  cmn      w8, #1
+0x01000a1f8c  b.ne     #0x1000a2210
+0x01000a1f90  adrp     x0, #0x100292000
+0x01000a1f94  add      x0, x0, #0xb50
+0x01000a1f98  mov      w1, #0x5a
+0x01000a1f9c  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a1fa0  cbnz     w0, #0x1000a2210
+0x01000a1fa4  mov      x0, x20
+0x01000a1fa8  bl       #0x1001c0b60  ; -> [sel deviceIRKData]
+0x01000a1fac  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a1fb0  mov      x20, x0
+0x01000a1fb4  bl       #0x1001c38e0  ; -> [sel length]
+0x01000a1fb8  str      x0, [sp]
+0x01000a1fbc  adrp     x1, #0x1001fe000
+0x01000a1fc0  add      x1, x1, #0x151  ; str 'Bad DeviceIRK length (%lu bytes)'
+0x01000a1fc4  b        #0x1000a2014
+0x01000a1fc8  adrp     x8, #0x100292000
+0x01000a1fcc  ldr      w8, [x8, #0xb50]
+0x01000a1fd0  cmp      w8, #0x5a
+0x01000a1fd4  b.gt     #0x1000a1ff4
+0x01000a1fd8  cmn      w8, #1
+0x01000a1fdc  b.ne     #0x1000a2268
+0x01000a1fe0  adrp     x0, #0x100292000
+0x01000a1fe4  add      x0, x0, #0xb50
+0x01000a1fe8  mov      w1, #0x5a
+0x01000a1fec  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a1ff0  cbnz     w0, #0x1000a2268
+0x01000a1ff4  mov      x0, x20
+0x01000a1ff8  bl       #0x1001c1100  ; -> [sel edPKData]
+0x01000a1ffc  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2000  mov      x20, x0
+0x01000a2004  bl       #0x1001c38e0  ; -> [sel length]
+0x01000a2008  str      x0, [sp]
+0x01000a200c  adrp     x1, #0x1001fe000
+0x01000a2010  add      x1, x1, #0x1b8  ; str 'Bad EdPK length (%lu bytes)'
+0x01000a2014  mov      w0, #-0x1a57
+0x01000a2018  bl       #0x10002b074
+0x01000a201c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2020  mov      x22, x0
+0x01000a2024  bl       #0x1001b719c  ; -> _objc_release_x20
+0x01000a2028  b        #0x1000a22ac
+0x01000a202c  adrp     x8, #0x100292000
+0x01000a2030  ldr      w8, [x8, #0xb50]
+0x01000a2034  cmp      w8, #0x5a
+0x01000a2038  b.gt     #0x1000a21e8
+0x01000a203c  cmn      w8, #1
+0x01000a2040  b.eq     #0x1000a21d4
+0x01000a2044  stp      x20, x27, [sp]
+0x01000a2048  adrp     x0, #0x100292000
+0x01000a204c  add      x0, x0, #0xb50
+0x01000a2050  adrp     x1, #0x1001fe000
+0x01000a2054  add      x1, x1, #0xdd  ; str '-[RPIdentityDaemon _addOrUpdateAdHocPairedIdentity:]'
+0x01000a2058  adrp     x3, #0x1001fe000
+0x01000a205c  add      x3, x3, #0x1d4
+0x01000a2060  mov      w2, #0x5a
+0x01000a2064  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01000a2068  b        #0x1000a21e8
+0x01000a206c  bl       #0x1001b72bc  ; -> _objc_retain_x19
+0x01000a2070  ldr      x0, [x22, #0x80]
+0x01000a2074  cbnz     x0, #0x1000a2098
+0x01000a2078  adrp     x8, #0x100271000
+0x01000a207c  ldr      x0, [x8, #0xf60]
+0x01000a2080  bl       #0x1001bec60  ; -> [sel array]
+0x01000a2084  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2088  ldr      x8, [x22, #0x80]
+0x01000a208c  str      x0, [x22, #0x80]
+0x01000a2090  bl       #0x1001b722c  ; -> _objc_release_x8
+0x01000a2094  ldr      x0, [x22, #0x80]
+0x01000a2098  mov      x2, x20
+0x01000a209c  bl       #0x1001be420  ; -> [sel addObject:]
+0x01000a20a0  adrp     x8, #0x100292000
+0x01000a20a4  ldr      w8, [x8, #0xb50]
+0x01000a20a8  cmp      w8, #0x1e
+0x01000a20ac  b.gt     #0x1000a20cc
+0x01000a20b0  cmn      w8, #1
+0x01000a20b4  b.ne     #0x1000a22e4
+0x01000a20b8  adrp     x0, #0x100292000
+0x01000a20bc  add      x0, x0, #0xb50
+0x01000a20c0  mov      w1, #0x1e
+0x01000a20c4  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a20c8  cbnz     w0, #0x1000a22e4
+0x01000a20cc  mov      x23, #0
+0x01000a20d0  mov      x24, #0
+0x01000a20d4  mov      w26, #1
+0x01000a20d8  str      xzr, [sp, #0x20]
+0x01000a20dc  add      x3, sp, #0x20
+0x01000a20e0  mov      x0, x22
+0x01000a20e4  mov      x2, x20
+0x01000a20e8  bl       #0x1001c6700  ; -> [sel saveIdentity:error:]
+0x01000a20ec  mov      x21, x0
+0x01000a20f0  ldr      x8, [sp, #0x20]
+0x01000a20f4  bl       #0x1001b73bc  ; -> _objc_retain_x8
+0x01000a20f8  mov      x25, x0
+0x01000a20fc  tbz      w21, #0, #0x1000a2128
+0x01000a2100  adrp     x8, #0x100271000
+0x01000a2104  ldr      x0, [x8, #0xe18]
+0x01000a2108  bl       #0x1001ca7a0  ; -> [sel sharedDaemon]
+0x01000a210c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2110  mov      x21, x0
+0x01000a2114  mov      w2, #0x4000
+0x01000a2118  bl       #0x1001c4e40  ; -> [sel postDaemonInfoChanges:]
+0x01000a211c  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a2120  mov      x22, #0
+0x01000a2124  b        #0x1000a2254
+0x01000a2128  tbz      w26, #0, #0x1000a217c
+0x01000a212c  ldr      x0, [x22, #0x80]
+0x01000a2130  mov      x2, x20
+0x01000a2134  bl       #0x1001c5ea0  ; -> [sel removeObjectIdenticalTo:]
+0x01000a2138  b        #0x1000a2194
+0x01000a213c  adrp     x8, #0x100292000
+0x01000a2140  ldr      w8, [x8, #0xb50]
+0x01000a2144  cmp      w8, #0x5a
+0x01000a2148  b.gt     #0x1000a2288
+0x01000a214c  cmn      w8, #1
+0x01000a2150  b.eq     #0x1000a2274
+0x01000a2154  stp      x23, x20, [sp]
+0x01000a2158  adrp     x0, #0x100292000
+0x01000a215c  add      x0, x0, #0xb50
+0x01000a2160  adrp     x1, #0x1001fe000
+0x01000a2164  add      x1, x1, #0xdd  ; str '-[RPIdentityDaemon _addOrUpdateAdHocPairedIdentity:]'
+0x01000a2168  adrp     x3, #0x1001fe000
+0x01000a216c  add      x3, x3, #0x22f
+0x01000a2170  mov      w2, #0x5a
+0x01000a2174  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01000a2178  b        #0x1000a2288
+0x01000a217c  mov      x0, x20
+0x01000a2180  mov      x2, x23
+0x01000a2184  bl       #0x1001c7d80  ; -> [sel setDateAdded:]
+0x01000a2188  mov      x0, x20
+0x01000a218c  mov      x2, x24
+0x01000a2190  bl       #0x1001c8000  ; -> [sel setDeviceIRKData:]
+0x01000a2194  adrp     x8, #0x100292000
+0x01000a2198  ldr      w8, [x8, #0xb50]
+0x01000a219c  cmp      w8, #0x5a
+0x01000a21a0  b.gt     #0x1000a2230
+0x01000a21a4  cmn      w8, #1
+0x01000a21a8  b.eq     #0x1000a221c
+0x01000a21ac  stp      x20, x25, [sp]
+0x01000a21b0  adrp     x0, #0x100292000
+0x01000a21b4  add      x0, x0, #0xb50
+0x01000a21b8  adrp     x1, #0x1001fe000
+0x01000a21bc  add      x1, x1, #0xdd  ; str '-[RPIdentityDaemon _addOrUpdateAdHocPairedIdentity:]'
+0x01000a21c0  adrp     x3, #0x1001fe000
+0x01000a21c4  add      x3, x3, #0x303
+0x01000a21c8  mov      w2, #0x5a
+0x01000a21cc  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01000a21d0  b        #0x1000a2230
+0x01000a21d4  adrp     x0, #0x100292000
+0x01000a21d8  add      x0, x0, #0xb50
+0x01000a21dc  mov      w1, #0x5a
+0x01000a21e0  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a21e4  cbnz     w0, #0x1000a2044
+0x01000a21e8  cbz      x27, #0x1000a21f4
+0x01000a21ec  bl       #0x1001b734c  ; -> _objc_retain_x27
+0x01000a21f0  b        #0x1000a2208
+0x01000a21f4  adrp     x1, #0x1001fe000
+0x01000a21f8  add      x1, x1, #0x20b  ; str 'Ad-hoc paired identities not loaded'
+0x01000a21fc  mov      w0, #-0x1a6a
+0x01000a2200  bl       #0x10002b074
+0x01000a2204  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2208  mov      x22, x0
+0x01000a220c  b        #0x1000a22a8
+0x01000a2210  mov      x0, x20
+0x01000a2214  bl       #0x1001a2310
+0x01000a2218  b        #0x1000a1fa4
+0x01000a221c  adrp     x0, #0x100292000
+0x01000a2220  add      x0, x0, #0xb50
+0x01000a2224  mov      w1, #0x5a
+0x01000a2228  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a222c  cbnz     w0, #0x1000a21ac
+0x01000a2230  cbz      x25, #0x1000a223c
+0x01000a2234  bl       #0x1001b732c  ; -> _objc_retain_x25
+0x01000a2238  b        #0x1000a2250
+0x01000a223c  adrp     x1, #0x1001fe000
+0x01000a2240  add      x1, x1, #0x338  ; str 'Saving ad-hoc paired identity failed'
+0x01000a2244  mov      w0, #-0x1a6a
+0x01000a2248  bl       #0x10002b074
+0x01000a224c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2250  mov      x22, x0
+0x01000a2254  bl       #0x1001b71ec  ; -> _objc_release_x25
+0x01000a2258  bl       #0x1001b71dc  ; -> _objc_release_x24
+0x01000a225c  bl       #0x1001b71cc  ; -> _objc_release_x23
+0x01000a2260  bl       #0x1001b719c  ; -> _objc_release_x20
+0x01000a2264  b        #0x1000a22a8
+0x01000a2268  mov      x0, x20
+0x01000a226c  bl       #0x1001a2374
+0x01000a2270  b        #0x1000a1ff4
+0x01000a2274  adrp     x0, #0x100292000
+0x01000a2278  add      x0, x0, #0xb50
+0x01000a227c  mov      w1, #0x5a
+0x01000a2280  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a2284  cbnz     w0, #0x1000a2154
+0x01000a2288  adrp     x1, #0x1001fe000
+0x01000a228c  add      x1, x1, #0x276  ; str 'Identity matches an existing record with a different public key'
+0x01000a2290  mov      w0, #-0x1a4a
+0x01000a2294  bl       #0x10002b074
+0x01000a2298  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a229c  mov      x22, x0
+0x01000a22a0  bl       #0x1001b71cc  ; -> _objc_release_x23
+0x01000a22a4  ldr      x27, [sp, #0x18]
+0x01000a22a8  bl       #0x1001b720c  ; -> _objc_release_x27
+0x01000a22ac  bl       #0x1001b717c  ; -> _objc_release_x19
+0x01000a22b0  mov      x0, x22
+0x01000a22b4  ldp      x29, x30, [sp, #0x80]
+0x01000a22b8  ldp      x20, x19, [sp, #0x70]
+0x01000a22bc  ldp      x22, x21, [sp, #0x60]
+0x01000a22c0  ldp      x24, x23, [sp, #0x50]
+0x01000a22c4  ldp      x26, x25, [sp, #0x40]
+0x01000a22c8  ldp      x28, x27, [sp, #0x30]
+0x01000a22cc  add      sp, sp, #0x90
+0x01000a22d0  autibsp  
+0x01000a22d4  eor      x16, x30, x30, lsl #1
+0x01000a22d8  tbz      x16, #0x3e, #0x1000a22e0
+0x01000a22dc  brk      #0xc471
+0x01000a22e0  b        #0x1001b706c  ; -> _objc_autoreleaseReturnValue
+0x01000a22e4  mov      x0, x20
+0x01000a22e8  bl       #0x1001a240c
+0x01000a22ec  b        #0x1000a20cc
+0x01000a22f0  mov      x0, x20
+0x01000a22f4  bl       #0x1001a23d8
+0x01000a22f8  b        #0x1000a1f6c
+0x01000a22fc  pacibsp  
+0x01000a2300  sub      sp, sp, #0xd0
+0x01000a2304  stp      d9, d8, [sp, #0x80]
+0x01000a2308  stp      x24, x23, [sp, #0x90]
+0x01000a230c  stp      x22, x21, [sp, #0xa0]
+0x01000a2310  stp      x20, x19, [sp, #0xb0]
+0x01000a2314  stp      x29, x30, [sp, #0xc0]
+0x01000a2318  add      x29, sp, #0xc0
+0x01000a231c  bl       #0x1001b72cc  ; -> _objc_retain_x2
+0x01000a2320  mov      x19, x0
+0x01000a2324  adrp     x21, #0x100271000
+0x01000a2328  ldr      x0, [x21, #0xf70]
+0x01000a232c  bl       #0x1001b711c  ; -> _objc_opt_new
+0x01000a2330  add      x8, sp, #0x58
+0x01000a2334  adrp     x16, #0x100272000
+0x01000a2338  ldr      x16, [x16, #0x478]
+0x01000a233c  mov      x17, x8
+0x01000a2340  movk     x17, #0x6ae1, lsl #48
+0x01000a2344  pacda    x16, x17
+0x01000a2348  str      x16, [sp, #0x58]
+0x01000a234c  adrp     x9, #0x1001d7000
+0x01000a2350  ldr      d8, [x9, #0x3b0]
+0x01000a2354  str      d8, [sp, #0x60]
+0x01000a2358  add      x8, x8, #0x10
+0x01000a235c  adrp     x16, #0x1000a2000
+0x01000a2360  add      x16, x16, #0x528
+0x01000a2364  pacia    x16, x8
+0x01000a2368  adrp     x8, #0x10025e000
+0x01000a236c  add      x8, x8, #0xcf0
+0x01000a2370  stp      x16, x8, [sp, #0x68]
+0x01000a2374  bl       #0x1001b724c  ; -> _objc_retain
+0x01000a2378  mov      x20, x0
+0x01000a237c  str      x0, [sp, #0x78]
+0x01000a2380  add      x2, sp, #0x58
+0x01000a2384  mov      x0, x19
+0x01000a2388  bl       #0x1001c1360  ; -> [sel enumerateObjectsUsingBlock:]
+0x01000a238c  ldr      x0, [x21, #0xf70]
+0x01000a2390  bl       #0x1001b711c  ; -> _objc_opt_new
+0x01000a2394  mov      x21, x0
+0x01000a2398  adrp     x8, #0x100271000
+0x01000a239c  ldr      x0, [x8, #0xf60]
+0x01000a23a0  bl       #0x1001b711c  ; -> _objc_opt_new
+0x01000a23a4  mov      x22, x0
+0x01000a23a8  add      x8, sp, #0x28
+0x01000a23ac  adrp     x16, #0x100272000
+0x01000a23b0  ldr      x16, [x16, #0x478]
+0x01000a23b4  mov      x17, x8
+0x01000a23b8  movk     x17, #0x6ae1, lsl #48
+0x01000a23bc  pacda    x16, x17
+0x01000a23c0  str      x16, [sp, #0x28]
+0x01000a23c4  str      d8, [sp, #0x30]
+0x01000a23c8  add      x8, x8, #0x10
+0x01000a23cc  adrp     x16, #0x1000a2000
+0x01000a23d0  add      x16, x16, #0x650
+0x01000a23d4  pacia    x16, x8
+0x01000a23d8  adrp     x8, #0x10025e000
+0x01000a23dc  add      x8, x8, #0xd40
+0x01000a23e0  stp      x16, x8, [sp, #0x38]
+0x01000a23e4  bl       #0x1001b72ec  ; -> _objc_retain_x21
+0x01000a23e8  mov      x21, x0
+0x01000a23ec  str      x0, [sp, #0x48]
+0x01000a23f0  bl       #0x1001b72fc  ; -> _objc_retain_x22
+0x01000a23f4  mov      x22, x0
+0x01000a23f8  str      x0, [sp, #0x50]
+0x01000a23fc  add      x2, sp, #0x28
+0x01000a2400  mov      x0, x20
+0x01000a2404  bl       #0x1001c1340  ; -> [sel enumerateKeysAndObjectsUsingBlock:]
+0x01000a2408  mov      x0, x21
+0x01000a240c  bl       #0x1001bff40  ; -> [sel count]
+0x01000a2410  cbz      x0, #0x1000a2494
+0x01000a2414  mov      x0, x21
+0x01000a2418  bl       #0x1001bea00  ; -> [sel allValues]
+0x01000a241c  bl       #0x1001b707c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a2420  mov      x23, x0
+0x01000a2424  mov      x8, sp
+0x01000a2428  adrp     x16, #0x100272000
+0x01000a242c  ldr      x16, [x16, #0x478]
+0x01000a2430  mov      x17, x8
+0x01000a2434  movk     x17, #0x6ae1, lsl #48
+0x01000a2438  pacda    x16, x17
+0x01000a243c  str      x16, [sp]
+0x01000a2440  str      d8, [sp, #8]
+0x01000a2444  add      x8, x8, #0x10
+0x01000a2448  adrp     x16, #0x1000a2000
+0x01000a244c  add      x16, x16, #0x70c
+0x01000a2450  pacia    x16, x8
+0x01000a2454  adrp     x8, #0x10025e000
+0x01000a2458  add      x8, x8, #0xd90
+0x01000a245c  stp      x16, x8, [sp, #0x10]
+0x01000a2460  bl       #0x1001b72fc  ; -> _objc_retain_x22
+0x01000a2464  mov      x24, x0
+0x01000a2468  str      x0, [sp, #0x20]
+0x01000a246c  mov      x2, sp
+0x01000a2470  mov      x0, x23
+0x01000a2474  bl       #0x1001c1360  ; -> [sel enumerateObjectsUsingBlock:]
+0x01000a2478  bl       #0x1001b71cc  ; -> _objc_release_x23
+0x01000a247c  mov      x0, x24
+0x01000a2480  bl       #0x1001bfec0  ; -> [sel copy]
+0x01000a2484  mov      x23, x0
+0x01000a2488  ldr      x8, [sp, #0x20]
+0x01000a248c  bl       #0x1001b722c  ; -> _objc_release_x8
+0x01000a2490  b        #0x1000a24c8
+0x01000a2494  adrp     x8, #0x100292000
+0x01000a2498  ldr      w8, [x8, #0xb50]
+0x01000a249c  cmp      w8, #0x1e
+0x01000a24a0  b.gt     #0x1000a24c0
+0x01000a24a4  cmn      w8, #1
+0x01000a24a8  b.ne     #0x1000a2520
+0x01000a24ac  adrp     x0, #0x100292000
+0x01000a24b0  add      x0, x0, #0xb50
+0x01000a24b4  mov      w1, #0x1e
+0x01000a24b8  bl       #0x1001b638c  ; -> __LogCategory_Initialize
+0x01000a24bc  cbnz     w0, #0x1000a2520
+0x01000a24c0  bl       #0x1001b72bc  ; -> _objc_retain_x19
+0x01000a24c4  mov      x23, x0
+0x01000a24c8  ldr      x8, [sp, #0x50]
+0x01000a24cc  bl       #0x1001b722c  ; -> _objc_release_x8
+0x01000a24d0  ldr      x8, [sp, #0x48]
+0x01000a24d4  bl       #0x1001b722c  ; -> _objc_release_x8
+0x01000a24d8  bl       #0x1001b71bc  ; -> _objc_release_x22
+0x01000a24dc  bl       #0x1001b71ac  ; -> _objc_release_x21
+0x01000a24e0  ldr      x8, [sp, #0x78]
+0x01000a24e4  bl       #0x1001b722c  ; -> _objc_release_x8
+0x01000a24e8  bl       #0x1001b719c  ; -> _objc_release_x20
+0x01000a24ec  bl       #0x1001b717c  ; -> _objc_release_x19
+0x01000a24f0  mov      x0, x23
+0x01000a24f4  ldp      x29, x30, [sp, #0xc0]
+0x01000a24f8  ldp      x20, x19, [sp, #0xb0]
+0x01000a24fc  ldp      x22, x21, [sp, #0xa0]

@@ -1,0 +1,83 @@
+0x01000825d4  mov      x2, x20
+0x01000825d8  bl       #0x1001bae20  ; -> [sel isValidTimeStampSince:]
+0x01000825dc  mov      x19, x0
+0x01000825e0  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x01000825e4  mov      x0, x19
+0x01000825e8  ldp      x29, x30, [sp, #0x10]
+0x01000825ec  ldp      x20, x19, [sp], #0x20
+0x01000825f0  retab    
+0x01000825f4  pacibsp  
+0x01000825f8  stp      x29, x30, [sp, #-0x10]!
+0x01000825fc  mov      x29, sp
+0x0100082600  ldr      x0, [x0, #0x30]
+0x0100082604  bl       #0x1001c2c80  ; -> [sel timeIntervalSinceDate:]
+0x0100082608  fabs     d0, d0
+0x010008260c  fmov     d1, #30.00000000
+0x0100082610  fcmp     d0, d1
+0x0100082614  cset     w0, mi
+0x0100082618  ldp      x29, x30, [sp], #0x10
+0x010008261c  retab    
+0x0100082620  pacibsp  
+0x0100082624  sub      sp, sp, #0x90
+0x0100082628  stp      d9, d8, [sp, #0x20]
+0x010008262c  stp      x28, x27, [sp, #0x30]
+0x0100082630  stp      x26, x25, [sp, #0x40]
+0x0100082634  stp      x24, x23, [sp, #0x50]
+0x0100082638  stp      x22, x21, [sp, #0x60]
+0x010008263c  stp      x20, x19, [sp, #0x70]
+0x0100082640  stp      x29, x30, [sp, #0x80]
+0x0100082644  add      x29, sp, #0x80
+0x0100082648  mov      x21, x0
+0x010008264c  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x0100082650  mov      x19, x0
+0x0100082654  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x0100082658  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010008265c  mov      x20, x0
+0x0100082660  cbz      x0, #0x10008279c
+0x0100082664  ldr      x2, [x21, #0x20]
+0x0100082668  ldr      x3, [x21, #0x10]
+0x010008266c  str      xzr, [sp, #0x10]
+0x0100082670  add      x5, sp, #0x10
+0x0100082674  mov      x0, x19
+0x0100082678  mov      w4, #4
+0x010008267c  bl       #0x1001c37e0  ; -> [sel verifyAuthTag:data:type:error:]
+0x0100082680  mov      x23, x0
+0x0100082684  ldr      x8, [sp, #0x10]
+0x0100082688  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x010008268c  mov      x22, x0
+0x0100082690  cbz      w23, #0x1000827a4
+0x0100082694  ldr      x8, [x21, #0x30]
+0x0100082698  ldr      x24, [x21, #0x20]
+0x010008269c  ldr      x27, [x21, #0x10]
+0x01000826a0  adrp     x9, #0x100265000
+0x01000826a4  ldr      x23, [x9, #0xb80]
+0x01000826a8  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000826ac  mov      x25, x0
+0x01000826b0  bl       #0x1001aeacc  ; -> _objc_retain_x24
+0x01000826b4  mov      x26, x0
+0x01000826b8  bl       #0x1001aeafc  ; -> _objc_retain_x27
+0x01000826bc  mov      x24, x0
+0x01000826c0  mov      x0, x23
+0x01000826c4  bl       #0x1001ae7bc  ; -> _objc_alloc
+0x01000826c8  mov      w2, #0x2a
+0x01000826cc  bl       #0x1001b9f80  ; -> [sel initWithCapacity:]
+0x01000826d0  mov      x23, x0
+0x01000826d4  mov      x0, x25
+0x01000826d8  bl       #0x1001c2cc0  ; -> [sel timeIntervalSinceReferenceDate]
+0x01000826dc  mov      v8.16b, v0.16b
+0x01000826e0  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000826e4  fcvtzs   w8, d8
+0x01000826e8  str      w8, [sp, #0x1c]
+0x01000826ec  adrp     x8, #0x100265000
+0x01000826f0  ldr      x0, [x8, #0xb50]
+0x01000826f4  add      x2, sp, #0x1c
+0x01000826f8  mov      w3, #4
+0x01000826fc  bl       #0x1001b7bc0  ; -> [sel dataWithBytes:length:]
+0x0100082700  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100082704  mov      x25, x0
+0x0100082708  mov      x0, x23
+0x010008270c  mov      x2, x26
+0x0100082710  bl       #0x1001b61e0  ; -> [sel appendData:]
+0x0100082714  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x0100082718  mov      x0, x23
+0x010008271c  mov      x2, x24

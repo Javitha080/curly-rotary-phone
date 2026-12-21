@@ -1,0 +1,45 @@
+[*] LC_SYMTAB symoff=0x410ac8 nsyms=11239 stroff=0x43d518 strsize=172064
+[*] symtab file range 0x410ac8..0x43c938; strtab range 0x43d518..0x467538
+
+=== (1) section check ===
+  0x100420380  <__LINKEDIT / no section>
+  0x100420390  <__LINKEDIT / no section>
+  0x1004203b0  <__LINKEDIT / no section>
+  0x100437dd0  <__LINKEDIT / no section>
+
+=== (2) real nlist64 entries around the gate30 reads ===
+  [3976] file=0x420348 strx=0xec1c type=0x24 sect=1 desc=0x0 value=0x1002fcd50  _delete_an_item
+  [3977] file=0x420358 strx=0x1 type=0x24 sect=0 desc=0x0 value=0xe0  
+  [3978] file=0x420368 strx=0x1 type=0x4e sect=1 desc=0x0 value=0x1002fcd50  
+  [3979] file=0x420378 strx=0x1 type=0x2e sect=1 desc=0x0 value=0x1002fce30  
+  [3980] file=0x420388 strx=0x4961 type=0x24 sect=1 desc=0x0 value=0x1002fce30  _handle_activate
+  [3981] file=0x420398 strx=0x1 type=0x24 sect=0 desc=0x0 value=0x1c78  
+  [3982] file=0x4203a8 strx=0x1 type=0x4e sect=1 desc=0x0 value=0x1002fce30  
+  [3983] file=0x4203b8 strx=0x1 type=0x2e sect=1 desc=0x0 value=0x1002feaa8  
+  [3984] file=0x4203c8 strx=0xec2c type=0x24 sect=1 desc=0x0 value=0x1002feaa8  ___handle_activate_block_invoke
+  [10028] file=0x437d88 strx=0x4903 type=0xf sect=1 desc=0x0 value=0x1003218d0  _getRecertInfoFromData
+  [10029] file=0x437d98 strx=0x491a type=0xf sect=1 desc=0x0 value=0x1003213fc  _getSessionActivationRecordFromData
+  [10030] file=0x437da8 strx=0x493e type=0xf sect=1 desc=0x0 value=0x1002ecaec  _get_device_class
+  [10031] file=0x437db8 strx=0x4950 type=0xf sect=1 desc=0x0 value=0x1002ec804  _get_device_type
+  [10032] file=0x437dc8 strx=0x4961 type=0xf sect=1 desc=0x0 value=0x1002fce30  _handle_activate
+  [10033] file=0x437dd8 strx=0x4972 type=0xf sect=1 desc=0x0 value=0x1002fc178  _handle_deactivate
+  [10034] file=0x437de8 strx=0x4985 type=0xf sect=1 desc=0x0 value=0x1002fef74  _handle_recert
+  [10035] file=0x437df8 strx=0x4994 type=0xf sect=1 desc=0x0 value=0x1002fef1c  _handle_unbrick
+  [10036] file=0x437e08 strx=0x49a4 type=0xf sect=1 desc=0x0 value=0x100325d20  _hasPrimaryICloudAccount
+  [10037] file=0x437e18 strx=0x49bd type=0xf sect=1 desc=0x0 value=0x1002ecaa4  _has_internal_diagnostics
+  [10038] file=0x437e28 strx=0x49d7 type=0xf sect=5 desc=0x0 value=0x100353f48  _iPhoneActivationPEM
+  [10039] file=0x437e38 strx=0x49ec type=0xf sect=5 desc=0x0 value=0x100354528  _iPhoneActivationPEMLen
+
+=== (3) names for the strx values inside the alternating qwords ===
+  strx=0x4950 -> '_get_device_type'
+  strx=0x4961 -> '_handle_activate'
+  strx=0x4972 -> '_handle_deactivate'
+  strx=0x4985 -> '_handle_recert'
+  strx=0x4994 -> '_handle_unbrick'
+  strx=0x49a4 -> '_hasPrimaryICloudAccount'
+
+=== (4) every symbol whose value is 0x1002fce30 ===
+  [3979] file=0x420378 strx=0x1 type=0x2e sect=1 desc=0x0  ''
+  [3980] file=0x420388 strx=0x4961 type=0x24 sect=1 desc=0x0  '_handle_activate'
+  [3982] file=0x4203a8 strx=0x1 type=0x4e sect=1 desc=0x0  ''
+  [10032] file=0x437dc8 strx=0x4961 type=0xf sect=1 desc=0x0  '_handle_activate'

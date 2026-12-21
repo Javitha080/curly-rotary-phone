@@ -1,0 +1,705 @@
+# range_1002e5900_1002e6400  0x1002e5900..0x1002e6400  (0xb00 bytes, 704 insns)
+0x1002e5900: add      x8, x8, #0x550
+0x1002e5904: ldr      x21, [x8]
+0x1002e5908: ldr      x0, [sp, #0x20]
+0x1002e590c: mov      x2, x21
+0x1002e5910: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e5914: mov      x29, x29
+0x1002e5918: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e591c: str      x0, [sp, #0x28]
+0x1002e5920: ldr      x0, [sp, #0x28]
+0x1002e5924: bl       #0x100002480  ; -> _isNSString
+0x1002e5928: mov      x29, x29
+0x1002e592c: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5930: cmp      x0, #0
+0x1002e5934: cset     w22, eq
+0x1002e5938: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e593c: cbnz     w22, #0x1002e5a5c
+0x1002e5940: adrp     x8, #0x1003d1000
+0x1002e5944: add      x8, x8, #0x428
+0x1002e5948: ldr      x21, [x8]
+0x1002e594c: ldr      x0, [sp, #0x20]
+0x1002e5950: mov      x2, x21
+0x1002e5954: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e5958: mov      x29, x29
+0x1002e595c: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5960: str      x0, [sp, #0x18]
+0x1002e5964: ldr      x0, [sp, #0x18]
+0x1002e5968: cbz      x0, #0x1002e5ac4
+0x1002e596c: bl       #0x10033a108  ; -> _isNSDictionary
+0x1002e5970: mov      x29, x29
+0x1002e5974: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5978: cmp      x0, #0
+0x1002e597c: cset     w22, eq
+0x1002e5980: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5984: tbnz     w22, #0, #0x1002e5c98
+0x1002e5988: adrp     x8, #0x1003d1000
+0x1002e598c: add      x8, x8, #0x438
+0x1002e5990: ldr      x21, [x8]
+0x1002e5994: ldr      x0, [sp, #0x18]
+0x1002e5998: mov      x2, x21
+0x1002e599c: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e59a0: mov      x29, x29
+0x1002e59a4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e59a8: mov      x22, x0
+0x1002e59ac: bl       #0x10000240c  ; -> _isNSNumber
+0x1002e59b0: mov      x29, x29
+0x1002e59b4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e59b8: mov      x23, x0
+0x1002e59bc: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e59c0: mov      x0, x22
+0x1002e59c4: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e59c8: cbz      x23, #0x1002e5ac4
+0x1002e59cc: ldr      x0, [sp, #0x18]
+0x1002e59d0: mov      x2, x21
+0x1002e59d4: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e59d8: mov      x29, x29
+0x1002e59dc: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e59e0: mov      x22, x0
+0x1002e59e4: bl       #0x10034fac0  ; -> _objc_msgSend$boolValue
+0x1002e59e8: mov      x21, x0
+0x1002e59ec: mov      x0, x22
+0x1002e59f0: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e59f4: b        #0x1002e5ac8  ; -> ___init_lockdown_server_block_invoke+0x508
+0x1002e59f8: adrp     x8, #0x1003d1000
+0x1002e59fc: add      x8, x8, #0x640
+0x1002e5a00: ldr      x1, [x8]
+0x1002e5a04: ldur     x8, [x29, #-0xe0]
+0x1002e5a08: add      x0, x8, #0x28
+0x1002e5a0c: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e5a10: adrp     x8, #0x1003d1000
+0x1002e5a14: add      x8, x8, #0x120
+0x1002e5a18: ldr      x2, [x8]
+0x1002e5a1c: adrp     x0, #0x1003b6000
+0x1002e5a20: add      x0, x0, #0x299
+0x1002e5a24: adrp     x5, #0x1003ee000
+0x1002e5a28: add      x5, x5, #0x128  ; STR 'Invalid request.'
+0x1002e5a2c: mov      w1, #0x73
+0x1002e5a30: mov      x3, #-2
+0x1002e5a34: mov      x4, #0
+0x1002e5a38: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e5a3c: mov      x29, x29
+0x1002e5a40: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5a44: mov      x26, #0
+0x1002e5a48: mov      x27, #0
+0x1002e5a4c: mov      x28, #0
+0x1002e5a50: mov      x23, #0
+0x1002e5a54: str      xzr, [sp, #0x18]
+0x1002e5a58: b        #0x1002e57b4  ; -> ___init_lockdown_server_block_invoke+0x1f4
+0x1002e5a5c: adrp     x8, #0x1003d1000
+0x1002e5a60: add      x8, x8, #0x640
+0x1002e5a64: ldr      x1, [x8]
+0x1002e5a68: ldur     x8, [x29, #-0xe0]
+0x1002e5a6c: add      x0, x8, #0x28
+0x1002e5a70: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e5a74: adrp     x8, #0x1003d1000
+0x1002e5a78: add      x8, x8, #0x120
+0x1002e5a7c: ldr      x2, [x8]
+0x1002e5a80: str      x21, [sp]
+0x1002e5a84: adrp     x0, #0x1003b6000
+0x1002e5a88: add      x0, x0, #0x299
+0x1002e5a8c: adrp     x5, #0x1003ee000
+0x1002e5a90: add      x5, x5, #0x148  ; STR 'Request missing required key: %@'
+0x1002e5a94: mov      w1, #0x7a
+0x1002e5a98: mov      x3, #-2
+0x1002e5a9c: mov      x4, #0
+0x1002e5aa0: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e5aa4: mov      x29, x29
+0x1002e5aa8: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5aac: mov      x26, #0
+0x1002e5ab0: mov      x27, #0
+0x1002e5ab4: mov      x28, #0
+0x1002e5ab8: mov      x23, #0
+0x1002e5abc: str      xzr, [sp, #0x18]
+0x1002e5ac0: b        #0x1002e5d04  ; -> ___init_lockdown_server_block_invoke+0x744
+0x1002e5ac4: mov      w21, #0
+0x1002e5ac8: adrp     x0, #0x1003b6000
+0x1002e5acc: add      x0, x0, #0x299
+0x1002e5ad0: ldr      x8, [sp, #0x28]
+0x1002e5ad4: stp      x19, x8, [sp]
+0x1002e5ad8: adrp     x2, #0x1003ee000
+0x1002e5adc: add      x2, x2, #0x188  ; STR 'Host connection (%@): %@'
+0x1002e5ae0: mov      w1, #0
+0x1002e5ae4: bl       #0x1002d7aec  ; -> _maLog
+0x1002e5ae8: adrp     x8, #0x1003d1000
+0x1002e5aec: add      x8, x8, #0x558
+0x1002e5af0: ldr      x2, [x8]
+0x1002e5af4: ldr      x0, [sp, #0x28]
+0x1002e5af8: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e5afc: tbnz     w0, #0, #0x1002e5b18
+0x1002e5b00: adrp     x8, #0x1003d1000
+0x1002e5b04: add      x8, x8, #0x570
+0x1002e5b08: ldr      x2, [x8]
+0x1002e5b0c: ldr      x0, [sp, #0x28]
+0x1002e5b10: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e5b14: cbz      w0, #0x1002e5d0c
+0x1002e5b18: cbz      w21, #0x1002e5bbc
+0x1002e5b1c: ldr      x21, [x20, #0x20]
+0x1002e5b20: add      x8, sp, #0x208
+0x1002e5b24: adrp     x16, #0x1003fb000
+0x1002e5b28: ldr      x16, [x16, #0x498]
+0x1002e5b2c: mov      x17, x8
+0x1002e5b30: movk     x17, #0x6ae1, lsl #48
+0x1002e5b34: pacda    x16, x17
+0x1002e5b38: str      x16, [sp, #0x208]
+0x1002e5b3c: adrp     x9, #0x100353000
+0x1002e5b40: ldr      d0, [x9, #0x8a0]
+0x1002e5b44: str      d0, [sp, #0x210]
+0x1002e5b48: add      x8, x8, #0x10
+0x1002e5b4c: adrp     x16, #0x1002e6000
+0x1002e5b50: add      x16, x16, #0x548
+0x1002e5b54: pacia    x16, x8
+0x1002e5b58: adrp     x8, #0x1003d0000
+0x1002e5b5c: add      x8, x8, #0x358
+0x1002e5b60: str      x16, [sp, #0x218]
+0x1002e5b64: str      x8, [sp, #0x220]
+0x1002e5b68: sub      x8, x29, #0xe8
+0x1002e5b6c: sub      x9, x29, #0xb8
+0x1002e5b70: str      x8, [sp, #0x230]
+0x1002e5b74: str      x9, [sp, #0x238]
+0x1002e5b78: ldr      x8, [sp, #0x30]
+0x1002e5b7c: str      x8, [sp, #0x240]
+0x1002e5b80: mov      x0, x19
+0x1002e5b84: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e5b88: str      x0, [sp, #0x228]
+0x1002e5b8c: add      x2, sp, #0x208
+0x1002e5b90: mov      x0, x21
+0x1002e5b94: bl       #0x100350060  ; -> _objc_msgSend$createActivationInfoWithCompletionBlock:
+0x1002e5b98: mov      x25, #0
+0x1002e5b9c: mov      x22, #0
+0x1002e5ba0: mov      x23, #0
+0x1002e5ba4: mov      x28, #0
+0x1002e5ba8: mov      x27, #0
+0x1002e5bac: mov      x21, #0
+0x1002e5bb0: mov      x26, #0
+0x1002e5bb4: ldr      x0, [sp, #0x228]
+0x1002e5bb8: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e5bbc: adrp     x8, #0x1003d1000
+0x1002e5bc0: add      x8, x8, #0x648
+0x1002e5bc4: ldr      x2, [x8]
+0x1002e5bc8: ldr      x0, [sp, #0x20]
+0x1002e5bcc: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e5bd0: mov      x29, x29
+0x1002e5bd4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5bd8: mov      x22, x0
+0x1002e5bdc: bl       #0x10033a1f0  ; -> _isNSData
+0x1002e5be0: mov      x29, x29
+0x1002e5be4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5be8: mov      x21, x0
+0x1002e5bec: mov      x0, x22
+0x1002e5bf0: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5bf4: ldr      x22, [x20, #0x20]
+0x1002e5bf8: add      x8, sp, #0x1c8
+0x1002e5bfc: adrp     x16, #0x1003fb000
+0x1002e5c00: ldr      x16, [x16, #0x498]
+0x1002e5c04: mov      x17, x8
+0x1002e5c08: movk     x17, #0x6ae1, lsl #48
+0x1002e5c0c: pacda    x16, x17
+0x1002e5c10: str      x16, [sp, #0x1c8]
+0x1002e5c14: adrp     x9, #0x100353000
+0x1002e5c18: ldr      d0, [x9, #0x8a0]
+0x1002e5c1c: str      d0, [sp, #0x1d0]
+0x1002e5c20: add      x8, x8, #0x10
+0x1002e5c24: adrp     x16, #0x1002e6000
+0x1002e5c28: add      x16, x16, #0x6f8
+0x1002e5c2c: pacia    x16, x8
+0x1002e5c30: adrp     x8, #0x1003d0000
+0x1002e5c34: add      x8, x8, #0x358
+0x1002e5c38: stp      x16, x8, [sp, #0x1d8]
+0x1002e5c3c: sub      x8, x29, #0xe8
+0x1002e5c40: sub      x9, x29, #0xb8
+0x1002e5c44: stp      x8, x9, [sp, #0x1f0]
+0x1002e5c48: ldr      x8, [sp, #0x30]
+0x1002e5c4c: str      x8, [sp, #0x200]
+0x1002e5c50: mov      x0, x19
+0x1002e5c54: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e5c58: str      x0, [sp, #0x1e8]
+0x1002e5c5c: add      x4, sp, #0x1c8
+0x1002e5c60: mov      x0, x22
+0x1002e5c64: mov      x2, x21
+0x1002e5c68: ldr      x3, [sp, #0x18]
+0x1002e5c6c: bl       #0x1003500c0  ; -> _objc_msgSend$createTunnel1ActivationInfo:options:withCompletionBlock:
+0x1002e5c70: mov      x25, #0
+0x1002e5c74: mov      x22, #0
+0x1002e5c78: mov      x23, #0
+0x1002e5c7c: mov      x28, #0
+0x1002e5c80: mov      x27, #0
+0x1002e5c84: mov      x26, #0
+0x1002e5c88: ldr      x0, [sp, #0x1e8]
+0x1002e5c8c: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5c90: mov      x24, x25
+0x1002e5c94: b        #0x1002e57f8  ; -> ___init_lockdown_server_block_invoke+0x238
+0x1002e5c98: adrp     x22, #0x1003ee000
+0x1002e5c9c: add      x22, x22, #0x168  ; STR 'Invalid request value for key %@.'
+0x1002e5ca0: mov      w23, #0x82
+0x1002e5ca4: adrp     x24, #0x1003b6000
+0x1002e5ca8: add      x24, x24, #0x299
+0x1002e5cac: adrp     x8, #0x1003d1000
+0x1002e5cb0: add      x8, x8, #0x640
+0x1002e5cb4: ldr      x1, [x8]
+0x1002e5cb8: ldur     x8, [x29, #-0xe0]
+0x1002e5cbc: add      x0, x8, #0x28
+0x1002e5cc0: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e5cc4: adrp     x8, #0x1003d1000
+0x1002e5cc8: add      x8, x8, #0x120
+0x1002e5ccc: ldr      x2, [x8]
+0x1002e5cd0: str      x21, [sp]
+0x1002e5cd4: mov      x0, x24
+0x1002e5cd8: mov      x1, x23
+0x1002e5cdc: mov      x3, #-2
+0x1002e5ce0: mov      x4, #0
+0x1002e5ce4: mov      x5, x22
+0x1002e5ce8: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e5cec: mov      x29, x29
+0x1002e5cf0: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5cf4: mov      x26, #0
+0x1002e5cf8: mov      x27, #0
+0x1002e5cfc: mov      x28, #0
+0x1002e5d00: mov      x23, #0
+0x1002e5d04: mov      x25, #0
+0x1002e5d08: b        #0x1002e57bc  ; -> ___init_lockdown_server_block_invoke+0x1fc
+0x1002e5d0c: adrp     x8, #0x1003d1000
+0x1002e5d10: add      x8, x8, #0x568
+0x1002e5d14: ldr      x2, [x8]
+0x1002e5d18: ldr      x0, [sp, #0x28]
+0x1002e5d1c: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e5d20: cbz      w0, #0x1002e5e60
+0x1002e5d24: adrp     x8, #0x1003d1000
+0x1002e5d28: add      x8, x8, #0x648
+0x1002e5d2c: ldr      x21, [x8]
+0x1002e5d30: ldr      x0, [sp, #0x20]
+0x1002e5d34: mov      x2, x21
+0x1002e5d38: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e5d3c: mov      x29, x29
+0x1002e5d40: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5d44: mov      x27, x0
+0x1002e5d48: bl       #0x10033a1f0  ; -> _isNSData
+0x1002e5d4c: mov      x29, x29
+0x1002e5d50: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5d54: cmp      x0, #0
+0x1002e5d58: cset     w22, eq
+0x1002e5d5c: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5d60: cbnz     w22, #0x1002e603c
+0x1002e5d64: str      xzr, [sp, #0x1c0]
+0x1002e5d68: add      x1, sp, #0x1c0
+0x1002e5d6c: mov      x0, x27
+0x1002e5d70: bl       #0x1003215d0  ; -> _getActivationRecordFromData
+0x1002e5d74: mov      x29, x29
+0x1002e5d78: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5d7c: mov      x26, x0
+0x1002e5d80: ldr      x0, [sp, #0x1c0]
+0x1002e5d84: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e5d88: mov      x24, x0
+0x1002e5d8c: cbz      x26, #0x1002e6144
+0x1002e5d90: adrp     x8, #0x1003d1000
+0x1002e5d94: add      x8, x8, #0x618
+0x1002e5d98: ldr      x21, [x20, #0x20]
+0x1002e5d9c: ldr      x8, [x8]
+0x1002e5da0: stp      x8, x26, [x29, #-0x70]
+0x1002e5da4: adrp     x8, #0x1003fb000
+0x1002e5da8: ldr      x0, [x8, #0x138]
+0x1002e5dac: sub      x2, x29, #0x68
+0x1002e5db0: sub      x3, x29, #0x70
+0x1002e5db4: mov      w4, #1
+0x1002e5db8: bl       #0x100350540  ; -> _objc_msgSend$dictionaryWithObjects:forKeys:count:
+0x1002e5dbc: mov      x29, x29
+0x1002e5dc0: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5dc4: mov      x22, x0
+0x1002e5dc8: add      x8, sp, #0x138
+0x1002e5dcc: adrp     x16, #0x1003fb000
+0x1002e5dd0: ldr      x16, [x16, #0x498]
+0x1002e5dd4: mov      x17, x8
+0x1002e5dd8: movk     x17, #0x6ae1, lsl #48
+0x1002e5ddc: pacda    x16, x17
+0x1002e5de0: str      x16, [sp, #0x138]
+0x1002e5de4: adrp     x9, #0x100353000
+0x1002e5de8: ldr      d0, [x9, #0x8a0]
+0x1002e5dec: str      d0, [sp, #0x140]
+0x1002e5df0: add      x8, x8, #0x10
+0x1002e5df4: adrp     x16, #0x1002e6000
+0x1002e5df8: add      x16, x16, #0x8d8
+0x1002e5dfc: pacia    x16, x8
+0x1002e5e00: adrp     x8, #0x1003d0000
+0x1002e5e04: add      x8, x8, #0x358
+0x1002e5e08: stp      x16, x8, [sp, #0x148]
+0x1002e5e0c: sub      x8, x29, #0xe8
+0x1002e5e10: sub      x9, x29, #0xb8
+0x1002e5e14: stp      x8, x9, [sp, #0x160]
+0x1002e5e18: ldr      x8, [sp, #0x30]
+0x1002e5e1c: str      x8, [sp, #0x170]
+0x1002e5e20: mov      x0, x19
+0x1002e5e24: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e5e28: str      x0, [sp, #0x158]
+0x1002e5e2c: add      x3, sp, #0x138
+0x1002e5e30: mov      x0, x21
+0x1002e5e34: mov      x2, x22
+0x1002e5e38: bl       #0x1003508c0  ; -> _objc_msgSend$handleActivationInfo:withCompletionBlock:
+0x1002e5e3c: mov      x0, x22
+0x1002e5e40: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5e44: mov      x22, #0
+0x1002e5e48: mov      x23, #0
+0x1002e5e4c: mov      x28, #0
+0x1002e5e50: mov      x21, #0
+0x1002e5e54: ldr      x0, [sp, #0x158]
+0x1002e5e58: mov      x25, x24
+0x1002e5e5c: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e5e60: adrp     x8, #0x1003d1000
+0x1002e5e64: add      x8, x8, #0x560
+0x1002e5e68: ldr      x2, [x8]
+0x1002e5e6c: ldr      x0, [sp, #0x28]
+0x1002e5e70: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e5e74: cbz      w0, #0x1002e5f8c
+0x1002e5e78: adrp     x8, #0x1003d1000
+0x1002e5e7c: add      x8, x8, #0x648
+0x1002e5e80: ldr      x21, [x8]
+0x1002e5e84: ldr      x0, [sp, #0x20]
+0x1002e5e88: mov      x2, x21
+0x1002e5e8c: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e5e90: mov      x29, x29
+0x1002e5e94: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5e98: mov      x26, x0
+0x1002e5e9c: bl       #0x10033a108  ; -> _isNSDictionary
+0x1002e5ea0: mov      x29, x29
+0x1002e5ea4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5ea8: cmp      x0, #0
+0x1002e5eac: cset     w22, eq
+0x1002e5eb0: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5eb4: cbnz     w22, #0x1002e62a8
+0x1002e5eb8: adrp     x8, #0x1003d1000
+0x1002e5ebc: add      x8, x8, #0x618
+0x1002e5ec0: ldr      x21, [x20, #0x20]
+0x1002e5ec4: ldr      x8, [x8]
+0x1002e5ec8: stp      x8, x26, [x29, #-0x80]
+0x1002e5ecc: adrp     x8, #0x1003fb000
+0x1002e5ed0: ldr      x0, [x8, #0x138]
+0x1002e5ed4: sub      x2, x29, #0x78
+0x1002e5ed8: sub      x3, x29, #0x80
+0x1002e5edc: mov      w4, #1
+0x1002e5ee0: bl       #0x100350540  ; -> _objc_msgSend$dictionaryWithObjects:forKeys:count:
+0x1002e5ee4: mov      x29, x29
+0x1002e5ee8: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e5eec: mov      x22, x0
+0x1002e5ef0: add      x8, sp, #0xf8
+0x1002e5ef4: adrp     x16, #0x1003fb000
+0x1002e5ef8: ldr      x16, [x16, #0x498]
+0x1002e5efc: mov      x17, x8
+0x1002e5f00: movk     x17, #0x6ae1, lsl #48
+0x1002e5f04: pacda    x16, x17
+0x1002e5f08: str      x16, [sp, #0xf8]
+0x1002e5f0c: adrp     x9, #0x100353000
+0x1002e5f10: ldr      d0, [x9, #0x8a0]
+0x1002e5f14: str      d0, [sp, #0x100]
+0x1002e5f18: add      x8, x8, #0x10
+0x1002e5f1c: adrp     x16, #0x1002e6000
+0x1002e5f20: add      x16, x16, #0x9ac
+0x1002e5f24: pacia    x16, x8
+0x1002e5f28: adrp     x8, #0x1003d0000
+0x1002e5f2c: add      x8, x8, #0x358
+0x1002e5f30: stp      x16, x8, [sp, #0x108]
+0x1002e5f34: sub      x8, x29, #0xe8
+0x1002e5f38: sub      x9, x29, #0xb8
+0x1002e5f3c: stp      x8, x9, [sp, #0x120]
+0x1002e5f40: ldr      x8, [sp, #0x30]
+0x1002e5f44: str      x8, [sp, #0x130]
+0x1002e5f48: mov      x0, x19
+0x1002e5f4c: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e5f50: str      x0, [sp, #0x118]
+0x1002e5f54: add      x3, sp, #0xf8
+0x1002e5f58: mov      x0, x21
+0x1002e5f5c: mov      x2, x22
+0x1002e5f60: bl       #0x1003508c0  ; -> _objc_msgSend$handleActivationInfo:withCompletionBlock:
+0x1002e5f64: mov      x0, x22
+0x1002e5f68: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e5f6c: mov      x25, #0
+0x1002e5f70: mov      x22, #0
+0x1002e5f74: mov      x23, #0
+0x1002e5f78: mov      x28, #0
+0x1002e5f7c: mov      x27, #0
+0x1002e5f80: mov      x21, #0
+0x1002e5f84: ldr      x0, [sp, #0x118]
+0x1002e5f88: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e5f8c: adrp     x8, #0x1003d1000
+0x1002e5f90: add      x8, x8, #0x580
+0x1002e5f94: ldr      x2, [x8]
+0x1002e5f98: ldr      x0, [sp, #0x28]
+0x1002e5f9c: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e5fa0: cbz      w0, #0x1002e6094
+0x1002e5fa4: ldr      x21, [x20, #0x20]
+0x1002e5fa8: add      x8, sp, #0xb8
+0x1002e5fac: adrp     x16, #0x1003fb000
+0x1002e5fb0: ldr      x16, [x16, #0x498]
+0x1002e5fb4: mov      x17, x8
+0x1002e5fb8: movk     x17, #0x6ae1, lsl #48
+0x1002e5fbc: pacda    x16, x17
+0x1002e5fc0: str      x16, [sp, #0xb8]
+0x1002e5fc4: adrp     x9, #0x100353000
+0x1002e5fc8: ldr      d0, [x9, #0x8a0]
+0x1002e5fcc: str      d0, [sp, #0xc0]
+0x1002e5fd0: add      x8, x8, #0x10
+0x1002e5fd4: adrp     x16, #0x1002e6000
+0x1002e5fd8: add      x16, x16, #0xa80
+0x1002e5fdc: pacia    x16, x8
+0x1002e5fe0: adrp     x8, #0x1003d0000
+0x1002e5fe4: add      x8, x8, #0x358
+0x1002e5fe8: stp      x16, x8, [sp, #0xc8]
+0x1002e5fec: sub      x8, x29, #0xe8
+0x1002e5ff0: sub      x9, x29, #0xb8
+0x1002e5ff4: stp      x8, x9, [sp, #0xe0]
+0x1002e5ff8: ldr      x8, [sp, #0x30]
+0x1002e5ffc: str      x8, [sp, #0xf0]
+0x1002e6000: mov      x0, x19
+0x1002e6004: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e6008: str      x0, [sp, #0xd8]
+0x1002e600c: add      x2, sp, #0xb8
+0x1002e6010: mov      x0, x21
+0x1002e6014: bl       #0x1003503c0  ; -> _objc_msgSend$deactivateDeviceWithCompletionBlock:
+0x1002e6018: mov      x25, #0
+0x1002e601c: mov      x22, #0
+0x1002e6020: mov      x23, #0
+0x1002e6024: mov      x28, #0
+0x1002e6028: mov      x27, #0
+0x1002e602c: mov      x21, #0
+0x1002e6030: mov      x26, #0
+0x1002e6034: ldr      x0, [sp, #0xd8]
+0x1002e6038: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e603c: adrp     x8, #0x1003d1000
+0x1002e6040: add      x8, x8, #0x640
+0x1002e6044: ldr      x1, [x8]
+0x1002e6048: ldur     x8, [x29, #-0xe0]
+0x1002e604c: add      x0, x8, #0x28
+0x1002e6050: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e6054: adrp     x8, #0x1003d1000
+0x1002e6058: add      x8, x8, #0x120
+0x1002e605c: ldr      x2, [x8]
+0x1002e6060: str      x21, [sp]
+0x1002e6064: adrp     x0, #0x1003b6000
+0x1002e6068: add      x0, x0, #0x354
+0x1002e606c: adrp     x5, #0x1003ee000
+0x1002e6070: add      x5, x5, #0x148  ; STR 'Request missing required key: %@'
+0x1002e6074: mov      w1, #0xbb
+0x1002e6078: mov      x3, #-2
+0x1002e607c: mov      x4, #0
+0x1002e6080: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e6084: mov      x29, x29
+0x1002e6088: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e608c: mov      x26, #0
+0x1002e6090: b        #0x1002e5cfc  ; -> ___init_lockdown_server_block_invoke+0x73c
+0x1002e6094: adrp     x8, #0x1003d1000
+0x1002e6098: add      x8, x8, #0x578
+0x1002e609c: ldr      x2, [x8]
+0x1002e60a0: ldr      x0, [sp, #0x28]
+0x1002e60a4: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e60a8: cbz      w0, #0x1002e62fc
+0x1002e60ac: ldr      x21, [x20, #0x20]
+0x1002e60b0: add      x8, sp, #0x78
+0x1002e60b4: adrp     x16, #0x1003fb000
+0x1002e60b8: ldr      x16, [x16, #0x498]
+0x1002e60bc: mov      x17, x8
+0x1002e60c0: movk     x17, #0x6ae1, lsl #48
+0x1002e60c4: pacda    x16, x17
+0x1002e60c8: str      x16, [sp, #0x78]
+0x1002e60cc: adrp     x9, #0x100353000
+0x1002e60d0: ldr      d0, [x9, #0x8a0]
+0x1002e60d4: str      d0, [sp, #0x80]
+0x1002e60d8: add      x8, x8, #0x10
+0x1002e60dc: adrp     x16, #0x1002e6000
+0x1002e60e0: add      x16, x16, #0xb54
+0x1002e60e4: pacia    x16, x8
+0x1002e60e8: adrp     x8, #0x1003d0000
+0x1002e60ec: add      x8, x8, #0x358
+0x1002e60f0: stp      x16, x8, [sp, #0x88]
+0x1002e60f4: sub      x8, x29, #0xe8
+0x1002e60f8: sub      x9, x29, #0xb8
+0x1002e60fc: stp      x8, x9, [sp, #0xa0]
+0x1002e6100: ldr      x8, [sp, #0x30]
+0x1002e6104: str      x8, [sp, #0xb0]
+0x1002e6108: mov      x0, x19
+0x1002e610c: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e6110: str      x0, [sp, #0x98]
+0x1002e6114: add      x2, sp, #0x78
+0x1002e6118: mov      x0, x21
+0x1002e611c: bl       #0x1003500e0  ; -> _objc_msgSend$createTunnel1SessionInfoWithCompletionBlock:
+0x1002e6120: mov      x25, #0
+0x1002e6124: mov      x22, #0
+0x1002e6128: mov      x23, #0
+0x1002e612c: mov      x28, #0
+0x1002e6130: mov      x27, #0
+0x1002e6134: mov      x21, #0
+0x1002e6138: mov      x26, #0
+0x1002e613c: ldr      x0, [sp, #0x98]
+0x1002e6140: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e6144: str      x24, [sp, #0x1b8]
+0x1002e6148: add      x1, sp, #0x1b8
+0x1002e614c: mov      x0, x27
+0x1002e6150: bl       #0x1003213fc  ; -> _getSessionActivationRecordFromData
+0x1002e6154: mov      x29, x29
+0x1002e6158: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e615c: mov      x26, x0
+0x1002e6160: ldr      x0, [sp, #0x1b8]
+0x1002e6164: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e6168: mov      x25, x0
+0x1002e616c: mov      x0, x24
+0x1002e6170: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e6174: cbz      x26, #0x1002e63ac
+0x1002e6178: adrp     x8, #0x1003d1000
+0x1002e617c: add      x8, x8, #0x430
+0x1002e6180: ldr      x21, [x8]
+0x1002e6184: ldr      x0, [sp, #0x20]
+0x1002e6188: mov      x2, x21
+0x1002e618c: bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x1002e6190: mov      x29, x29
+0x1002e6194: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e6198: mov      x28, x0
+0x1002e619c: cbz      x0, #0x1002e61c0
+0x1002e61a0: mov      x0, x28
+0x1002e61a4: bl       #0x10033a108  ; -> _isNSDictionary
+0x1002e61a8: mov      x29, x29
+0x1002e61ac: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e61b0: cmp      x0, #0
+0x1002e61b4: cset     w22, eq
+0x1002e61b8: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e61bc: cbnz     w22, #0x1002e6474
+0x1002e61c0: adrp     x8, #0x1003d1000
+0x1002e61c4: add      x8, x8, #0xb58
+0x1002e61c8: ldr      x21, [x8]
+0x1002e61cc: mov      x0, x28
+0x1002e61d0: mov      x2, x21
+0x1002e61d4: bl       #0x100351560  ; -> _objc_msgSend$objectForCaseInsensitiveKey:
+0x1002e61d8: mov      x29, x29
+0x1002e61dc: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e61e0: mov      x23, x0
+0x1002e61e4: bl       #0x100002480  ; -> _isNSString
+0x1002e61e8: mov      x29, x29
+0x1002e61ec: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e61f0: cmp      x0, #0
+0x1002e61f4: cset     w22, eq
+0x1002e61f8: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e61fc: cbnz     w22, #0x1002e6420
+0x1002e6200: adrp     x8, #0x1003fb000
+0x1002e6204: ldr      x0, [x8, #0x128]
+0x1002e6208: bl       #0x10034ef0c  ; -> IMPORT _objc_alloc
+0x1002e620c: mov      x2, x23
+0x1002e6210: mov      w3, #1
+0x1002e6214: bl       #0x100350a40  ; -> _objc_msgSend$initWithBase64EncodedString:options:
+0x1002e6218: mov      x22, x0
+0x1002e621c: cbz      x0, #0x1002e64cc
+0x1002e6220: ldr      x21, [x20, #0x20]
+0x1002e6224: add      x8, sp, #0x178
+0x1002e6228: adrp     x16, #0x1003fb000
+0x1002e622c: ldr      x16, [x16, #0x498]
+0x1002e6230: mov      x17, x8
+0x1002e6234: movk     x17, #0x6ae1, lsl #48
+0x1002e6238: pacda    x16, x17
+0x1002e623c: str      x16, [sp, #0x178]
+0x1002e6240: adrp     x9, #0x100353000
+0x1002e6244: ldr      d0, [x9, #0x8a0]
+0x1002e6248: str      d0, [sp, #0x180]
+0x1002e624c: add      x8, x8, #0x10
+0x1002e6250: adrp     x16, #0x1002e6000
+0x1002e6254: add      x16, x16, #0x804
+0x1002e6258: pacia    x16, x8
+0x1002e625c: adrp     x8, #0x1003d0000
+0x1002e6260: add      x8, x8, #0x358
+0x1002e6264: stp      x16, x8, [sp, #0x188]
+0x1002e6268: sub      x8, x29, #0xe8
+0x1002e626c: sub      x9, x29, #0xb8
+0x1002e6270: stp      x8, x9, [sp, #0x1a0]
+0x1002e6274: ldr      x8, [sp, #0x30]
+0x1002e6278: str      x8, [sp, #0x1b0]
+0x1002e627c: mov      x0, x19
+0x1002e6280: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e6284: str      x0, [sp, #0x198]
+0x1002e6288: add      x4, sp, #0x178
+0x1002e628c: mov      x0, x21
+0x1002e6290: mov      x2, x27
+0x1002e6294: mov      x3, x22
+0x1002e6298: bl       #0x1003508e0  ; -> _objc_msgSend$handleActivationInfoWithSession:activationSignature:completionBlock:
+0x1002e629c: mov      x21, #0
+0x1002e62a0: ldr      x0, [sp, #0x198]
+0x1002e62a4: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e62a8: adrp     x8, #0x1003d1000
+0x1002e62ac: add      x8, x8, #0x640
+0x1002e62b0: ldr      x1, [x8]
+0x1002e62b4: ldur     x8, [x29, #-0xe0]
+0x1002e62b8: add      x0, x8, #0x28
+0x1002e62bc: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e62c0: adrp     x8, #0x1003d1000
+0x1002e62c4: add      x8, x8, #0x120
+0x1002e62c8: ldr      x2, [x8]
+0x1002e62cc: str      x21, [sp]
+0x1002e62d0: adrp     x0, #0x1003b6000
+0x1002e62d4: add      x0, x0, #0x354
+0x1002e62d8: adrp     x5, #0x1003ee000
+0x1002e62dc: add      x5, x5, #0x148  ; STR 'Request missing required key: %@'
+0x1002e62e0: mov      w1, #0xfd
+0x1002e62e4: mov      x3, #-2
+0x1002e62e8: mov      x4, #0
+0x1002e62ec: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e62f0: mov      x29, x29
+0x1002e62f4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e62f8: b        #0x1002e5cf8  ; -> ___init_lockdown_server_block_invoke+0x738
+0x1002e62fc: adrp     x8, #0x1003d1000
+0x1002e6300: add      x8, x8, #0x588
+0x1002e6304: ldr      x2, [x8]
+0x1002e6308: ldr      x0, [sp, #0x28]
+0x1002e630c: bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x1002e6310: cbz      w0, #0x1002e6404
+0x1002e6314: ldr      x21, [x20, #0x20]
+0x1002e6318: add      x8, sp, #0x38
+0x1002e631c: adrp     x16, #0x1003fb000
+0x1002e6320: ldr      x16, [x16, #0x498]
+0x1002e6324: mov      x17, x8
+0x1002e6328: movk     x17, #0x6ae1, lsl #48
+0x1002e632c: pacda    x16, x17
+0x1002e6330: str      x16, [sp, #0x38]
+0x1002e6334: adrp     x9, #0x100353000
+0x1002e6338: ldr      d0, [x9, #0x8a0]
+0x1002e633c: str      d0, [sp, #0x40]
+0x1002e6340: add      x8, x8, #0x10
+0x1002e6344: adrp     x16, #0x1002e6000
+0x1002e6348: add      x16, x16, #0xc60
+0x1002e634c: pacia    x16, x8
+0x1002e6350: adrp     x8, #0x1003d0000
+0x1002e6354: add      x8, x8, #0x358
+0x1002e6358: stp      x16, x8, [sp, #0x48]
+0x1002e635c: sub      x8, x29, #0xe8
+0x1002e6360: sub      x9, x29, #0xb8
+0x1002e6364: stp      x8, x9, [sp, #0x60]
+0x1002e6368: ldr      x8, [sp, #0x30]
+0x1002e636c: str      x8, [sp, #0x70]
+0x1002e6370: mov      x0, x19
+0x1002e6374: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e6378: str      x0, [sp, #0x58]
+0x1002e637c: add      x2, sp, #0x38
+0x1002e6380: mov      x0, x21
+0x1002e6384: bl       #0x100350780  ; -> _objc_msgSend$getActivationStateWithCompletionBlock:
+0x1002e6388: mov      x25, #0
+0x1002e638c: mov      x22, #0
+0x1002e6390: mov      x23, #0
+0x1002e6394: mov      x28, #0
+0x1002e6398: mov      x27, #0
+0x1002e639c: mov      x21, #0
+0x1002e63a0: mov      x26, #0
+0x1002e63a4: ldr      x0, [sp, #0x58]
+0x1002e63a8: b        #0x1002e5c8c  ; -> ___init_lockdown_server_block_invoke+0x6cc
+0x1002e63ac: adrp     x8, #0x1003d1000
+0x1002e63b0: add      x8, x8, #0x640
+0x1002e63b4: ldr      x1, [x8]
+0x1002e63b8: ldur     x8, [x29, #-0xe0]
+0x1002e63bc: add      x0, x8, #0x28
+0x1002e63c0: bl       #0x10034f07c  ; -> IMPORT _objc_storeStrong
+0x1002e63c4: adrp     x8, #0x1003d1000
+0x1002e63c8: add      x8, x8, #0x120
+0x1002e63cc: ldr      x2, [x8]
+0x1002e63d0: adrp     x0, #0x1003b6000
+0x1002e63d4: add      x0, x0, #0x354
+0x1002e63d8: adrp     x5, #0x1003ee000
+0x1002e63dc: add      x5, x5, #0x1c8  ; STR 'Failed to extract activation record.'
+0x1002e63e0: mov      w1, #0xc4
+0x1002e63e4: mov      x3, #-2
+0x1002e63e8: mov      x4, x25
+0x1002e63ec: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e63f0: mov      x29, x29
+0x1002e63f4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e63f8: mov      x26, #0
+0x1002e63fc: mov      x28, #0

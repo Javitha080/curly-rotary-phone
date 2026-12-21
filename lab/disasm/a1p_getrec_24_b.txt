@@ -1,0 +1,129 @@
+0x0100321800  fe000094   bl       #0x100321bf8
+0x0100321804  fd031daa   mov      x29, x29
+0x0100321808  11b60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010032180c  f80300aa   mov      x24, x0
+0x0100321810  e00315aa   mov      x0, x21
+0x0100321814  feb50094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321818  f50318aa   mov      x21, x24
+0x010032181c  d30200b5   cbnz     x19, #0x100321874
+0x0100321820  19000014   b        #0x100321884
+0x0100321824  88050090   adrp     x8, #0x1003d1000
+0x0100321828  08810491   add      x8, x8, #0x120
+0x010032182c  020140f9   ldr      x2, [x8]
+0x0100321830  c00400f0   adrp     x0, #0x1003bc000
+0x0100321834  007c1291   add      x0, x0, #0x49f  ; cstr 'getActivationRecordFromData'
+0x0100321838  850600b0   adrp     x5, #0x1003f2000
+0x010032183c  a5a03591   add      x5, x5, #0xd68  ; CFSTR 'Input data is missing activation record.'
+0x0100321840  41168052   mov      w1, #0xb2
+0x0100321844  03008092   mov      x3, #-1
+0x0100321848  040080d2   mov      x4, #0
+0x010032184c  eb000094   bl       #0x100321bf8
+0x0100321850  fd031daa   mov      x29, x29
+0x0100321854  feb50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321858  f60300aa   mov      x22, x0
+0x010032185c  e00315aa   mov      x0, x21
+0x0100321860  ebb50094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321864  170080d2   mov      x23, #0
+0x0100321868  f50316aa   mov      x21, x22
+0x010032186c  f60318aa   mov      x22, x24
+0x0100321870  b30000b4   cbz      x19, #0x100321884
+0x0100321874  970000b5   cbnz     x23, #0x100321884
+0x0100321878  e00315aa   mov      x0, x21
+0x010032187c  ecb50094   bl       #0x10034f02c  ; -> _objc_retainAutorelease
+0x0100321880  750200f9   str      x21, [x19]
+0x0100321884  e00317aa   mov      x0, x23
+0x0100321888  edb50094   bl       #0x10034f03c  ; -> _objc_retainAutoreleaseReturnValue
+0x010032188c  e00316aa   mov      x0, x22
+0x0100321890  dfb50094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321894  e00314aa   mov      x0, x20
+0x0100321898  ddb50094   bl       #0x10034f00c  ; -> _objc_release
+0x010032189c  e00317aa   mov      x0, x23
+0x01003218a0  dbb50094   bl       #0x10034f00c  ; -> _objc_release
+0x01003218a4  e00315aa   mov      x0, x21
+0x01003218a8  d9b50094   bl       #0x10034f00c  ; -> _objc_release
+0x01003218ac  e00317aa   mov      x0, x23
+0x01003218b0  fd7b44a9   ldp      x29, x30, [sp, #0x40]
+0x01003218b4  f44f43a9   ldp      x20, x19, [sp, #0x30]
+0x01003218b8  f65742a9   ldp      x22, x21, [sp, #0x20]
+0x01003218bc  f85f41a9   ldp      x24, x23, [sp, #0x10]
+0x01003218c0  ff430191   add      sp, sp, #0x50
+0x01003218c4  ff0f5fd6   retab    
+0x01003218c8  160080d2   mov      x22, #0
+0x01003218cc  a5ffff17   b        #0x100321760
+0x01003218d0  7f2303d5   pacibsp  
+0x01003218d4  ffc301d1   sub      sp, sp, #0x70
+0x01003218d8  fa6702a9   stp      x26, x25, [sp, #0x20]
+0x01003218dc  f85f03a9   stp      x24, x23, [sp, #0x30]
+0x01003218e0  f65704a9   stp      x22, x21, [sp, #0x40]
+0x01003218e4  f44f05a9   stp      x20, x19, [sp, #0x50]
+0x01003218e8  fd7b06a9   stp      x29, x30, [sp, #0x60]
+0x01003218ec  fd830191   add      x29, sp, #0x60
+0x01003218f0  f40301aa   mov      x20, x1
+0x01003218f4  c80600d0   adrp     x8, #0x1003fb000
+0x01003218f8  085542f9   ldr      x8, [x8, #0x4a8]
+0x01003218fc  080140f9   ldr      x8, [x8]
+0x0100321900  e80f00f9   str      x8, [sp, #0x18]
+0x0100321904  c6b50094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100321908  f30300aa   mov      x19, x0
+0x010032190c  400600b4   cbz      x0, #0x1003219d4
+0x0100321910  c80600d0   adrp     x8, #0x1003fb000
+0x0100321914  002541f9   ldr      x0, [x8, #0x248]
+0x0100321918  ff0300f9   str      xzr, [sp]
+0x010032191c  e5030091   mov      x5, sp
+0x0100321920  e20313aa   mov      x2, x19
+0x0100321924  030080d2   mov      x3, #0
+0x0100321928  040080d2   mov      x4, #0
+0x010032192c  85bf0094   bl       #0x100351740  ; -> _objc_msgSend$propertyListWithData:options:format:error:
+0x0100321930  fd031daa   mov      x29, x29
+0x0100321934  c6b50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321938  f50300aa   mov      x21, x0
+0x010032193c  e00340f9   ldr      x0, [sp]
+0x0100321940  b7b50094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100321944  f60300aa   mov      x22, x0
+0x0100321948  e00315aa   mov      x0, x21
+0x010032194c  ef610094   bl       #0x10033a108
+0x0100321950  fd031daa   mov      x29, x29
+0x0100321954  beb50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321958  f70300aa   mov      x23, x0
+0x010032195c  acb50094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321960  170600b4   cbz      x23, #0x100321a20
+0x0100321964  820600b0   adrp     x2, #0x1003f2000
+0x0100321968  42203291   add      x2, x2, #0xc88  ; CFSTR 'certify-me-info'
+0x010032196c  e00315aa   mov      x0, x21
+0x0100321970  0cbf0094   bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x0100321974  fd031daa   mov      x29, x29
+0x0100321978  b5b50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010032197c  f70300aa   mov      x23, x0
+0x0100321980  e2610094   bl       #0x10033a108
+0x0100321984  fd031daa   mov      x29, x29
+0x0100321988  b1b50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010032198c  f80300aa   mov      x24, x0
+0x0100321990  9fb50094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321994  b80600b4   cbz      x24, #0x100321a68
+0x0100321998  88050090   adrp     x8, #0x1003d1000
+0x010032199c  08a11891   add      x8, x8, #0x628
+0x01003219a0  080140f9   ldr      x8, [x8]
+0x01003219a4  e8df00a9   stp      x8, x23, [sp, #8]
+0x01003219a8  c80600d0   adrp     x8, #0x1003fb000
+0x01003219ac  009d40f9   ldr      x0, [x8, #0x138]
+0x01003219b0  e2430091   add      x2, sp, #0x10
+0x01003219b4  e3230091   add      x3, sp, #8
+0x01003219b8  24008052   mov      w4, #1
+0x01003219bc  e1ba0094   bl       #0x100350540  ; -> _objc_msgSend$dictionaryWithObjects:forKeys:count:
+0x01003219c0  fd031daa   mov      x29, x29
+0x01003219c4  a2b50094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01003219c8  f80300aa   mov      x24, x0
+0x01003219cc  340700b5   cbnz     x20, #0x100321ab0
+0x01003219d0  3c000014   b        #0x100321ac0
+0x01003219d4  88050090   adrp     x8, #0x1003d1000
+0x01003219d8  08810491   add      x8, x8, #0x120
+0x01003219dc  020140f9   ldr      x2, [x8]
+0x01003219e0  c00400f0   adrp     x0, #0x1003bc000
+0x01003219e4  00901391   add      x0, x0, #0x4e4  ; cstr 'getRecertInfoFromData'
+0x01003219e8  450600f0   adrp     x5, #0x1003ec000
+0x01003219ec  a5201891   add      x5, x5, #0x608  ; CFSTR 'Invalid input.'
+0x01003219f0  41198052   mov      w1, #0xca
+0x01003219f4  23008092   mov      x3, #-2
+0x01003219f8  040080d2   mov      x4, #0
+0x01003219fc  7f000094   bl       #0x100321bf8
+

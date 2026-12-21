@@ -1,0 +1,125 @@
+# _lockcrypto_extract_public  0x1002e9158..0x1002e92e4  (0x18c bytes, 99 insns)
+0x1002e9158: pacibsp  
+0x1002e915c: sub      sp, sp, #0x50
+0x1002e9160: stp      x24, x23, [sp, #0x10]
+0x1002e9164: stp      x22, x21, [sp, #0x20]
+0x1002e9168: stp      x20, x19, [sp, #0x30]
+0x1002e916c: stp      x29, x30, [sp, #0x40]
+0x1002e9170: add      x29, sp, #0x40
+0x1002e9174: mov      x20, x1
+0x1002e9178: bl       #0x10034f01c  ; -> IMPORT _objc_retain
+0x1002e917c: mov      x19, x0
+0x1002e9180: str      xzr, [sp, #8]
+0x1002e9184: cbz      x0, #0x1002e91cc
+0x1002e9188: bl       #0x10034e66c  ; -> IMPORT _SecPolicyCreateBasicX509
+0x1002e918c: mov      x21, x0
+0x1002e9190: cbz      x0, #0x1002e9214
+0x1002e9194: add      x2, sp, #8
+0x1002e9198: mov      x0, x19
+0x1002e919c: mov      x1, x21
+0x1002e91a0: bl       #0x10034e6ec  ; -> IMPORT _SecTrustCreateWithCertificates
+0x1002e91a4: cbz      w0, #0x1002e92a8
+0x1002e91a8: adrp     x8, #0x1003d1000
+0x1002e91ac: add      x8, x8, #0x120
+0x1002e91b0: ldr      x2, [x8]
+0x1002e91b4: adrp     x0, #0x1003b6000
+0x1002e91b8: add      x0, x0, #0xa07
+0x1002e91bc: adrp     x5, #0x1003ee000
+0x1002e91c0: add      x5, x5, #0x628  ; STR 'Failed to create trust.'
+0x1002e91c4: mov      w1, #0x418
+0x1002e91c8: b        #0x1002e9234  ; -> _lockcrypto_extract_public+0xdc
+0x1002e91cc: adrp     x8, #0x1003d1000
+0x1002e91d0: add      x8, x8, #0x120
+0x1002e91d4: ldr      x2, [x8]
+0x1002e91d8: adrp     x0, #0x1003b6000
+0x1002e91dc: add      x0, x0, #0xa07
+0x1002e91e0: adrp     x5, #0x1003ec000
+0x1002e91e4: add      x5, x5, #0x608  ; STR 'Invalid input.'
+0x1002e91e8: mov      w1, #0x409
+0x1002e91ec: mov      x3, #-2
+0x1002e91f0: mov      x4, #0
+0x1002e91f4: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e91f8: mov      x29, x29
+0x1002e91fc: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9200: mov      x22, x0
+0x1002e9204: mov      x21, #0
+0x1002e9208: cbnz     x20, #0x1002e9250
+0x1002e920c: mov      x23, #0
+0x1002e9210: b        #0x1002e9260  ; -> _lockcrypto_extract_public+0x108
+0x1002e9214: adrp     x8, #0x1003d1000
+0x1002e9218: add      x8, x8, #0x120
+0x1002e921c: ldr      x2, [x8]
+0x1002e9220: adrp     x0, #0x1003b6000
+0x1002e9224: add      x0, x0, #0xa07
+0x1002e9228: adrp     x5, #0x1003ee000
+0x1002e922c: add      x5, x5, #0x608  ; STR 'Failed to create policy.'
+0x1002e9230: mov      w1, #0x40f
+0x1002e9234: mov      x3, #-1
+0x1002e9238: mov      x4, #0
+0x1002e923c: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e9240: mov      x29, x29
+0x1002e9244: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9248: mov      x22, x0
+0x1002e924c: cbz      x20, #0x1002e920c
+0x1002e9250: mov      x0, x22
+0x1002e9254: bl       #0x10034f02c  ; -> IMPORT _objc_retainAutorelease
+0x1002e9258: mov      x23, #0
+0x1002e925c: str      x22, [x20]
+0x1002e9260: ldr      x0, [sp, #8]
+0x1002e9264: cbz      x0, #0x1002e926c
+0x1002e9268: bl       #0x10034e29c  ; -> IMPORT _CFRelease
+0x1002e926c: str      xzr, [sp, #8]
+0x1002e9270: cbz      x21, #0x1002e927c
+0x1002e9274: mov      x0, x21
+0x1002e9278: bl       #0x10034e29c  ; -> IMPORT _CFRelease
+0x1002e927c: mov      x0, x22
+0x1002e9280: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e9284: mov      x0, x19
+0x1002e9288: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e928c: mov      x0, x23
+0x1002e9290: ldp      x29, x30, [sp, #0x40]
+0x1002e9294: ldp      x20, x19, [sp, #0x30]
+0x1002e9298: ldp      x22, x21, [sp, #0x20]
+0x1002e929c: ldp      x24, x23, [sp, #0x10]
+0x1002e92a0: add      sp, sp, #0x50
+0x1002e92a4: retab    
+0x1002e92a8: ldr      x0, [sp, #8]
+0x1002e92ac: bl       #0x10034e6dc  ; -> IMPORT _SecTrustCopyPublicKey
+0x1002e92b0: cbz      x0, #0x1002e92c0
+0x1002e92b4: mov      x23, x0
+0x1002e92b8: mov      x22, #0
+0x1002e92bc: b        #0x1002e9260  ; -> _lockcrypto_extract_public+0x108
+0x1002e92c0: adrp     x8, #0x1003d1000
+0x1002e92c4: add      x8, x8, #0x120
+0x1002e92c8: ldr      x2, [x8]
+0x1002e92cc: adrp     x0, #0x1003b6000
+0x1002e92d0: add      x0, x0, #0xa07
+0x1002e92d4: adrp     x5, #0x1003ee000
+0x1002e92d8: add      x5, x5, #0x5c8  ; STR 'Failed to copy public key.'
+0x1002e92dc: mov      w1, #0x421
+0x1002e92e0: b        #0x1002e9234  ; -> _lockcrypto_extract_public+0xdc
+
+# --- string refs ---
+0x1002e91c0 STR 'Failed to create trust.'
+0x1002e91e4 STR 'Invalid input.'
+0x1002e922c STR 'Failed to create policy.'
+0x1002e92d8 STR 'Failed to copy public key.'
+
+# --- calls ---
+0x1002e9178 bl IMPORT _objc_retain
+0x1002e9188 bl IMPORT _SecPolicyCreateBasicX509
+0x1002e91a0 bl IMPORT _SecTrustCreateWithCertificates
+0x1002e91c8 b _lockcrypto_extract_public+0xdc
+0x1002e91f4 bl _createMobileActivationError
+0x1002e91fc bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9210 b _lockcrypto_extract_public+0x108
+0x1002e923c bl _createMobileActivationError
+0x1002e9244 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9254 bl IMPORT _objc_retainAutorelease
+0x1002e9268 bl IMPORT _CFRelease
+0x1002e9278 bl IMPORT _CFRelease
+0x1002e9280 bl IMPORT _objc_release
+0x1002e9288 bl IMPORT _objc_release
+0x1002e92ac bl IMPORT _SecTrustCopyPublicKey
+0x1002e92bc b _lockcrypto_extract_public+0x108
+0x1002e92e0 b _lockcrypto_extract_public+0xdc

@@ -1,0 +1,120 @@
+0x0100185740  stp      x29, x30, [sp, #0x10]
+0x0100185744  add      x29, sp, #0x10
+0x0100185748  mov      x0, x20
+0x010018574c  ldr      w1, [x20, #0x30]
+0x0100185750  ldrh     w2, [x20, #0x34]
+0x0100185754  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100185758  mov      x20, x0
+0x010018575c  bl       #0x1001ac2cc  ; -> _$s7Network12NWParametersCACycfc
+0x0100185760  mov      x20, x0
+0x0100185764  mov      w0, #1
+0x0100185768  bl       #0x1001ac26c  ; -> _$s7Network12NWParametersC013includePeerToD0Sbvs
+0x010018576c  mov      x0, x20
+0x0100185770  ldp      x29, x30, [sp, #0x10]
+0x0100185774  ldp      x20, x19, [sp], #0x20
+0x0100185778  retab    
+0x010018577c  pacibsp  
+0x0100185780  sub      sp, sp, #0xd0
+0x0100185784  stp      x26, x25, [sp, #0x80]
+0x0100185788  stp      x24, x23, [sp, #0x90]
+0x010018578c  stp      x22, x21, [sp, #0xa0]
+0x0100185790  stp      x20, x19, [sp, #0xb0]
+0x0100185794  stp      x29, x30, [sp, #0xc0]
+0x0100185798  add      x29, sp, #0xc0
+0x010018579c  mov      x19, x20
+0x01001857a0  mov      x20, x5
+0x01001857a4  mov      x21, x4
+0x01001857a8  mov      x22, x3
+0x01001857ac  mov      x23, x2
+0x01001857b0  mov      x24, x1
+0x01001857b4  mov      x25, x0
+0x01001857b8  adrp     x8, #0x100213000
+0x01001857bc  add      x8, x8, #0x130  ; str 'application-service-pairing-context'
+0x01001857c0  sub      x26, x8, #0x20
+0x01001857c4  mov      x0, x3
+0x01001857c8  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001857cc  mov      x0, x20
+0x01001857d0  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001857d4  mov      x0, x24
+0x01001857d8  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001857dc  add      x8, sp, #0x10
+0x01001857e0  orr      x1, x26, #0x8000000000000000
+0x01001857e4  mov      x0, #0x23
+0x01001857e8  movk     x0, #0xd000, lsl #48
+0x01001857ec  mov      x2, x23
+0x01001857f0  mov      x3, x22
+0x01001857f4  mov      x4, x21
+0x01001857f8  mov      x5, x20
+0x01001857fc  mov      x6, x25
+0x0100185800  mov      x7, x24
+0x0100185804  bl       #0x100159578
+0x0100185808  add      x20, sp, #0x10
+0x010018580c  mov      x21, #0
+0x0100185810  bl       #0x100159c80
+0x0100185814  cbz      x21, #0x100185830
+0x0100185818  mov      x0, x21
+0x010018581c  bl       #0x1001aefac  ; -> _swift_errorRelease
+0x0100185820  add      x0, sp, #0x10
+0x0100185824  bl       #0x10011b948
+0x0100185828  mov      x20, #0
+0x010018582c  b        #0x10018593c
+0x0100185830  mov      x24, x0
+0x0100185834  mov      x0, #0
+0x0100185838  bl       #0x1001ac42c  ; -> _$s7Network13NWProtocolTCPC7OptionsCMa
+0x010018583c  ldr      w1, [x0, #0x30]
+0x0100185840  ldrh     w2, [x0, #0x34]
+0x0100185844  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100185848  mov      x20, x0
+0x010018584c  bl       #0x1001ac41c  ; -> _$s7Network13NWProtocolTCPC7OptionsCAEycfc
+0x0100185850  mov      x21, x0
+0x0100185854  mov      w0, #1
+0x0100185858  mov      x20, x21
+0x010018585c  bl       #0x1001ac3fc  ; -> _$s7Network13NWProtocolTCPC7OptionsC15enableKeepaliveSbvsTj
+0x0100185860  mov      w0, #2
+0x0100185864  bl       #0x1001ac3dc  ; -> _$s7Network13NWProtocolTCPC7OptionsC13keepaliveIdleSivsTj
+0x0100185868  mov      w0, #0xf
+0x010018586c  bl       #0x1001ac40c  ; -> _$s7Network13NWProtocolTCPC7OptionsC17connectionTimeoutSivsTj
+0x0100185870  mov      x0, #0
+0x0100185874  bl       #0x1001ac45c  ; -> _$s7Network13NWProtocolTLSC7OptionsCMa
+0x0100185878  mov      x20, x0
+0x010018587c  bl       #0x1001ae75c  ; -> _nw_swift_tls_record_create_options
+0x0100185880  mov      x22, x0
+0x0100185884  bl       #0x1001ac47c  ; -> _$s7Network17NWProtocolOptionsC6fromNWyACSgSo22OS_nw_protocol_options_pFZ
+0x0100185888  mov      x23, x0
+0x010018588c  mov      x0, x22
+0x0100185890  bl       #0x1001af35c  ; -> _swift_unknownObjectRelease
+0x0100185894  cbz      x23, #0x1001858ac
+0x0100185898  mov      x0, x23
+0x010018589c  mov      x1, x20
+0x01001858a0  bl       #0x1001aef8c  ; -> _swift_dynamicCastClass
+0x01001858a4  cbnz     x0, #0x1001858c8
+0x01001858a8  bl       #0x1001af14c  ; -> _swift_release_x23
+0x01001858ac  ldr      w1, [x20, #0x30]
+0x01001858b0  ldrh     w2, [x20, #0x34]
+0x01001858b4  mov      x0, x20
+0x01001858b8  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x01001858bc  mov      x20, x0
+0x01001858c0  bl       #0x1001ac44c  ; -> _$s7Network13NWProtocolTLSC7OptionsCAEycfc
+0x01001858c4  mov      x23, x0
+0x01001858c8  mov      x22, x0
+0x01001858cc  bl       #0x1001af25c  ; -> _swift_retain_x23
+0x01001858d0  mov      x20, x22
+0x01001858d4  bl       #0x1001ac43c  ; -> _$s7Network13NWProtocolTLSC7OptionsC016securityProtocolD0So23OS_sec_protocol_options_pvgTj
+0x01001858d8  mov      x20, x0
+0x01001858dc  mov      x1, x24
+0x01001858e0  bl       #0x1001aed0c  ; -> _sec_protocol_options_set_local_identity
+0x01001858e4  mov      x0, x20
+0x01001858e8  bl       #0x1001af35c  ; -> _swift_unknownObjectRelease
+0x01001858ec  bl       #0x1001af23c  ; -> _swift_retain_x21
+0x01001858f0  mov      x0, x22
+0x01001858f4  mov      x1, x21
+0x01001858f8  mov      x20, x19
+0x01001858fc  bl       #0x1001ac2bc  ; -> _$s7Network12NWParametersC3tls3tcpAcA13NWProtocolTLSC7OptionsCSg_AA0E3TCPCAHCtcfC
+0x0100185900  mov      x20, x0
+0x0100185904  mov      w0, #1
+0x0100185908  bl       #0x1001ac26c  ; -> _$s7Network12NWParametersC013includePeerToD0Sbvs
+0x010018590c  bl       #0x1001ac2ac  ; -> _$s7Network12NWParametersC2nwSo03OS_C11_parameters_pvg
+0x0100185910  mov      x19, x0
+0x0100185914  mov      w1, #0
+0x0100185918  bl       #0x1001ae67c  ; -> _nw_parameters_set_indefinite
+0x010018591c  mov      x0, x24

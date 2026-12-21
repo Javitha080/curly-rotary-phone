@@ -1,0 +1,134 @@
+0x0100328d08  7f2303d5   pacibsp  
+0x0100328d0c  ff4301d1   sub      sp, sp, #0x50
+0x0100328d10  f65702a9   stp      x22, x21, [sp, #0x20]
+0x0100328d14  f44f03a9   stp      x20, x19, [sp, #0x30]
+0x0100328d18  fd7b04a9   stp      x29, x30, [sp, #0x40]
+0x0100328d1c  fd030191   add      x29, sp, #0x40
+0x0100328d20  f40302aa   mov      x20, x2
+0x0100328d24  f30300aa   mov      x19, x0
+0x0100328d28  4ea30094   bl       #0x100351a60  ; -> _objc_msgSend$sessionQueue
+0x0100328d2c  fd031daa   mov      x29, x29
+0x0100328d30  c7980094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100328d34  f50300aa   mov      x21, x0
+0x0100328d38  cd970094   bl       #0x10034ec6c  ; -> _dispatch_assert_queue$V2
+0x0100328d3c  e00315aa   mov      x0, x21
+0x0100328d40  b3980094   bl       #0x10034f00c  ; -> _objc_release
+0x0100328d44  ff0f00f9   str      xzr, [sp, #0x18]
+0x0100328d48  ff1700b9   str      wzr, [sp, #0x14]
+0x0100328d4c  ff0700f9   str      xzr, [sp, #8]
+0x0100328d50  680640f9   ldr      x8, [x19, #8]
+0x0100328d54  c80000b4   cbz      x8, #0x100328d6c
+0x0100328d58  e00313aa   mov      x0, x19
+0x0100328d5c  119d0094   bl       #0x1003501a0  ; -> _objc_msgSend$currentSessionDuration
+0x0100328d60  74000037   tbnz     w20, #0, #0x100328d6c
+0x0100328d64  1fb404f1   cmp      x0, #0x12d
+0x0100328d68  23020054   b.lo     #0x100328dac
+0x0100328d6c  80008052   mov      w0, #4
+0x0100328d70  7f970094   bl       #0x10034eb6c  ; -> _clock_gettime_nsec_np
+0x0100328d74  601200f9   str      x0, [x19, #0x20]
+0x0100328d78  e0230091   add      x0, sp, #8
+0x0100328d7c  e1630091   add      x1, sp, #0x18
+0x0100328d80  e2530091   add      x2, sp, #0x14
+0x0100328d84  49600094   bl       #0x100340ea8
+0x0100328d88  e0020034   cbz      w0, #0x100328de4
+0x0100328d8c  c8040090   adrp     x8, #0x1003c0000
+0x0100328d90  08810091   add      x8, x8, #0x20  ; cstr '-[MobileActivationDaemon generateSession:]'
+0x0100328d94  e00300f9   str      x0, [sp]
+0x0100328d98  620600f0   adrp     x2, #0x1003f7000
+0x0100328d9c  42200b91   add      x2, x2, #0x2c8  ; CFSTR 'Failed to create handshake request message: %d'
+0x0100328da0  e00308aa   mov      x0, x8
+0x0100328da4  01008052   mov      w1, #0
+0x0100328da8  51bbfe97   bl       #0x1002d7aec
+0x0100328dac  140080d2   mov      x20, #0
+0x0100328db0  e00f40f9   ldr      x0, [sp, #0x18]
+0x0100328db4  400000b4   cbz      x0, #0x100328dbc
+0x0100328db8  dd600094   bl       #0x10034112c
+0x0100328dbc  e00740f9   ldr      x0, [sp, #8]
+0x0100328dc0  400000b4   cbz      x0, #0x100328dc8
+0x0100328dc4  2d610094   bl       #0x100341278
+0x0100328dc8  e00314aa   mov      x0, x20
+0x0100328dcc  90980094   bl       #0x10034f00c  ; -> _objc_release
+0x0100328dd0  fd7b44a9   ldp      x29, x30, [sp, #0x40]
+0x0100328dd4  f44f43a9   ldp      x20, x19, [sp, #0x30]
+0x0100328dd8  f65742a9   ldp      x22, x21, [sp, #0x20]
+0x0100328ddc  ff430191   add      sp, sp, #0x50
+0x0100328de0  ff0f5fd6   retab    
+0x0100328de4  880600f0   adrp     x8, #0x1003fb000
+0x0100328de8  009540f9   ldr      x0, [x8, #0x128]
+0x0100328dec  48980094   bl       #0x10034ef0c  ; -> _objc_alloc
+0x0100328df0  e20f40f9   ldr      x2, [sp, #0x18]
+0x0100328df4  e31740b9   ldr      w3, [sp, #0x14]
+0x0100328df8  229f0094   bl       #0x100350a80  ; -> _objc_msgSend$initWithBytes:length:
+0x0100328dfc  f40300aa   mov      x20, x0
+0x0100328e00  200200b4   cbz      x0, #0x100328e44
+0x0100328e04  c0040090   adrp     x0, #0x1003c0000
+0x0100328e08  00800091   add      x0, x0, #0x20  ; cstr '-[MobileActivationDaemon generateSession:]'
+0x0100328e0c  620600f0   adrp     x2, #0x1003f7000
+0x0100328e10  42a00b91   add      x2, x2, #0x2e8  ; CFSTR 'Generated new DRM session.'
+0x0100328e14  01008052   mov      w1, #0
+0x0100328e18  35bbfe97   bl       #0x1002d7aec
+0x0100328e1c  600640f9   ldr      x0, [x19, #8]
+0x0100328e20  400000b4   cbz      x0, #0x100328e28
+0x0100328e24  15610094   bl       #0x100341278
+0x0100328e28  e80740f9   ldr      x8, [sp, #8]
+0x0100328e2c  680600f9   str      x8, [x19, #8]
+0x0100328e30  ff0700f9   str      xzr, [sp, #8]
+0x0100328e34  60420091   add      x0, x19, #0x10
+0x0100328e38  e10314aa   mov      x1, x20
+0x0100328e3c  90980094   bl       #0x10034f07c  ; -> _objc_storeStrong
+0x0100328e40  dcffff17   b        #0x100328db0
+0x0100328e44  c0040090   adrp     x0, #0x1003c0000
+0x0100328e48  00800091   add      x0, x0, #0x20  ; cstr '-[MobileActivationDaemon generateSession:]'
+0x0100328e4c  220600b0   adrp     x2, #0x1003ed000
+0x0100328e50  42200791   add      x2, x2, #0x1c8  ; CFSTR 'Failed to create data.'
+0x0100328e54  01008052   mov      w1, #0
+0x0100328e58  25bbfe97   bl       #0x1002d7aec
+0x0100328e5c  d5ffff17   b        #0x100328db0
+0x0100328e60  7f2303d5   pacibsp  
+0x0100328e64  f44fbea9   stp      x20, x19, [sp, #-0x20]!
+0x0100328e68  fd7b01a9   stp      x29, x30, [sp, #0x10]
+0x0100328e6c  fd430091   add      x29, sp, #0x10
+0x0100328e70  f30300aa   mov      x19, x0
+0x0100328e74  fba20094   bl       #0x100351a60  ; -> _objc_msgSend$sessionQueue
+0x0100328e78  fd031daa   mov      x29, x29
+0x0100328e7c  74980094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100328e80  f40300aa   mov      x20, x0
+0x0100328e84  7a970094   bl       #0x10034ec6c  ; -> _dispatch_assert_queue$V2
+0x0100328e88  e00314aa   mov      x0, x20
+0x0100328e8c  60980094   bl       #0x10034f00c  ; -> _objc_release
+0x0100328e90  e00313aa   mov      x0, x19
+0x0100328e94  02008052   mov      w2, #0
+0x0100328e98  329e0094   bl       #0x100350760  ; -> _objc_msgSend$generateSession:
+0x0100328e9c  600640f9   ldr      x0, [x19, #8]
+0x0100328ea0  fd7b41a9   ldp      x29, x30, [sp, #0x10]
+0x0100328ea4  f44fc2a8   ldp      x20, x19, [sp], #0x20
+0x0100328ea8  ff0f5fd6   retab    
+0x0100328eac  7f2303d5   pacibsp  
+0x0100328eb0  f44fbea9   stp      x20, x19, [sp, #-0x20]!
+0x0100328eb4  fd7b01a9   stp      x29, x30, [sp, #0x10]
+0x0100328eb8  fd430091   add      x29, sp, #0x10
+0x0100328ebc  f30300aa   mov      x19, x0
+0x0100328ec0  e8a20094   bl       #0x100351a60  ; -> _objc_msgSend$sessionQueue
+0x0100328ec4  fd031daa   mov      x29, x29
+0x0100328ec8  61980094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100328ecc  f40300aa   mov      x20, x0
+0x0100328ed0  67970094   bl       #0x10034ec6c  ; -> _dispatch_assert_queue$V2
+0x0100328ed4  e00314aa   mov      x0, x20
+0x0100328ed8  4d980094   bl       #0x10034f00c  ; -> _objc_release
+0x0100328edc  e00313aa   mov      x0, x19
+0x0100328ee0  02008052   mov      w2, #0
+0x0100328ee4  1f9e0094   bl       #0x100350760  ; -> _objc_msgSend$generateSession:
+0x0100328ee8  600a40f9   ldr      x0, [x19, #0x10]
+0x0100328eec  fd7b41a9   ldp      x29, x30, [sp, #0x10]
+0x0100328ef0  f44fc2a8   ldp      x20, x19, [sp], #0x20
+0x0100328ef4  ff2303d5   autibsp  
+0x0100328ef8  d0071eca   eor      x16, x30, x30, lsl #1
+0x0100328efc  5000f0b6   tbz      x16, #0x3e, #0x100328f04
+0x0100328f00  208e38d4   brk      #0xc471
+0x0100328f04  4e980014   b        #0x10034f03c  ; -> _objc_retainAutoreleaseReturnValue
+0x0100328f08  7f2303d5   pacibsp  
+0x0100328f0c  f657bda9   stp      x22, x21, [sp, #-0x30]!
+0x0100328f10  f44f01a9   stp      x20, x19, [sp, #0x10]
+0x0100328f14  fd7b02a9   stp      x29, x30, [sp, #0x20]
+0x0100328f18  fd830091   add      x29, sp, #0x20
+0x0100328f1c  f30300aa   mov      x19, x0

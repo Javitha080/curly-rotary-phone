@@ -1,0 +1,36 @@
+0x010019e1b0  add      sp, sp, #0x20
+0x010019e1b4  retab    
+0x010019e1b8  pacibsp  
+0x010019e1bc  sub      sp, sp, #0x20
+0x010019e1c0  stp      x29, x30, [sp, #0x10]
+0x010019e1c4  add      x29, sp, #0x10
+0x010019e1c8  bl       #0x1001b70fc  ; -> _objc_opt_class
+0x010019e1cc  bl       #0x10001997c
+0x010019e1d0  adrp     x1, #0x1001f6000
+0x010019e1d4  add      x1, x1, #0xe65  ; str '+[RPNWClientEndpointContext contextFromNetworkRepresentation:]'
+0x010019e1d8  adrp     x3, #0x1001f6000
+0x010019e1dc  add      x3, x3, #0xed1  ; str 'Decoded %@, expected a dictionary'
+0x010019e1e0  mov      w2, #0x5a
+0x010019e1e4  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x010019e1e8  ldp      x29, x30, [sp, #0x10]
+0x010019e1ec  add      sp, sp, #0x20
+0x010019e1f0  retab    
+0x010019e1f4  pacibsp  
+0x010019e1f8  sub      sp, sp, #0x20
+0x010019e1fc  stp      x29, x30, [sp, #0x10]
+0x010019e200  add      x29, sp, #0x10
+0x010019e204  bl       #0x10001997c
+0x010019e208  adrp     x1, #0x1001f6000
+0x010019e20c  add      x1, x1, #0xe65  ; str '+[RPNWClientEndpointContext contextFromNetworkRepresentation:]'
+0x010019e210  adrp     x3, #0x1001f6000
+0x010019e214  add      x3, x3, #0xebc  ; str 'Unable to decode: %@'
+0x010019e218  mov      w2, #0x5a
+0x010019e21c  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x010019e220  ldp      x29, x30, [sp, #0x10]
+0x010019e224  add      sp, sp, #0x20
+0x010019e228  retab    
+0x010019e22c  pacibsp  
+0x010019e230  sub      sp, sp, #0x20
+0x010019e234  stp      x29, x30, [sp, #0x10]
+0x010019e238  add      x29, sp, #0x10
+0x010019e23c  bl       #0x10001997c

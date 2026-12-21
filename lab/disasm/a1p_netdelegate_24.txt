@@ -1,0 +1,155 @@
+0x01002f06a0  7f2303d5   pacibsp  
+0x01002f06a4  ffc301d1   sub      sp, sp, #0x70
+0x01002f06a8  fa6702a9   stp      x26, x25, [sp, #0x20]
+0x01002f06ac  f85f03a9   stp      x24, x23, [sp, #0x30]
+0x01002f06b0  f65704a9   stp      x22, x21, [sp, #0x40]
+0x01002f06b4  f44f05a9   stp      x20, x19, [sp, #0x50]
+0x01002f06b8  fd7b06a9   stp      x29, x30, [sp, #0x60]
+0x01002f06bc  fd830191   add      x29, sp, #0x60
+0x01002f06c0  f40304aa   mov      x20, x4
+0x01002f06c4  f50300aa   mov      x21, x0
+0x01002f06c8  e00303aa   mov      x0, x3
+0x01002f06cc  547a0194   bl       #0x10034f01c  ; -> _objc_retain
+0x01002f06d0  f30300aa   mov      x19, x0
+0x01002f06d4  e00314aa   mov      x0, x20
+0x01002f06d8  517a0194   bl       #0x10034f01c  ; -> _objc_retain
+0x01002f06dc  f40300aa   mov      x20, x0
+0x01002f06e0  e00313aa   mov      x0, x19
+0x01002f06e4  ef830194   bl       #0x1003516a0  ; -> _objc_msgSend$previousFailureCount
+0x01002f06e8  1f0400f1   cmp      x0, #1
+0x01002f06ec  ab040054   b.lt     #0x1002f0780
+0x01002f06f0  080700b0   adrp     x8, #0x1003d1000
+0x01002f06f4  08810491   add      x8, x8, #0x120
+0x01002f06f8  020140f9   ldr      x2, [x8]
+0x01002f06fc  200600f0   adrp     x0, #0x1003b7000
+0x01002f0700  00a43791   add      x0, x0, #0xde9  ; cstr '-[MANetworkServiceClientVersion URLSession:didReceiveChallenge:completionHandler:]'
+0x01002f0704  e50700f0   adrp     x5, #0x1003ef000
+0x01002f0708  a5201791   add      x5, x5, #0x5c8  ; CFSTR 'Previous challenge failures.'
+0x01002f070c  81078052   mov      w1, #0x3c
+0x01002f0710  03008092   mov      x3, #-1
+0x01002f0714  040080d2   mov      x4, #0
+0x01002f0718  38c50094   bl       #0x100321bf8
+0x01002f071c  fd031daa   mov      x29, x29
+0x01002f0720  4b7a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f0724  f60300aa   mov      x22, x0
+0x01002f0728  e00315aa   mov      x0, x21
+0x01002f072c  e20316aa   mov      x2, x22
+0x01002f0730  84850194   bl       #0x100351d40  ; -> _objc_msgSend$setLastNetworkError:
+0x01002f0734  e80314aa   mov      x8, x20
+0x01002f0738  090d41f8   ldr      x9, [x8, #0x10]!
+0x01002f073c  e00314aa   mov      x0, x20
+0x01002f0740  41008052   mov      w1, #2
+0x01002f0744  020080d2   mov      x2, #0
+0x01002f0748  28093fd7   blraa    x9, x8
+0x01002f074c  e00316aa   mov      x0, x22
+0x01002f0750  2f7a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f0754  e00314aa   mov      x0, x20
+0x01002f0758  2d7a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f075c  e00313aa   mov      x0, x19
+0x01002f0760  2b7a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f0764  fd7b46a9   ldp      x29, x30, [sp, #0x60]
+0x01002f0768  f44f45a9   ldp      x20, x19, [sp, #0x50]
+0x01002f076c  f65744a9   ldp      x22, x21, [sp, #0x40]
+0x01002f0770  f85f43a9   ldp      x24, x23, [sp, #0x30]
+0x01002f0774  fa6742a9   ldp      x26, x25, [sp, #0x20]
+0x01002f0778  ffc30191   add      sp, sp, #0x70
+0x01002f077c  ff0f5fd6   retab    
+0x01002f0780  e00313aa   mov      x0, x19
+0x01002f0784  f7830194   bl       #0x100351760  ; -> _objc_msgSend$protectionSpace
+0x01002f0788  fd031daa   mov      x29, x29
+0x01002f078c  307a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f0790  f60300aa   mov      x22, x0
+0x01002f0794  ab7c0194   bl       #0x10034fa40  ; -> _objc_msgSend$authenticationMethod
+0x01002f0798  fd031daa   mov      x29, x29
+0x01002f079c  2c7a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f07a0  f70300aa   mov      x23, x0
+0x01002f07a4  480800f0   adrp     x8, #0x1003fb000
+0x01002f07a8  082940f9   ldr      x8, [x8, #0x50]
+0x01002f07ac  020140f9   ldr      x2, [x8]
+0x01002f07b0  bc810194   bl       #0x100350ea0  ; -> _objc_msgSend$isEqualToString:
+0x01002f07b4  f80300aa   mov      x24, x0
+0x01002f07b8  e00317aa   mov      x0, x23
+0x01002f07bc  147a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f07c0  e00316aa   mov      x0, x22
+0x01002f07c4  127a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f07c8  98050036   tbz      w24, #0, #0x1002f0878
+0x01002f07cc  ff1f00b9   str      wzr, [sp, #0x1c]
+0x01002f07d0  e00313aa   mov      x0, x19
+0x01002f07d4  e3830194   bl       #0x100351760  ; -> _objc_msgSend$protectionSpace
+0x01002f07d8  fd031daa   mov      x29, x29
+0x01002f07dc  1c7a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f07e0  f60300aa   mov      x22, x0
+0x01002f07e4  87840194   bl       #0x100351a00  ; -> _objc_msgSend$serverTrust
+0x01002f07e8  e1730091   add      x1, sp, #0x1c
+0x01002f07ec  c4770194   bl       #0x10034e6fc  ; -> _SecTrustEvaluate
+0x01002f07f0  e00316aa   mov      x0, x22
+0x01002f07f4  067a0194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f07f8  e00315aa   mov      x0, x21
+0x01002f07fc  297c0194   bl       #0x10034f8a0  ; -> _objc_msgSend$allowInvalidCert
+0x01002f0800  c0000037   tbnz     w0, #0, #0x1002f0818
+0x01002f0804  f91f40b9   ldr      w25, [sp, #0x1c]
+0x01002f0808  3f070071   cmp      w25, #1
+0x01002f080c  60000054   b.eq     #0x1002f0818
+0x01002f0810  3f130071   cmp      w25, #4
+0x01002f0814  01040054   b.ne     #0x1002f0894
+0x01002f0818  480800f0   adrp     x8, #0x1003fb000
+0x01002f081c  153540f9   ldr      x21, [x8, #0x68]
+0x01002f0820  e00313aa   mov      x0, x19
+0x01002f0824  cf830194   bl       #0x100351760  ; -> _objc_msgSend$protectionSpace
+0x01002f0828  fd031daa   mov      x29, x29
+0x01002f082c  087a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f0830  f60300aa   mov      x22, x0
+0x01002f0834  73840194   bl       #0x100351a00  ; -> _objc_msgSend$serverTrust
+0x01002f0838  e20300aa   mov      x2, x0
+0x01002f083c  e00315aa   mov      x0, x21
+0x01002f0840  387e0194   bl       #0x100350120  ; -> _objc_msgSend$credentialForTrust:
+0x01002f0844  fd031daa   mov      x29, x29
+0x01002f0848  017a0194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f084c  f50300aa   mov      x21, x0
+0x01002f0850  e00316aa   mov      x0, x22
+0x01002f0854  ee790194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f0858  e80314aa   mov      x8, x20
+0x01002f085c  090d41f8   ldr      x9, [x8, #0x10]!
+0x01002f0860  e00314aa   mov      x0, x20
+0x01002f0864  010080d2   mov      x1, #0
+0x01002f0868  e20315aa   mov      x2, x21
+0x01002f086c  28093fd7   blraa    x9, x8
+0x01002f0870  e00315aa   mov      x0, x21
+0x01002f0874  b7ffff17   b        #0x1002f0750
+0x01002f0878  e80314aa   mov      x8, x20
+0x01002f087c  090d41f8   ldr      x9, [x8, #0x10]!
+0x01002f0880  e00314aa   mov      x0, x20
+0x01002f0884  21008052   mov      w1, #1
+0x01002f0888  020080d2   mov      x2, #0
+0x01002f088c  28093fd7   blraa    x9, x8
+0x01002f0890  b1ffff17   b        #0x1002f0754
+0x01002f0894  080700b0   adrp     x8, #0x1003d1000
+0x01002f0898  08810491   add      x8, x8, #0x120
+0x01002f089c  160140f9   ldr      x22, [x8]
+0x01002f08a0  e00313aa   mov      x0, x19
+0x01002f08a4  af830194   bl       #0x100351760  ; -> _objc_msgSend$protectionSpace
+0x01002f08a8  fd031daa   mov      x29, x29
+0x01002f08ac  e8790194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f08b0  f70300aa   mov      x23, x0
+0x01002f08b4  53840194   bl       #0x100351a00  ; -> _objc_msgSend$serverTrust
+0x01002f08b8  85770194   bl       #0x10034e6cc  ; -> _SecTrustCopyFailureDescription
+0x01002f08bc  f80300aa   mov      x24, x0
+0x01002f08c0  f90300a9   stp      x25, x0, [sp]
+0x01002f08c4  200600f0   adrp     x0, #0x1003b7000
+0x01002f08c8  00a43791   add      x0, x0, #0xde9  ; cstr '-[MANetworkServiceClientVersion URLSession:didReceiveChallenge:completionHandler:]'
+0x01002f08cc  e50700d0   adrp     x5, #0x1003ee000
+0x01002f08d0  a5201991   add      x5, x5, #0x648  ; CFSTR 'Failed to evaluate trust: %d (%@)'
+0x01002f08d4  61108052   mov      w1, #0x83
+0x01002f08d8  e20316aa   mov      x2, x22
+0x01002f08dc  03008092   mov      x3, #-1
+0x01002f08e0  040080d2   mov      x4, #0
+0x01002f08e4  c5c40094   bl       #0x100321bf8
+0x01002f08e8  fd031daa   mov      x29, x29
+0x01002f08ec  d8790194   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01002f08f0  f60300aa   mov      x22, x0
+0x01002f08f4  e00318aa   mov      x0, x24
+0x01002f08f8  c5790194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f08fc  e00317aa   mov      x0, x23
+0x01002f0900  c3790194   bl       #0x10034f00c  ; -> _objc_release
+0x01002f0904  89ffff17   b        #0x1002f0728
+

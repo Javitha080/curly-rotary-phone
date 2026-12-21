@@ -1,0 +1,29 @@
+0x010005fcec  bl       #0x1001b8200  ; -> [sel deviceIRKData]
+0x010005fcf0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010005fcf4  mov      x23, x0
+0x010005fcf8  mov      x0, x22
+0x010005fcfc  mov      x2, x23
+0x010005fd00  bl       #0x1001be9a0  ; -> [sel setAltIRK:]
+0x010005fd04  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x010005fd08  mov      x0, x19
+0x010005fd0c  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x010005fd10  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010005fd14  mov      x23, x0
+0x010005fd18  mov      x0, x22
+0x010005fd1c  mov      x2, x23
+0x010005fd20  bl       #0x1001c0e40  ; -> [sel setPublicKey:]
+0x010005fd24  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x010005fd28  tbz      w21, #1, #0x10005fd80
+0x010005fd2c  mov      x0, x19
+0x010005fd30  bl       #0x1001b87c0  ; -> [sel edSKData]
+0x010005fd34  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010005fd38  mov      x21, x0
+0x010005fd3c  mov      x0, x22
+0x010005fd40  mov      x2, x21
+0x010005fd44  bl       #0x1001c1220  ; -> [sel setSecretKey:]
+0x010005fd48  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x010005fd4c  mov      x0, x19
+0x010005fd50  bl       #0x1001be360  ; -> [sel sepPrivateKey]
+0x010005fd54  mov      x2, x0
+0x010005fd58  mov      x0, x22
+0x010005fd5c  bl       #0x1001bdc40  ; -> [sel rp_setSEPPrivateKey:]

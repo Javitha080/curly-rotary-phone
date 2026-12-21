@@ -1,0 +1,121 @@
+0x0100323e34  7f2303d5   pacibsp  
+0x0100323e38  ff4301d1   sub      sp, sp, #0x50
+0x0100323e3c  f85f01a9   stp      x24, x23, [sp, #0x10]
+0x0100323e40  f65702a9   stp      x22, x21, [sp, #0x20]
+0x0100323e44  f44f03a9   stp      x20, x19, [sp, #0x30]
+0x0100323e48  fd7b04a9   stp      x29, x30, [sp, #0x40]
+0x0100323e4c  fd030191   add      x29, sp, #0x40
+0x0100323e50  f40301aa   mov      x20, x1
+0x0100323e54  72ac0094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100323e58  f30300aa   mov      x19, x0
+0x0100323e5c  ab580094   bl       #0x10033a108
+0x0100323e60  fd031daa   mov      x29, x29
+0x0100323e64  7aac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323e68  f50300aa   mov      x21, x0
+0x0100323e6c  68ac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323e70  550700b4   cbz      x21, #0x100323f58
+0x0100323e74  680500d0   adrp     x8, #0x1003d1000
+0x0100323e78  08c12991   add      x8, x8, #0xa70
+0x0100323e7c  020140f9   ldr      x2, [x8]
+0x0100323e80  e00313aa   mov      x0, x19
+0x0100323e84  c7b50094   bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x0100323e88  fd031daa   mov      x29, x29
+0x0100323e8c  70ac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323e90  f60300aa   mov      x22, x0
+0x0100323e94  d7580094   bl       #0x10033a1f0
+0x0100323e98  fd031daa   mov      x29, x29
+0x0100323e9c  6cac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323ea0  f50300aa   mov      x21, x0
+0x0100323ea4  e00316aa   mov      x0, x22
+0x0100323ea8  59ac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323eac  b50600b4   cbz      x21, #0x100323f80
+0x0100323eb0  c8060090   adrp     x8, #0x1003fb000
+0x0100323eb4  002541f9   ldr      x0, [x8, #0x248]
+0x0100323eb8  ff0700f9   str      xzr, [sp, #8]
+0x0100323ebc  e5230091   add      x5, sp, #8
+0x0100323ec0  e20315aa   mov      x2, x21
+0x0100323ec4  030080d2   mov      x3, #0
+0x0100323ec8  040080d2   mov      x4, #0
+0x0100323ecc  1db60094   bl       #0x100351740  ; -> _objc_msgSend$propertyListWithData:options:format:error:
+0x0100323ed0  fd031daa   mov      x29, x29
+0x0100323ed4  5eac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323ed8  f60300aa   mov      x22, x0
+0x0100323edc  e00740f9   ldr      x0, [sp, #8]
+0x0100323ee0  4fac0094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100323ee4  f70300aa   mov      x23, x0
+0x0100323ee8  e00316aa   mov      x0, x22
+0x0100323eec  87580094   bl       #0x10033a108
+0x0100323ef0  fd031daa   mov      x29, x29
+0x0100323ef4  56ac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323ef8  f80300aa   mov      x24, x0
+0x0100323efc  44ac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323f00  f80500b5   cbnz     x24, #0x100323fbc
+0x0100323f04  680500d0   adrp     x8, #0x1003d1000
+0x0100323f08  08810491   add      x8, x8, #0x120
+0x0100323f0c  020140f9   ldr      x2, [x8]
+0x0100323f10  c00400b0   adrp     x0, #0x1003bc000
+0x0100323f14  001c3391   add      x0, x0, #0xcc7  ; cstr 'extract_account_token'
+0x0100323f18  650600f0   adrp     x5, #0x1003f2000
+0x0100323f1c  a5201591   add      x5, x5, #0x548  ; CFSTR 'Failed to serialize data.'
+0x0100323f20  21068052   mov      w1, #0x31
+0x0100323f24  03008092   mov      x3, #-1
+0x0100323f28  e40317aa   mov      x4, x23
+0x0100323f2c  33f7ff97   bl       #0x100321bf8
+0x0100323f30  fd031daa   mov      x29, x29
+0x0100323f34  46ac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323f38  f80300aa   mov      x24, x0
+0x0100323f3c  e00317aa   mov      x0, x23
+0x0100323f40  33ac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323f44  e00316aa   mov      x0, x22
+0x0100323f48  31ac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323f4c  160080d2   mov      x22, #0
+0x0100323f50  f70318aa   mov      x23, x24
+0x0100323f54  1a000014   b        #0x100323fbc
+0x0100323f58  680500d0   adrp     x8, #0x1003d1000
+0x0100323f5c  08810491   add      x8, x8, #0x120
+0x0100323f60  020140f9   ldr      x2, [x8]
+0x0100323f64  c00400b0   adrp     x0, #0x1003bc000
+0x0100323f68  001c3391   add      x0, x0, #0xcc7  ; cstr 'extract_account_token'
+0x0100323f6c  450600b0   adrp     x5, #0x1003ec000
+0x0100323f70  a5201891   add      x5, x5, #0x608  ; CFSTR 'Invalid input.'
+0x0100323f74  a1048052   mov      w1, #0x25
+0x0100323f78  23008092   mov      x3, #-2
+0x0100323f7c  0a000014   b        #0x100323fa4
+0x0100323f80  680500d0   adrp     x8, #0x1003d1000
+0x0100323f84  08810491   add      x8, x8, #0x120
+0x0100323f88  020140f9   ldr      x2, [x8]
+0x0100323f8c  c00400b0   adrp     x0, #0x1003bc000
+0x0100323f90  001c3391   add      x0, x0, #0xcc7  ; cstr 'extract_account_token'
+0x0100323f94  85060090   adrp     x5, #0x1003f3000
+0x0100323f98  a5200e91   add      x5, x5, #0x388  ; CFSTR 'Activation record is missing the account token XML.'
+0x0100323f9c  61058052   mov      w1, #0x2b
+0x0100323fa0  03008092   mov      x3, #-1
+0x0100323fa4  040080d2   mov      x4, #0
+0x0100323fa8  14f7ff97   bl       #0x100321bf8
+0x0100323fac  fd031daa   mov      x29, x29
+0x0100323fb0  27ac0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100323fb4  f70300aa   mov      x23, x0
+0x0100323fb8  160080d2   mov      x22, #0
+0x0100323fbc  b40000b4   cbz      x20, #0x100323fd0
+0x0100323fc0  960000b5   cbnz     x22, #0x100323fd0
+0x0100323fc4  e00317aa   mov      x0, x23
+0x0100323fc8  19ac0094   bl       #0x10034f02c  ; -> _objc_retainAutorelease
+0x0100323fcc  970200f9   str      x23, [x20]
+0x0100323fd0  e00317aa   mov      x0, x23
+0x0100323fd4  0eac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323fd8  e00315aa   mov      x0, x21
+0x0100323fdc  0cac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323fe0  e00313aa   mov      x0, x19
+0x0100323fe4  0aac0094   bl       #0x10034f00c  ; -> _objc_release
+0x0100323fe8  e00316aa   mov      x0, x22
+0x0100323fec  fd7b44a9   ldp      x29, x30, [sp, #0x40]
+0x0100323ff0  f44f43a9   ldp      x20, x19, [sp, #0x30]
+0x0100323ff4  f65742a9   ldp      x22, x21, [sp, #0x20]
+0x0100323ff8  f85f41a9   ldp      x24, x23, [sp, #0x10]
+0x0100323ffc  ff430191   add      sp, sp, #0x50
+0x0100324000  ff2303d5   autibsp  
+0x0100324004  d0071eca   eor      x16, x30, x30, lsl #1
+0x0100324008  5000f0b6   tbz      x16, #0x3e, #0x100324010
+0x010032400c  208e38d4   brk      #0xc471
+0x0100324010  d3ab0014   b        #0x10034ef5c  ; -> _objc_autoreleaseReturnValue
+

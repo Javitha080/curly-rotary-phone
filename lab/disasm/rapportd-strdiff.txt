@@ -1,0 +1,212 @@
+old 14342 strings, new 14451 strings; new-only 211, old-only 102
+  + 0x1db930 RPIdentitySyncKnownPeers
+  + 0x1dd550 RPPairingPAKEStore
+  + 0x1de2a0 %@ LISTEN: No PIN info available in callback, clearing advertised PIN
+  + 0x1df702 Self IDS Correlation Identifier for primary AppleID: %~@ changed from %~@ -> %~@
+  + 0x1df936 Family infoResult.endpoints is nil for uri: %~@
+  + 0x1dfafe ### IDS unsupported cloud service: From '%~@', %zu bytes
+  + 0x1dfb70 ### IDS header truncated from '%~@', %zu bytes
+  + 0x1dfbd9 ### IDS payload truncated from '%~@', %zu bytes
+  + 0x1dfc5d IDS received frame from '%~@', ClSI '%@', ToID %~@, 0x%02X (%s), %zu bytes
+  + 0x1dfcf6 ### IDS ignoring unhandled frame 0x%02X (%s), from '%~@', %zu bytes
+  + 0x1dffb7 ### Family identity message decode failed: type %s, fromID '%~@', %#m
+  + 0x1e0045 ### Family identity message not dictionary: type %s, fromID '%~@', %#m
+  + 0x1e00c1 ### Family identity convert to AppleID failed (%~@)
+  + 0x1e01b2 ### Friend identity message decode failed: type %s, fromID '%~@', %#m
+  + 0x1e0240 ### Friend identity message not dictionary: type %s, fromID '%~@', %#m
+  + 0x1e02bc ### Friend identity convert to AppleID failed (%~@)
+  + 0x1e03a8 ### Ignoring watch identity from unsupported fromID '%~@'
+  + 0x1e0419 ### Ignoring watch identity from unknown fromID '%~@'
+  + 0x1e0495 ### Watch identity message decode failed: type %s, fromID '%~@', %#m
+  + 0x1e0521 ### Watch identity message not dictionary: type %s, fromID '%~@', %#m
+  + 0x1e119b authentication pairing disable
+  + 0x1e1237 authentication relock request
+  + 0x1e1607 com.apple.callservicesd.faceTimeRestrictionsDidChange
+  + 0x1e4d9f com.apple.odeon.myriadRelay
+  + 0x1e62d1 Daemon invalidated.
+  + 0x1e9b9b Connection ended.
+  + 0x1ec28f -[RPCompanionLinkDaemon _activeDeviceRemoved:cnx:stillConnectedOn:]
+  + 0x1ec2f0 Connection %@ ended, device still connected on %@: %@
+  + 0x1ec36e -[RPCompanionLinkDaemon _activeDeviceRemoved:cnx:stillConnectedOn:]_block_invoke
+  + 0x1ec4c2 B16@?0@"RPConnection"8
+  + 0x1ee5b6 -[RPCompanionLinkDaemon registerForDaemonEvents]_block_invoke_5
+  + 0x1ef51a ### Multi-user device %@ claims the local account without an Owner proof; dropping the account
+  + 0x1efa5f -[RPCompanionLinkDaemon _sessionStopPendingDrainForConnection:error:]
+  + 0x1efaa5 Draining %zu pending session stops
+  + 0x1efb0c Skipping session stop request for session that failed to start: Service %@, PeerID %@, LocalID %@
+  + 0x1efb6f Session start failed.
+  + 0x1f4ecb -[RPDaemon _xpcPublisherTriggeredToken:payload:responseHandler:]_block_invoke
+  + 0x1f4f19 ### XPC publisher reply overdue: token %llu, service %@, %.3f seconds
+  + 0x1f6ed1 Decoded %@, expected a dictionary
+  + 0x1f74e4 No network representation to decode
+  + 0x1f81f6 FindMyProxyOptedIn
+  + 0x1f8918 ProximityServiceThirdPartyHomeSetup
+  + 0x1fe0d1 No identity
+  + 0x1fe0dd -[RPIdentityDaemon _addOrUpdateAdHocPairedIdentity:]
+  + 0x1fe112 ### Ad-hoc paired identity has bad IRK length (%lu bytes): %@
+  + 0x1fe151 Bad DeviceIRK length (%lu bytes)
+  + 0x1fe172 ### Ad-hoc paired identity has bad public key length (%lu bytes): %@
+  + 0x1fe1b8 Bad EdPK length (%lu bytes)
+  + 0x1fe1d4 ### Ad-hoc paired identities not loaded: %@, %{error}
+  + 0x1fe20b Ad-hoc paired identities not loaded
+  + 0x1fe22f ### Ad-hoc paired identity matches %@ with a different public key: %@
+  + 0x1fe276 Identity matches an existing record with a different public key
+  + 0x1fe303 ### Error saving AdHocPaired identity: %@, %{error}
+  + 0x1fe338 Saving ad-hoc paired identity failed
+  + 0x206531 Now %lu/%lu cached peers after adding %@
+  + 0x21068f -[RPPeopleDaemon addOrUpdateIdentity:source:completion:]
+  + 0x21818b -[RPRemoteDisplayDaemon _removeDedicatedDeviceIfContinuityCameraDisabled]
+  + 0x21820d -[RPRemoteDisplayDaemon _queryCameraCapabilitiesWithCompletion:]
+  + 0x21824e Registering for CMContinuityCaptureCameraCapabilitiesChanged Notification
+  + 0x218299 RPCameraCapabilities
+  + 0x2182ae -[RPRemoteDisplayDaemon _queryCameraCapabilitiesWithCompletion:]_block_invoke
+  + 0x2182fc Continuity camera capabilities query took %llu ms
+  + 0x21832f -[RPRemoteDisplayDaemon _cameraCapabilitiesQueryCompleted:error:queryID:]
+  + 0x218379 ### Continuity camera capabilities query failed: %{error}
+  + 0x2183dc -[RPRemoteDisplayDaemon _handleCameraCapabilitiesRequest:responseHandler:]_block_invoke
+  + 0x218463 Camera capabilities query failed
+  + 0x21a96d CMContinuityCaptureCameraCapabilitiesChangedNotification
+  + 0x21a9a6 /System/Library/PrivateFrameworks/CMContinuityCaptureRemote.framework/CMContinuityCaptureRemote
+  + 0x21aa74 CMContinuityCaptureCameraCapabilitiesClient
+  + 0x21b580 /Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Pairing/RPPairingClient.swift
+  + 0x21ba10 /Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Pairing/RPPairingDistributedActor.swift
+  + 0x21bb60  was not started with an encryption stream
+  + 0x21bbd0  ended by encrypted resolve
+  + 0x21bf40 /Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Swift/RPUtilities.swift
+  + 0x21c2a0 /Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Pairing/RPPairingSession.swift
+  + 0x21c440 addOrUpdateAdHocPairedIdentity(_:)
+  + 0x21c960 /Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Pairing/RPPairingHelpers.swift
+  + 0x21cb40 PAKE entry limit reached
+  + 0x21cb60 PAKE client identity already in use
+  + 0x21cb90 PAKE handshake budget used
+  + 0x21cbb0 Bad DeviceIRK length (
+  + 0x21cbd0 Bad device public key length (
+  + 0x21dda0 _TtC8rapportd18RPPairingPAKEStore
+  + 0x21ff6a @?32@0:8Q16@?24
+  + 0x221773 @44@0:8@16i24@28@?36
+  + 0x2220ca v36@0:8@16@24I32
+  + 0x22b647 _activeDeviceRemoved:cnx:stillConnectedOn:
+  + 0x22b74d _addMutualFriendWithAppleID:contactID:sentIdentity:
+  + 0x22b78f _addOrUpdateAdHocPairedIdentity:
+  + 0x22cae0 _cameraCapabilitiesQueryCompleted:error:queryID:
+  + 0x22cb11 _cameraCapabilitiesQueryCompletions
+  + 0x22cb35 _cameraCapabilitiesQueryID
+  + 0x22cb50 _cameraCapabilitiesQueryOverride
+  + 0x22cb71 _cameraCapabilitiesRequeryNeeded
+  + 0x22ece9 _findOtherReadyTCPConnectionForDevice:exceptConnection:
+  + 0x22efc0 _handleCameraCapabilitiesRequest:responseHandler:
+  + 0x230e14 _pendingSessionStopSessions
+  + 0x231bf6 _queryCameraCapabilitiesWithCompletion:
+  + 0x231c1e _queryCameraCapabilitiesWithError:
+  + 0x232554 _removeDedicatedDeviceIfContinuityCameraDisabled
+  + 0x233c25 _sessionStartDidFail:
+  + 0x233c3b _sessionStartFailed:error:
+  + 0x233c56 _sessionStopPendingDrainForConnection:error:
+  + 0x233e0a _shouldPrintSensitiveData
+  + 0x234eb1 _xpcPublisherStartReplyCheckWithOverdueMs:overdueHandler:
+  + 0x2355fe addOrUpdateAdHocPairedIdentity:completion:
+  + 0x2362d8 cameraCapabilitiesWithError:
+  + 0x238340 entriesChangedHandler
+  + 0x239b6c homeDidUpdateUnrecognizedUserSettings:
+  + 0x23b264 lifetime
+  + 0x23b3ab localAccountAltDSIDUpdated
+  + 0x23b636 maxEntries
+  + 0x23b641 maxHandshakes
+  + 0x23b650 maxLegacyHandshakes
+  + 0x23b670 maxTotalHandshakes
+  + 0x23c30b pakeStore
+  + 0x23da39 removeObjectIdenticalTo:
+  + 0x23ddfd resolveIdentityforSignature:data:flags:statedAccountAltDSID:
+  + 0x23e2d1 scheduler
+  + 0x23e423 selfSigner
+  + 0x23f5a5 sessionStartFailed
+  + 0x241a55 setSessionStartFailed:
+  + 0x243c3f verifyIdentityProof:statedAccountAltDSID:
+  + 0x245cb0 Server encryption stream open failed for session %s: %@
+  + 0x245d40 Server encryption stream opened for session %s
+  + 0x245f80 Encrypted resolve not received for session %s, removing
+  + 0x246130 Server encryption stream closed for session %s
+  + 0x246280 Finished bluetooth monitoring task %ld
+  + 0x2462d0 Starting bluetooth monitoring task %ld
+  + 0x246620 Bluetooth scan ended with %ld known type5 peers remaining - ending sync cache session
+  + 0x2477c0 PAKE entry reached handshake limit, removing: cID:%s
+  + 0x247800 PAKE handshake budget used (%ld)
+  + 0x247830 PAKE entry limit reached (%ld)
+  + 0x247850 PAKE client identity already in use: cID:%s
+  + 0x247880 PAKE legacy handshake budget used (%ld)
+  + 0x248548 _pIeggozo_
+  + 0x248623 AAKcSg
+  + 0x248f4c ScCyyt
+  + 0x24918f GYbcSgG
+  + 0x2491a0 GIeghg_
+  + 0x2491cd Sg_Say
+  + 0x249270 ySd_yyYbctYbc
+  + 0x24a712 identifiers
+  + 0x24a71e latestScan
+  + 0x24a730 latestScanIsRunning
+  + 0x24af1b entries
+  + 0x24af23 totalHandshakes
+  + 0x24af40 legacyHandshakes
+  + 0x24af56 addedAt
+  + 0x24af5e handshakeCount
+  + 0x24e268 <string>24C55</string>
+  + 0x24e2d4 <string>27.3</string>
+  + 0x24e330 <string>iphoneos27.3.internal</string>
+  + 0x29fd06 _$ss15ContiguousArrayV15reserveCapacityyySiFyXl_Ts5
+  + 0x2a0f39 _$s8Dispatch0A3QoSV0B6SClassOMa
+  + 0x2a1032 _$s8Dispatch0A8WallTimeV3nowACyFZ
+  + 0x2a1054 _$s8Dispatch0A8WallTimeVMa
+  + 0x2a108b _$s8Dispatch1poiyAA0A8WallTimeVAD_SdtF
+  + 0x2a1120 _$sSo17OS_dispatch_queueC8DispatchE10asyncAfter12wallDeadline3qos5flags7executeyAC0D8WallTimeV_AC0D3QoSVAC0D13WorkItemFlagsVyyXBtF
+  + 0x2a12e8 _$sSo17OS_dispatch_queueC8DispatchE6global3qosAbC0D3QoSV0G6SClassO_tFZ
+  + 0x2a3fc9 _$s8Dispatch0A3QoSV0B6SClassO7defaultyA2EmFWC
+  + 0x2a7ec1 8888888
+  + 0x2a9f88 TT8,T,D
+  + 0x2a9fc7  `X\\0<
+  + 0x2aa069 @hDldl\88D@@8@88488
+  + 0x2aa138 8<LL888hhPd4`d444TTX`4
+  + 0x2aa1f9 <<$$$<8X8X88888\X888888x8<888<X8T888P||4h8x@L8<l8@@<@
+  + 0x2aa23b X88@TTHLLLdL
+  + 0x2aa2ce 4<L8888 88X@8<88888@4<44888D44  
+  + 0x2aa32c @<888H88
+  + 0x2aa440 8888884<8<88dd484
+  + 0x2bf24b r t%{2
+  + 0x2bf505 `hR9k@
+  + 0x2bfd5e dUd;}5
+  + 0x2bfdab Xd[Vz.aU
+  + 0x2c01cd }_I:0m
+  + 0x2c0368 4QnQ I
+  + 0x2c0412 4SI;GF
+  + 0x2c0494 PxOsh?7
+  + 0x2c0e82 ?O0mZ5
+  + 0x2c0ed1 ?YP`H}m
+  + 0x2c129c >,!-QE*
+  + 0x2c1419 Sr "u$
+  + 0x2c142c {okdY9
+  + 0x2c1814 SBqs%!+Jwi\
+  + 0x2c1931 QN9Zl>
+  + 0x2c197b .:>?(J
+  + 0x2c19d4 s)%('TwbP
+  + 0x2c19e7 5{smYAQC
+  + 0x2c1bf0 S}I|mi
+  + 0x2c1eea O4>FeD
+  + 0x2c22bc %sU*U^"
+  + 0x2c2656 _JcH<1
+  + 0x2c2c64 S2;k 0
+  + 0x2c2d47 KXDw@%A
+  + 0x2c2f85 :-) O9
+  + 0x2c3026 UOV&:uY
+  + 0x2c3451 w5b9$J
+  + 0x2c36f7 voS{3m
+  + 0x2c3a07 uomLq_
+  + 0x2c3a58 >iCRDH
+  + 0x2c3be3 <9JzD$
+  + 0x2c3d5c .s:|~f
+  + 0x2c419a .h3R<V
+  + 0x2c4727 ]RiYnG
+  + 0x2c47b0 +""Gz'
+  + 0x2c5b80 <key>com.apple.private.continuitycapture.capabilities</key>
+  + 0x2c7144 <string>com.apple.continuitycaptured.capabilities</string>
+  + 0x2c869d 0com.apple.private.continuitycapture.capabilities
+  + 0x2c9574 com.apple.duetactivityscheduler
+  + 0x2c9594 )com.apple.continuitycaptured.capabilities0

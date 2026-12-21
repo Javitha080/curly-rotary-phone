@@ -1,0 +1,100 @@
+0x010031f690  7f2303d5   pacibsp  
+0x010031f694  f44fbea9   stp      x20, x19, [sp, #-0x20]!
+0x010031f698  fd7b01a9   stp      x29, x30, [sp, #0x10]
+0x010031f69c  fd430091   add      x29, sp, #0x10
+0x010031f6a0  f30301aa   mov      x19, x1
+0x010031f6a4  000200b4   cbz      x0, #0x10031f6e4
+0x010031f6a8  080040f9   ldr      x8, [x0]
+0x010031f6ac  e80200b4   cbz      x8, #0x10031f708
+0x010031f6b0  080440f9   ldr      x8, [x0, #8]
+0x010031f6b4  c80300b4   cbz      x8, #0x10031f72c
+0x010031f6b8  080840f9   ldr      x8, [x0, #0x10]
+0x010031f6bc  a80400b4   cbz      x8, #0x10031f750
+0x010031f6c0  080c40f9   ldr      x8, [x0, #0x18]
+0x010031f6c4  880500b4   cbz      x8, #0x10031f774
+0x010031f6c8  082840f9   ldr      x8, [x0, #0x50]
+0x010031f6cc  680600b4   cbz      x8, #0x10031f798
+0x010031f6d0  084c40f9   ldr      x8, [x0, #0x98]
+0x010031f6d4  480700b4   cbz      x8, #0x10031f7bc
+0x010031f6d8  000080d2   mov      x0, #0
+0x010031f6dc  34008052   mov      w20, #1
+0x010031f6e0  4a000014   b        #0x10031f808
+0x010031f6e4  880500d0   adrp     x8, #0x1003d1000
+0x010031f6e8  08810491   add      x8, x8, #0x120
+0x010031f6ec  020140f9   ldr      x2, [x8]
+0x010031f6f0  e00400b0   adrp     x0, #0x1003bc000
+0x010031f6f4  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f6f8  850600f0   adrp     x5, #0x1003f2000
+0x010031f6fc  a5a02791   add      x5, x5, #0x9e8  ; CFSTR 'RKProperties is nil.'
+0x010031f700  81038052   mov      w1, #0x1c
+0x010031f704  36000014   b        #0x10031f7dc
+0x010031f708  880500d0   adrp     x8, #0x1003d1000
+0x010031f70c  08810491   add      x8, x8, #0x120
+0x010031f710  020140f9   ldr      x2, [x8]
+0x010031f714  e00400b0   adrp     x0, #0x1003bc000
+0x010031f718  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f71c  850600f0   adrp     x5, #0x1003f2000
+0x010031f720  a5202891   add      x5, x5, #0xa08  ; CFSTR 'Missing ecid.'
+0x010031f724  21048052   mov      w1, #0x21
+0x010031f728  2d000014   b        #0x10031f7dc
+0x010031f72c  880500d0   adrp     x8, #0x1003d1000
+0x010031f730  08810491   add      x8, x8, #0x120
+0x010031f734  020140f9   ldr      x2, [x8]
+0x010031f738  e00400b0   adrp     x0, #0x1003bc000
+0x010031f73c  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f740  850600f0   adrp     x5, #0x1003f2000
+0x010031f744  a5a02891   add      x5, x5, #0xa28  ; CFSTR 'Missing chipID.'
+0x010031f748  c1048052   mov      w1, #0x26
+0x010031f74c  24000014   b        #0x10031f7dc
+0x010031f750  880500d0   adrp     x8, #0x1003d1000
+0x010031f754  08810491   add      x8, x8, #0x120
+0x010031f758  020140f9   ldr      x2, [x8]
+0x010031f75c  e00400b0   adrp     x0, #0x1003bc000
+0x010031f760  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f764  850600f0   adrp     x5, #0x1003f2000
+0x010031f768  a5202991   add      x5, x5, #0xa48  ; CFSTR 'Missing boardID.'
+0x010031f76c  61058052   mov      w1, #0x2b
+0x010031f770  1b000014   b        #0x10031f7dc
+0x010031f774  880500d0   adrp     x8, #0x1003d1000
+0x010031f778  08810491   add      x8, x8, #0x120
+0x010031f77c  020140f9   ldr      x2, [x8]
+0x010031f780  e00400b0   adrp     x0, #0x1003bc000
+0x010031f784  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f788  850600f0   adrp     x5, #0x1003f2000
+0x010031f78c  a5a02991   add      x5, x5, #0xa68  ; CFSTR 'Missing securityDomain.'
+0x010031f790  01068052   mov      w1, #0x30
+0x010031f794  12000014   b        #0x10031f7dc
+0x010031f798  880500d0   adrp     x8, #0x1003d1000
+0x010031f79c  08810491   add      x8, x8, #0x120
+0x010031f7a0  020140f9   ldr      x2, [x8]
+0x010031f7a4  e00400b0   adrp     x0, #0x1003bc000
+0x010031f7a8  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f7ac  850600f0   adrp     x5, #0x1003f2000
+0x010031f7b0  a5202a91   add      x5, x5, #0xa88  ; CFSTR 'Missing rkCertificationPub.'
+0x010031f7b4  a1068052   mov      w1, #0x35
+0x010031f7b8  09000014   b        #0x10031f7dc
+0x010031f7bc  880500d0   adrp     x8, #0x1003d1000
+0x010031f7c0  08810491   add      x8, x8, #0x120
+0x010031f7c4  020140f9   ldr      x2, [x8]
+0x010031f7c8  e00400b0   adrp     x0, #0x1003bc000
+0x010031f7cc  00400391   add      x0, x0, #0xd0  ; cstr 'baa_rkproperties_has_required_fields'
+0x010031f7d0  850600f0   adrp     x5, #0x1003f2000
+0x010031f7d4  a5a02a91   add      x5, x5, #0xaa8  ; CFSTR 'Missing sikPub.'
+0x010031f7d8  41078052   mov      w1, #0x3a
+0x010031f7dc  23008092   mov      x3, #-2
+0x010031f7e0  040080d2   mov      x4, #0
+0x010031f7e4  05090094   bl       #0x100321bf8
+0x010031f7e8  fd031daa   mov      x29, x29
+0x010031f7ec  18be0094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010031f7f0  b30000b4   cbz      x19, #0x10031f804
+0x010031f7f4  0ebe0094   bl       #0x10034f02c  ; -> _objc_retainAutorelease
+0x010031f7f8  14008052   mov      w20, #0
+0x010031f7fc  600200f9   str      x0, [x19]
+0x010031f800  02000014   b        #0x10031f808
+0x010031f804  14008052   mov      w20, #0
+0x010031f808  01be0094   bl       #0x10034f00c  ; -> _objc_release
+0x010031f80c  e00314aa   mov      x0, x20
+0x010031f810  fd7b41a9   ldp      x29, x30, [sp, #0x10]
+0x010031f814  f44fc2a8   ldp      x20, x19, [sp], #0x20
+0x010031f818  ff0f5fd6   retab    
+

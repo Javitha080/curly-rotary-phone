@@ -1,0 +1,192 @@
+0x01000d8100  b        #0x1000d8000
+0x01000d8104  b        #0x1000d8138
+0x01000d8108  b        #0x1000d8138
+0x01000d810c  b        #0x1000d8138
+0x01000d8110  b        #0x1000d8138
+0x01000d8114  b        #0x1000d8138
+0x01000d8118  mov      x19, x0
+0x01000d811c  b        #0x1000d814c
+0x01000d8120  b        #0x1000d8138
+0x01000d8124  b        #0x1000d8138
+0x01000d8128  b        #0x1000d8138
+0x01000d812c  b        #0x1000d8138
+0x01000d8130  b        #0x1000d8138
+0x01000d8134  b        #0x1000d8138
+0x01000d8138  mov      x19, x0
+0x01000d813c  ldr      x0, [sp, #0x20]
+0x01000d8140  mov      x8, x0
+0x01000d8144  ldr      x9, [x8, #0x10]!
+0x01000d8148  blraa    x9, x8
+0x01000d814c  add      x0, sp, #0x60
+0x01000d8150  mov      w1, #8
+0x01000d8154  bl       #0x1001adadc  ; -> __Block_object_dispose
+0x01000d8158  mov      x0, x19
+0x01000d815c  bl       #0x1001adb4c  ; -> __Unwind_Resume
+0x01000d8160  bl       #0x1001aebdc  ; -> _objc_terminate
+0x01000d8164  pacibsp  
+0x01000d8168  sub      sp, sp, #0x30
+0x01000d816c  stp      x20, x19, [sp, #0x10]
+0x01000d8170  stp      x29, x30, [sp, #0x20]
+0x01000d8174  add      x29, sp, #0x20
+0x01000d8178  ldr      x8, [x0, #0x28]
+0x01000d817c  ldr      x8, [x8, #8]
+0x01000d8180  ldr      x8, [x8, #0x28]
+0x01000d8184  cbz      x8, #0x1000d8204
+0x01000d8188  mov      x19, x0
+0x01000d818c  adrp     x9, #0x100287000
+0x01000d8190  ldr      w9, [x9, #0x628]
+0x01000d8194  cmp      w9, #0x5a
+0x01000d8198  b.gt     #0x1000d81e4
+0x01000d819c  cmn      w9, #1
+0x01000d81a0  b.eq     #0x1000d81d0
+0x01000d81a4  ldr      x9, [x19, #0x20]
+0x01000d81a8  stp      x9, x8, [sp]
+0x01000d81ac  adrp     x0, #0x100287000
+0x01000d81b0  add      x0, x0, #0x628
+0x01000d81b4  adrp     x1, #0x100207000
+0x01000d81b8  add      x1, x1, #0x1c1  ; str '-[RPPeopleDaemon addOrUpdateIdentity:source:error:]_block_invoke'
+0x01000d81bc  adrp     x3, #0x100207000
+0x01000d81c0  add      x3, x3, #0x202
+0x01000d81c4  mov      w2, #0x5a
+0x01000d81c8  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000d81cc  b        #0x1000d81e4
+0x01000d81d0  adrp     x0, #0x100287000
+0x01000d81d4  add      x0, x0, #0x628
+0x01000d81d8  mov      w1, #0x5a
+0x01000d81dc  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000d81e0  cbnz     w0, #0x1000d8214
+0x01000d81e4  ldr      x8, [x19, #0x30]
+0x01000d81e8  cbz      x8, #0x1000d8204
+0x01000d81ec  ldr      x8, [x19, #0x28]
+0x01000d81f0  ldr      x8, [x8, #8]
+0x01000d81f4  ldr      x0, [x8, #0x28]
+0x01000d81f8  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x01000d81fc  ldr      x8, [x19, #0x30]
+0x01000d8200  str      x0, [x8]
+0x01000d8204  ldp      x29, x30, [sp, #0x20]
+0x01000d8208  ldp      x20, x19, [sp, #0x10]
+0x01000d820c  add      sp, sp, #0x30
+0x01000d8210  retab    
+0x01000d8214  ldr      x8, [x19, #0x28]
+0x01000d8218  ldr      x8, [x8, #8]
+0x01000d821c  ldr      x8, [x8, #0x28]
+0x01000d8220  b        #0x1000d81a4
+0x01000d8224  pacibsp  
+0x01000d8228  stp      x20, x19, [sp, #-0x20]!
+0x01000d822c  stp      x29, x30, [sp, #0x10]
+0x01000d8230  add      x29, sp, #0x10
+0x01000d8234  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x01000d8238  mov      x19, x0
+0x01000d823c  adrp     x8, #0x100287000
+0x01000d8240  ldr      w8, [x8, #0x628]
+0x01000d8244  cmp      w8, #0x1e
+0x01000d8248  b.gt     #0x1000d8268
+0x01000d824c  cmn      w8, #1
+0x01000d8250  b.ne     #0x1000d829c
+0x01000d8254  adrp     x0, #0x100287000
+0x01000d8258  add      x0, x0, #0x628
+0x01000d825c  mov      w1, #0x1e
+0x01000d8260  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000d8264  cbnz     w0, #0x1000d829c
+0x01000d8268  adrp     x8, #0x100265000
+0x01000d826c  ldr      x0, [x8, #0xa30]
+0x01000d8270  bl       #0x1001c1e20  ; -> [sel sharedIdentityDaemon]
+0x01000d8274  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000d8278  mov      x20, x0
+0x01000d827c  mov      x2, x19
+0x01000d8280  bl       #0x1001b5b20  ; -> [sel addOrUpdateAdHocPairedIdentity:]
+0x01000d8284  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x01000d8288  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x01000d828c  mov      w0, #1
+0x01000d8290  ldp      x29, x30, [sp, #0x10]
+0x01000d8294  ldp      x20, x19, [sp], #0x20
+0x01000d8298  retab    
+0x01000d829c  mov      x0, x19
+0x01000d82a0  bl       #0x1001a58f8
+0x01000d82a4  b        #0x1000d8268
+0x01000d82a8  pacibsp  
+0x01000d82ac  sub      sp, sp, #0xa0
+0x01000d82b0  stp      d9, d8, [sp, #0x30]
+0x01000d82b4  stp      x28, x27, [sp, #0x40]
+0x01000d82b8  stp      x26, x25, [sp, #0x50]
+0x01000d82bc  stp      x24, x23, [sp, #0x60]
+0x01000d82c0  stp      x22, x21, [sp, #0x70]
+0x01000d82c4  stp      x20, x19, [sp, #0x80]
+0x01000d82c8  stp      x29, x30, [sp, #0x90]
+0x01000d82cc  add      x29, sp, #0x90
+0x01000d82d0  mov      x19, x0
+0x01000d82d4  mov      w25, #1
+0x01000d82d8  bl       #0x1001ad4ec  ; -> _GestaltGetDeviceClass
+0x01000d82dc  cmp      w0, #0xb
+0x01000d82e0  b.hi     #0x1000d82f4
+0x01000d82e4  lsl      w8, w25, w0
+0x01000d82e8  mov      w9, #0x80e
+0x01000d82ec  tst      w8, w9
+0x01000d82f0  b.ne     #0x1000d82fc
+0x01000d82f4  cmp      w0, #0x64
+0x01000d82f8  b.ne     #0x1000d8300
+0x01000d82fc  mov      w25, #0
+0x01000d8300  str      wzr, [sp, #0x2c]
+0x01000d8304  adrp     x8, #0x100287000
+0x01000d8308  ldr      x8, [x8, #0x698]
+0x01000d830c  blraaz   x8
+0x01000d8310  bl       #0x1001c1e40  ; -> [sel sharedInstance]
+0x01000d8314  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000d8318  mov      x21, x0
+0x01000d831c  str      xzr, [sp, #0x20]
+0x01000d8320  add      x2, sp, #0x20
+0x01000d8324  bl       #0x1001baa60  ; -> [sel isDeviceEnrolledWithDeKOTA:]
+0x01000d8328  mov      x22, x0
+0x01000d832c  ldr      x8, [sp, #0x20]
+0x01000d8330  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000d8334  mov      x20, x0
+0x01000d8338  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000d833c  str      x20, [sp, #0x18]
+0x01000d8340  cmp      x20, #0
+0x01000d8344  cset     w8, eq
+0x01000d8348  and      w21, w8, w22
+0x01000d834c  ldrb     w8, [x19, #0x115]
+0x01000d8350  adrp     x28, #0x100287000
+0x01000d8354  cmp      w8, w21
+0x01000d8358  b.eq     #0x1000d8388
+0x01000d835c  ldr      w8, [x28, #0x628]
+0x01000d8360  cmp      w8, #0x1e
+0x01000d8364  b.gt     #0x1000d8384
+0x01000d8368  cmn      w8, #1
+0x01000d836c  b.ne     #0x1000d8ef4
+0x01000d8370  adrp     x0, #0x100287000
+0x01000d8374  add      x0, x0, #0x628
+0x01000d8378  mov      w1, #0x1e
+0x01000d837c  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000d8380  cbnz     w0, #0x1000d8ef4
+0x01000d8384  strb     w21, [x19, #0x115]
+0x01000d8388  adrp     x0, #0x100258000
+0x01000d838c  add      x0, x0, #0x900  ; CFSTR 'com.apple.rapport'
+0x01000d8390  adrp     x1, #0x100262000
+0x01000d8394  add      x1, x1, #0x4a0  ; CFSTR 'familyIdentityPruneSecs'
+0x01000d8398  add      x2, sp, #0x2c
+0x01000d839c  bl       #0x1001ad32c  ; -> _CFPrefs_GetInt64
+0x01000d83a0  ldr      w8, [sp, #0x2c]
+0x01000d83a4  cmp      w8, #0
+0x01000d83a8  mov      w8, #0x258
+0x01000d83ac  csel     x20, x0, x8, eq
+0x01000d83b0  ldr      x8, [x19, #0x118]
+0x01000d83b4  cmp      x20, x8
+0x01000d83b8  b.eq     #0x1000d8410
+0x01000d83bc  ldr      w9, [x28, #0x628]
+0x01000d83c0  cmp      w9, #0x1e
+0x01000d83c4  b.gt     #0x1000d840c
+0x01000d83c8  cmn      w9, #1
+0x01000d83cc  b.eq     #0x1000d83f8
+0x01000d83d0  stp      x8, x20, [sp]
+0x01000d83d4  adrp     x0, #0x100287000
+0x01000d83d8  add      x0, x0, #0x628
+0x01000d83dc  adrp     x1, #0x100207000
+0x01000d83e0  add      x1, x1, #0x33e  ; str '-[RPPeopleDaemon prefsChanged]'
+0x01000d83e4  adrp     x3, #0x100207000
+0x01000d83e8  add      x3, x3, #0x39b
+0x01000d83ec  mov      w2, #0x1e
+0x01000d83f0  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000d83f4  b        #0x1000d840c
+0x01000d83f8  adrp     x0, #0x100287000
+0x01000d83fc  add      x0, x0, #0x628

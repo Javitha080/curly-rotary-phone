@@ -1,0 +1,48 @@
+0x01000d81f0  ldr      x8, [x8, #8]
+0x01000d81f4  ldr      x0, [x8, #0x28]
+0x01000d81f8  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x01000d81fc  ldr      x8, [x19, #0x30]
+0x01000d8200  str      x0, [x8]
+0x01000d8204  ldp      x29, x30, [sp, #0x20]
+0x01000d8208  ldp      x20, x19, [sp, #0x10]
+0x01000d820c  add      sp, sp, #0x30
+0x01000d8210  retab    
+0x01000d8214  ldr      x8, [x19, #0x28]
+0x01000d8218  ldr      x8, [x8, #8]
+0x01000d821c  ldr      x8, [x8, #0x28]
+0x01000d8220  b        #0x1000d81a4
+0x01000d8224  pacibsp  
+0x01000d8228  stp      x20, x19, [sp, #-0x20]!
+0x01000d822c  stp      x29, x30, [sp, #0x10]
+0x01000d8230  add      x29, sp, #0x10
+0x01000d8234  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x01000d8238  mov      x19, x0
+0x01000d823c  adrp     x8, #0x100287000
+0x01000d8240  ldr      w8, [x8, #0x628]
+0x01000d8244  cmp      w8, #0x1e
+0x01000d8248  b.gt     #0x1000d8268
+0x01000d824c  cmn      w8, #1
+0x01000d8250  b.ne     #0x1000d829c
+0x01000d8254  adrp     x0, #0x100287000
+0x01000d8258  add      x0, x0, #0x628
+0x01000d825c  mov      w1, #0x1e
+0x01000d8260  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000d8264  cbnz     w0, #0x1000d829c
+0x01000d8268  adrp     x8, #0x100265000
+0x01000d826c  ldr      x0, [x8, #0xa30]
+0x01000d8270  bl       #0x1001c1e20  ; [sel sharedIdentityDaemon]
+0x01000d8274  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000d8278  mov      x20, x0
+0x01000d827c  mov      x2, x19
+0x01000d8280  bl       #0x1001b5b20  ; [sel addOrUpdateAdHocPairedIdentity:]
+0x01000d8284  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x01000d8288  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x01000d828c  mov      w0, #1
+0x01000d8290  ldp      x29, x30, [sp, #0x10]
+0x01000d8294  ldp      x20, x19, [sp], #0x20
+0x01000d8298  retab    
+0x01000d829c  mov      x0, x19
+0x01000d82a0  bl       #0x1001a58f8
+0x01000d82a4  b        #0x1000d8268
+0x01000d82a8  pacibsp  
+0x01000d82ac  sub      sp, sp, #0xa0

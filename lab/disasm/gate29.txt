@@ -1,0 +1,97 @@
+
+=== (1) bytes before 0x1002fce48 (find pacibsp entry) 0x1002fcdf0-0x1002fce50 ===
+  0x1002fcdf0  add	x2, x2, #0x108
+  0x1002fcdf4  b	#0x1002fce04
+  0x1002fcdf8  stp	x19, x20, [sp]
+  0x1002fcdfc  adrp	x2, #0x1003f0000
+  0x1002fce00  add	x2, x2, #0x8a8  ; cfstr 'Failed to delete %@: %@'
+  0x1002fce04  mov	w1, #0
+  0x1002fce08  bl	#0x1002d7aec  ; _maLog
+  0x1002fce0c  mov	x0, x20
+  0x1002fce10  bl	#0x10034f00c  ; _objc_release
+  0x1002fce14  mov	x0, x19
+  0x1002fce18  bl	#0x10034f00c  ; _objc_release
+  0x1002fce1c  ldp	x29, x30, [sp, #0x40]
+  0x1002fce20  ldp	x20, x19, [sp, #0x30]
+  0x1002fce24  ldp	x22, x21, [sp, #0x20]
+  0x1002fce28  add	sp, sp, #0x50
+  0x1002fce2c  retab	
+  0x1002fce30  pacibsp	
+  0x1002fce34  stp	x28, x27, [sp, #-0x60]!
+  0x1002fce38  stp	x26, x25, [sp, #0x10]
+  0x1002fce3c  stp	x24, x23, [sp, #0x20]
+  0x1002fce40  stp	x22, x21, [sp, #0x30]
+  0x1002fce44  stp	x20, x19, [sp, #0x40]
+  0x1002fce48  stp	x29, x30, [sp, #0x50]
+  0x1002fce4c  add	x29, sp, #0x50
+
+## (2) BL/ADR refs to handle_activate candidates
+  0x10032d0f4  bl -> 0x1002fce30
+  0x10032f680  bl -> 0x1002fce30
+
+## (2b) data qwords == handle_activate entry candidates
+   [('0x100420380', '0x1002fce30'), ('0x100420390', '0x1002fce30'), ('0x1004203b0', '0x1002fce30'), ('0x100437dd0', '0x1002fce30')]
+
+## (3) branches into 0x1002fd254-0x1002fd298 within 0x1002fce00-0x1002fe500
+
+=== (4) retry-failure handler @0x1002fe2c4 0x1002fe2a0-0x1002fe380 ===
+  0x1002fe2a0  adrp	x8, #0x1003d1000
+  0x1002fe2a4  add	x8, x8, #0x120  ; slot 'com.apple.MobileActivation.ErrorDomain'
+  0x1002fe2a8  ldr	x2, [x8]  ; slot 'com.apple.MobileActivation.ErrorDomain'
+  0x1002fe2ac  adrp	x0, #0x1003b8000
+  0x1002fe2b0  add	x0, x0, #0xdb2  ; str 'handle_activate'
+  0x1002fe2b4  adrp	x5, #0x1003f0000
+  0x1002fe2b8  add	x5, x5, #0x328  ; cfstr 'Failed to store software update configuration flags.'
+  0x1002fe2bc  mov	w1, #0x104b
+  0x1002fe2c0  b	#0x1002fe35c
+  0x1002fe2c4  adrp	x0, #0x1003b8000
+  0x1002fe2c8  add	x0, x0, #0xdb2  ; str 'handle_activate'
+  0x1002fe2cc  adrp	x5, #0x1003f0000
+  0x1002fe2d0  add	x5, x5, #0x288  ; cfstr 'Failed to validate activation record with production certificates.'
+  0x1002fe2d4  mov	w1, #0xfeb
+  0x1002fe2d8  mov	x2, x24
+  0x1002fe2dc  mov	x3, #-1
+  0x1002fe2e0  mov	x4, x20
+  0x1002fe2e4  bl	#0x100321bf8  ; _createMobileActivationError
+  0x1002fe2e8  mov	x29, x29
+  0x1002fe2ec  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fe2f0  mov	x22, x0
+  0x1002fe2f4  mov	x0, x20
+  0x1002fe2f8  bl	#0x10034f00c  ; _objc_release
+  0x1002fe2fc  stp	xzr, xzr, [sp, #0xa0]
+  0x1002fe300  str	xzr, [sp, #0x58]
+  0x1002fe304  str	xzr, [sp, #0x50]
+  0x1002fe308  mov	x27, #0
+  0x1002fe30c  mov	x23, #0
+  0x1002fe310  mov	x28, #0
+  0x1002fe314  mov	x26, #0
+  0x1002fe318  mov	x20, #0
+  0x1002fe31c  mov	x24, #0
+  0x1002fe320  stp	xzr, xzr, [sp, #0x80]
+  0x1002fe324  str	xzr, [sp, #0x90]
+  0x1002fe328  mov	x21, #0
+  0x1002fe32c  ldr	x19, [sp, #0x60]
+  0x1002fe330  adrp	x25, #0x1003d1000
+  0x1002fe334  add	x25, x25, #0x668  ; slot 'ActivationState'
+  0x1002fe338  b	#0x1002fd7b4
+  0x1002fe33c  adrp	x8, #0x1003d1000
+  0x1002fe340  add	x8, x8, #0x120  ; slot 'com.apple.MobileActivation.ErrorDomain'
+  0x1002fe344  ldr	x2, [x8]  ; slot 'com.apple.MobileActivation.ErrorDomain'
+  0x1002fe348  adrp	x0, #0x1003b8000
+  0x1002fe34c  add	x0, x0, #0xdb2  ; str 'handle_activate'
+  0x1002fe350  adrp	x5, #0x1003f0000
+  0x1002fe354  add	x5, x5, #0x2e8  ; cfstr 'Failed to deliver baseband ticket.'
+  0x1002fe358  mov	w1, #0x1024
+  0x1002fe35c  mov	x3, #-1
+  0x1002fe360  mov	x4, x20
+  0x1002fe364  bl	#0x100321bf8  ; _createMobileActivationError
+  0x1002fe368  mov	x29, x29
+  0x1002fe36c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fe370  mov	x22, x0
+  0x1002fe374  mov	x0, x20
+  0x1002fe378  bl	#0x10034f00c  ; _objc_release
+  0x1002fe37c  stp	xzr, xzr, [sp, #0x50]
+
+## (5) data slots -> cfstring 0x1003f4088
+  slots: ['0x1003d1560']
+  ref 0x1002e5e64 -> slot 0x1003d1560

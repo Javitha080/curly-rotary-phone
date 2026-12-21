@@ -1,0 +1,39 @@
+; section=__TEXT,__text
+0x010003b900  f44f03a9   stp      x20, x19, [sp, #0x30]
+0x010003b904  fd7b04a9   stp      x29, x30, [sp, #0x40]
+0x010003b908  fd030191   add      x29, sp, #0x40
+0x010003b90c  f40301aa   mov      x20, x1
+0x010003b910  f50300aa   mov      x21, x0
+0x010003b914  73f80594   bl       #0x1001b9ae0
+0x010003b918  c5cb0594   bl       #0x1001ae82c   ; -> _objc_claimAutoreleasedReturnValue
+0x010003b91c  f30300aa   mov      x19, x0
+0x010003b920  400100b4   cbz      x0, #0x10003b948
+0x010003b924  c8008052   mov      w8, #6
+0x010003b928  e8d300a9   stp      x8, x20, [sp, #8]
+0x010003b92c  f30300f9   str      x19, [sp]
+0x010003b930  ce29ff97   bl       #0x100006068
+0x010003b934  e30d00b0   adrp     x3, #0x1001f8000
+0x010003b938  63ac3491   add      x3, x3, #0xd2b
+0x010003b93c  c2038052   mov      w2, #0x1e
+0x010003b940  6bc70594   bl       #0x1001ad6ec   ; -> _LogPrintF
+0x010003b944  0e000014   b        #0x10003b97c
+0x010003b948  e00315aa   mov      x0, x21
+0x010003b94c  edf70594   bl       #0x1001b9900
+0x010003b950  b7cb0594   bl       #0x1001ae82c   ; -> _objc_claimAutoreleasedReturnValue
+0x010003b954  f50300aa   mov      x21, x0
+0x010003b958  c8008052   mov      w8, #6
+0x010003b95c  e8d300a9   stp      x8, x20, [sp, #8]
+0x010003b960  e00300f9   str      x0, [sp]
+0x010003b964  c129ff97   bl       #0x100006068
+0x010003b968  e30d00b0   adrp     x3, #0x1001f8000
+0x010003b96c  63ac3491   add      x3, x3, #0xd2b
+0x010003b970  c2038052   mov      w2, #0x1e
+0x010003b974  5ec70594   bl       #0x1001ad6ec   ; -> _LogPrintF
+0x010003b978  f9cb0594   bl       #0x1001ae95c   ; -> _objc_release_x21
+0x010003b97c  eccb0594   bl       #0x1001ae92c   ; -> _objc_release_x19
+0x010003b980  fd7b44a9   ldp      x29, x30, [sp, #0x40]
+0x010003b984  f44f43a9   ldp      x20, x19, [sp, #0x30]
+0x010003b988  f65742a9   ldp      x22, x21, [sp, #0x20]
+0x010003b98c  ff430191   add      sp, sp, #0x50
+0x010003b990  ff0f5fd6   retab    
+

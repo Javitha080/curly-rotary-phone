@@ -1,0 +1,49 @@
+0x0100320b6c  7f2303d5   pacibsp  
+0x0100320b70  ff4305d1   sub      sp, sp, #0x150
+0x0100320b74  fc6f12a9   stp      x28, x27, [sp, #0x120]
+0x0100320b78  f44f13a9   stp      x20, x19, [sp, #0x130]
+0x0100320b7c  fd7b14a9   stp      x29, x30, [sp, #0x140]
+0x0100320b80  fd030591   add      x29, sp, #0x140
+0x0100320b84  26b90094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100320b88  f30300aa   mov      x19, x0
+0x0100320b8c  ff8b00f9   str      xzr, [sp, #0x110]
+0x0100320b90  00e4006f   movi     v0.2d, #0000000000000000
+0x0100320b94  e08307ad   stp      q0, q0, [sp, #0xf0]
+0x0100320b98  e08306ad   stp      q0, q0, [sp, #0xd0]
+0x0100320b9c  e08305ad   stp      q0, q0, [sp, #0xb0]
+0x0100320ba0  e08304ad   stp      q0, q0, [sp, #0x90]
+0x0100320ba4  e08303ad   stp      q0, q0, [sp, #0x70]
+0x0100320ba8  e08302ad   stp      q0, q0, [sp, #0x50]
+0x0100320bac  e08301ad   stp      q0, q0, [sp, #0x30]
+0x0100320bb0  e08300ad   stp      q0, q0, [sp, #0x10]
+0x0100320bb4  e003803d   str      q0, [sp]
+0x0100320bb8  e1030091   mov      x1, sp
+0x0100320bbc  020080d2   mov      x2, #0
+0x0100320bc0  8efcff97   bl       #0x10031fdf8
+0x0100320bc4  e0000034   cbz      w0, #0x100320be0
+0x0100320bc8  e10340a9   ldp      x1, x0, [sp]
+0x0100320bcc  caffff97   bl       #0x100320af4
+0x0100320bd0  fd031daa   mov      x29, x29
+0x0100320bd4  1eb90094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100320bd8  f40300aa   mov      x20, x0
+0x0100320bdc  02000014   b        #0x100320be4
+0x0100320be0  140080d2   mov      x20, #0
+0x0100320be4  e0030091   mov      x0, sp
+0x0100320be8  91e3ff97   bl       #0x100319a2c
+0x0100320bec  e00313aa   mov      x0, x19
+0x0100320bf0  07b90094   bl       #0x10034f00c  ; -> _objc_release
+0x0100320bf4  e00314aa   mov      x0, x20
+0x0100320bf8  fd7b54a9   ldp      x29, x30, [sp, #0x140]
+0x0100320bfc  f44f53a9   ldp      x20, x19, [sp, #0x130]
+0x0100320c00  fc6f52a9   ldp      x28, x27, [sp, #0x120]
+0x0100320c04  ff430591   add      sp, sp, #0x150
+0x0100320c08  ff2303d5   autibsp  
+0x0100320c0c  d0071eca   eor      x16, x30, x30, lsl #1
+0x0100320c10  5000f0b6   tbz      x16, #0x3e, #0x100320c18
+0x0100320c14  208e38d4   brk      #0xc471
+0x0100320c18  d1b80014   b        #0x10034ef5c  ; -> _objc_autoreleaseReturnValue
+0x0100320c1c  f30300aa   mov      x19, x0
+0x0100320c20  e0030091   mov      x0, sp
+0x0100320c24  82e3ff97   bl       #0x100319a2c
+0x0100320c28  e00313aa   mov      x0, x19
+0x0100320c2c  e8b60094   bl       #0x10034e7cc  ; -> __Unwind_Resume

@@ -1,0 +1,88 @@
+0x010002c364  stp      x22, x21, [sp, #0x140]
+0x010002c368  stp      x20, x19, [sp, #0x150]
+0x010002c36c  stp      x29, x30, [sp, #0x160]
+0x010002c370  add      x29, sp, #0x160
+0x010002c374  adrp     x8, #0x100266000
+0x010002c378  ldr      x8, [x8, #0x98]
+0x010002c37c  ldr      x8, [x8]
+0x010002c380  stur     x8, [x29, #-0x60]
+0x010002c384  ldrb     w8, [x0, #0x138]
+0x010002c388  tbnz     w8, #0, #0x10002c3d0
+0x010002c38c  mov      x23, x0
+0x010002c390  ldrb     w8, [x0, #0x139]
+0x010002c394  tbnz     w8, #0, #0x10002c3d0
+0x010002c398  ldr      x0, [x23, #0x2f0]
+0x010002c39c  bl       #0x1001b75e0  ; -> [sel count]
+0x010002c3a0  cbnz     x0, #0x10002c3d0
+0x010002c3a4  mov      x0, x23
+0x010002c3a8  bl       #0x1001b1e80  ; -> [sel _haveActiveServerConnectionsOnAWDL]
+0x010002c3ac  tbnz     w0, #0, #0x10002c3d0
+0x010002c3b0  ldr      x0, [x23, #0xc0]
+0x010002c3b4  bl       #0x1001b55c0  ; -> [sel actionV2Devices]
+0x010002c3b8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c3bc  mov      x19, x0
+0x010002c3c0  bl       #0x1001b75e0  ; -> [sel count]
+0x010002c3c4  mov      x20, x0
+0x010002c3c8  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x010002c3cc  cbz      x20, #0x10002c410
+0x010002c3d0  mov      w21, #1
+0x010002c3d4  ldur     x8, [x29, #-0x60]
+0x010002c3d8  adrp     x9, #0x100266000
+0x010002c3dc  ldr      x9, [x9, #0x98]
+0x010002c3e0  ldr      x9, [x9]
+0x010002c3e4  cmp      x9, x8
+0x010002c3e8  b.ne     #0x10002c8d8
+0x010002c3ec  mov      x0, x21
+0x010002c3f0  ldp      x29, x30, [sp, #0x160]
+0x010002c3f4  ldp      x20, x19, [sp, #0x150]
+0x010002c3f8  ldp      x22, x21, [sp, #0x140]
+0x010002c3fc  ldp      x24, x23, [sp, #0x130]
+0x010002c400  ldp      x26, x25, [sp, #0x120]
+0x010002c404  ldp      x28, x27, [sp, #0x110]
+0x010002c408  add      sp, sp, #0x170
+0x010002c40c  retab    
+0x010002c410  ldr      x0, [x23, #0xf0]
+0x010002c414  bl       #0x1001b75e0  ; -> [sel count]
+0x010002c418  cbz      x0, #0x10002c76c
+0x010002c41c  ldrb     w8, [x23, #0x484]
+0x010002c420  cmp      w8, #1
+0x010002c424  b.ne     #0x10002c3d0
+0x010002c428  adrp     x19, #0x100265000
+0x010002c42c  ldr      x0, [x19, #0xa30]
+0x010002c430  bl       #0x1001c1e20  ; -> [sel sharedIdentityDaemon]
+0x010002c434  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c438  mov      x20, x0
+0x010002c43c  mov      x2, #0
+0x010002c440  bl       #0x1001b99a0  ; -> [sel identityOfSelfAndReturnError:]
+0x010002c444  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c448  mov      x21, x0
+0x010002c44c  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x010002c450  ldr      x0, [x19, #0xa30]
+0x010002c454  mov      x19, x21
+0x010002c458  bl       #0x1001c1e20  ; -> [sel sharedIdentityDaemon]
+0x010002c45c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c460  mov      x21, x0
+0x010002c464  mov      x2, #0
+0x010002c468  bl       #0x1001b99c0  ; -> [sel identityOfTemporarySelfAndReturnError:]
+0x010002c46c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c470  mov      x20, x0
+0x010002c474  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x010002c478  mov      x0, x19
+0x010002c47c  bl       #0x1001b8200  ; -> [sel deviceIRKData]
+0x010002c480  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c484  mov      x22, x0
+0x010002c488  cbz      x0, #0x10002c774
+0x010002c48c  movi     v0.2d, #0000000000000000
+0x010002c490  stp      q0, q0, [sp, #0x60]
+0x010002c494  stp      q0, q0, [sp, #0x40]
+0x010002c498  ldr      x0, [x23, #0xf0]
+0x010002c49c  bl       #0x1001b60a0  ; -> [sel allValues]
+0x010002c4a0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c4a4  add      x2, sp, #0x40
+0x010002c4a8  add      x3, sp, #0x80
+0x010002c4ac  str      x0, [sp, #0x28]
+0x010002c4b0  mov      w4, #0x10
+0x010002c4b4  bl       #0x1001b7600  ; -> [sel countByEnumeratingWithState:objects:count:]
+0x010002c4b8  cbz      x0, #0x10002c7a8
+0x010002c4bc  mov      x27, x0
+0x010002c4c0  stp      x22, x20, [sp, #0x10]

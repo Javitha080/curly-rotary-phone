@@ -1,0 +1,76 @@
+0x0100185aec  add      x8, x8, #0x10
+0x0100185af0  adrp     x16, #0x100185000
+0x0100185af4  add      x16, x16, #0xbac
+0x0100185af8  pacia    x16, x8
+0x0100185afc  adrp     x8, #0x100258000
+0x0100185b00  add      x8, x8, #0x348
+0x0100185b04  stp      x16, x8, [x29, #-0x70]
+0x0100185b08  sub      x0, x29, #0x80
+0x0100185b0c  bl       #0x1001adacc  ; -> __Block_copy
+0x0100185b10  mov      x22, x0
+0x0100185b14  ldur     x28, [x29, #-0x58]
+0x0100185b18  mov      x0, x26
+0x0100185b1c  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100185b20  bl       #0x1001af27c  ; -> _swift_retain_x25
+0x0100185b24  mov      x0, x24
+0x0100185b28  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100185b2c  bl       #0x1001af19c  ; -> _swift_release_x28
+0x0100185b30  mov      x0, x20
+0x0100185b34  mov      x1, x22
+0x0100185b38  ldur     x2, [x29, #-0x88]
+0x0100185b3c  bl       #0x1001aed1c  ; -> _sec_protocol_options_set_pake_challenge_block
+0x0100185b40  mov      x0, x22
+0x0100185b44  bl       #0x1001adaec  ; -> __Block_release
+0x0100185b48  mov      x0, x20
+0x0100185b4c  bl       #0x1001af35c  ; -> _swift_unknownObjectRelease
+0x0100185b50  bl       #0x1001af25c  ; -> _swift_retain_x23
+0x0100185b54  mov      x0, x27
+0x0100185b58  mov      x1, x23
+0x0100185b5c  mov      x20, x19
+0x0100185b60  bl       #0x1001ac2bc  ; -> _$s7Network12NWParametersC3tls3tcpAcA13NWProtocolTLSC7OptionsCSg_AA0E3TCPCAHCtcfC
+0x0100185b64  mov      x20, x0
+0x0100185b68  mov      w0, #1
+0x0100185b6c  bl       #0x1001ac29c  ; -> _$s7Network12NWParametersC23allowLocalEndpointReuseSbvs
+0x0100185b70  mov      x8, x21
+0x0100185b74  bl       #0x10015825c
+0x0100185b78  mov      x0, x21
+0x0100185b7c  bl       #0x1001ac27c  ; -> _$s7Network12NWParametersC17requiredInterfaceAA11NWInterfaceVSgvs
+0x0100185b80  bl       #0x1001af14c  ; -> _swift_release_x23
+0x0100185b84  bl       #0x1001af18c  ; -> _swift_release_x27
+0x0100185b88  mov      x0, x20
+0x0100185b8c  sub      sp, x29, #0x50
+0x0100185b90  ldp      x29, x30, [sp, #0x50]
+0x0100185b94  ldp      x20, x19, [sp, #0x40]
+0x0100185b98  ldp      x22, x21, [sp, #0x30]
+0x0100185b9c  ldp      x24, x23, [sp, #0x20]
+0x0100185ba0  ldp      x26, x25, [sp, #0x10]
+0x0100185ba4  ldp      x28, x27, [sp], #0x60
+0x0100185ba8  retab    
+0x0100185bac  pacibsp  
+0x0100185bb0  sub      sp, sp, #0x50
+0x0100185bb4  stp      x24, x23, [sp, #0x10]
+0x0100185bb8  stp      x22, x21, [sp, #0x20]
+0x0100185bbc  stp      x20, x19, [sp, #0x30]
+0x0100185bc0  stp      x29, x30, [sp, #0x40]
+0x0100185bc4  add      x29, sp, #0x40
+0x0100185bc8  mov      x19, x2
+0x0100185bcc  mov      x21, x1
+0x0100185bd0  ldp      x23, x20, [x0, #0x20]
+0x0100185bd4  mov      x0, x3
+0x0100185bd8  bl       #0x1001adacc  ; -> __Block_copy
+0x0100185bdc  mov      x22, x0
+0x0100185be0  adrp     x0, #0x100258000
+0x0100185be4  add      x0, x0, #0x608
+0x0100185be8  mov      w1, #0x18
+0x0100185bec  mov      w2, #7
+0x0100185bf0  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100185bf4  str      x0, [sp, #8]
+0x0100185bf8  str      x22, [x0, #0x10]
+0x0100185bfc  bl       #0x1001af22c  ; -> _swift_retain_x20
+0x0100185c00  mov      x0, x21
+0x0100185c04  bl       #0x1001af37c  ; -> _swift_unknownObjectRetain
+0x0100185c08  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100185c0c  mov      x19, x0
+0x0100185c10  adrp     x16, #0x100188000
+0x0100185c14  add      x16, x16, #0x870
+0x0100185c18  mov      x17, #0x8438

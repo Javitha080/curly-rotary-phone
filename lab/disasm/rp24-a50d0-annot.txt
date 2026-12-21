@@ -1,0 +1,30 @@
+0x01000a50d0  mov      x2, x24
+0x01000a50d4  bl       #0x1001baae0  ; -> [sel isEqual:]
+0x01000a50d8  mov      x21, x0
+0x01000a50dc  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x01000a50e0  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000a50e4  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000a50e8  tbz      w21, #0, #0x1000a5104
+0x01000a50ec  b        #0x1000a5114
+0x01000a50f0  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x01000a50f4  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000a50f8  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000a50fc  b        #0x1000a5114
+0x01000a5100  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x01000a5104  mov      x0, x19
+0x01000a5108  mov      x2, x24
+0x01000a510c  bl       #0x1001bf660  ; -> [sel setDeviceIRKData:]
+0x01000a5110  orr      w27, w27, #4
+0x01000a5114  mov      x0, x20
+0x01000a5118  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x01000a511c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5120  str      x0, [sp, #0x28]
+0x01000a5124  cbz      x0, #0x1000a519c
+0x01000a5128  mov      x21, x0
+0x01000a512c  mov      x0, x19
+0x01000a5130  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x01000a5134  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5138  bl       #0x1001ae9fc  ; -> _objc_retain
+0x01000a513c  mov      x22, x0
+0x01000a5140  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x01000a5144  mov      x24, x0

@@ -1,0 +1,23 @@
+[*] 0x100353f48 len field = 1501 (0x5dd); section __TEXT,__const
+[*] BEGIN blocks: 1; private-key marker: False
+[*] bag header: 'Bag Attributes'
+
+=== certificate ===
+  subject     : CN=Apple iPhone Activation,OU=Apple iPhone,O=Apple Inc.,C=US
+  issuer      : CN=Apple iPhone Certification Authority,OU=Apple Certification Authority,O=Apple Inc.,C=US
+  serial      : 2
+  notBefore   : 2007-04-16 22:55:02+00:00
+  notAfter    : 2014-04-16 22:55:02+00:00
+  signature   : 1.2.840.113549.1.1.5
+  public key  : RSAPublicKey 1024
+  self-signed : False
+  expired     : True
+
+=== call sites of _copyRootCertificate ===
+  0x1002d9240  _storeDCRT+0x708
+  0x1002da9d8  _verify_ucrt+0x3a0
+  0x1002fbaf0  ___issueClientCertificateWithReferenceKey_block_invoke_4+0xe54
+  0x1003060b0  _perform_sydro_data_migration_tasks+0x1414
+  0x1003243e4  _verify_activation_record_certificates+0x3d0
+  0x1003245a0  _verify_activation_record_certificates+0x58c
+  0x100324604  _verify_activation_record_certificates+0x5f0

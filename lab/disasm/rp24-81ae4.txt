@@ -1,0 +1,124 @@
+0x0100081ae4  mov      x21, x0
+0x0100081ae8  mov      x0, x20
+0x0100081aec  mov      x2, x21
+0x0100081af0  bl       #0x1001bf880  ; [sel setEdSKData:]
+0x0100081af4  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081af8  mov      x0, x19
+0x0100081afc  bl       #0x1001b8200  ; [sel deviceIRKData]
+0x0100081b00  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081b04  mov      x21, x0
+0x0100081b08  mov      x0, x20
+0x0100081b0c  mov      x2, x21
+0x0100081b10  bl       #0x1001bf660  ; [sel setDeviceIRKData:]
+0x0100081b14  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081b18  mov      x0, x19
+0x0100081b1c  bl       #0x1001be360  ; [sel sepPrivateKey]
+0x0100081b20  cbz      x0, #0x100081b30
+0x0100081b24  mov      x2, x0
+0x0100081b28  mov      x0, x20
+0x0100081b2c  bl       #0x1001c3600  ; [sel updateWithSEPPrivateKey:]
+0x0100081b30  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100081b34  mov      x0, x20
+0x0100081b38  ldp      x29, x30, [sp, #0x20]
+0x0100081b3c  ldp      x20, x19, [sp, #0x10]
+0x0100081b40  ldp      x22, x21, [sp], #0x30
+0x0100081b44  autibsp  
+0x0100081b48  eor      x16, x30, x30, lsl #1
+0x0100081b4c  tbz      x16, #0x3e, #0x100081b54
+0x0100081b50  brk      #0xc471
+0x0100081b54  b        #0x1001ae81c  ; -> _objc_autoreleaseReturnValue
+0x0100081b58  pacibsp  
+0x0100081b5c  stp      x22, x21, [sp, #-0x30]!
+0x0100081b60  stp      x20, x19, [sp, #0x10]
+0x0100081b64  stp      x29, x30, [sp, #0x20]
+0x0100081b68  add      x29, sp, #0x20
+0x0100081b6c  bl       #0x1001b3860  ; [sel _selfIdentity]
+0x0100081b70  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081b74  mov      x19, x0
+0x0100081b78  cbnz     x0, #0x100081be4
+0x0100081b7c  adrp     x8, #0x100285000
+0x0100081b80  ldr      w8, [x8, #0xdf8]
+0x0100081b84  cmp      w8, #0x3c
+0x0100081b88  b.gt     #0x100081ba8
+0x0100081b8c  cmn      w8, #1
+0x0100081b90  b.ne     #0x100081c90
+0x0100081b94  adrp     x0, #0x100285000
+0x0100081b98  add      x0, x0, #0xdf8
+0x0100081b9c  mov      w1, #0x3c
+0x0100081ba0  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100081ba4  cbnz     w0, #0x100081c90
+0x0100081ba8  adrp     x8, #0x100265000
+0x0100081bac  ldr      x0, [x8, #0xd88]
+0x0100081bb0  bl       #0x1001ae7bc  ; -> _objc_alloc
+0x0100081bb4  mov      w2, #0xe
+0x0100081bb8  bl       #0x1001ba620  ; [sel initWithType:]
+0x0100081bbc  mov      x19, x0
+0x0100081bc0  mov      w0, #0x10
+0x0100081bc4  mov      x1, #0
+0x0100081bc8  bl       #0x1001ad90c  ; -> _NSRandomData
+0x0100081bcc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081bd0  mov      x20, x0
+0x0100081bd4  mov      x0, x19
+0x0100081bd8  mov      x2, x20
+0x0100081bdc  bl       #0x1001bf660  ; [sel setDeviceIRKData:]
+0x0100081be0  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100081be4  adrp     x8, #0x100265000
+0x0100081be8  ldr      x0, [x8, #0xa10]
+0x0100081bec  bl       #0x1001c1de0  ; [sel sharedCompanionLinkDaemon]
+0x0100081bf0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081bf4  mov      x20, x0
+0x0100081bf8  bl       #0x1001bb1a0  ; [sel localDeviceInfo]
+0x0100081bfc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081c00  mov      x21, x0
+0x0100081c04  bl       #0x1001bb7a0  ; [sel model]
+0x0100081c08  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081c0c  mov      x22, x0
+0x0100081c10  mov      x0, x19
+0x0100081c14  mov      x2, x22
+0x0100081c18  bl       #0x1001c05e0  ; [sel setModel:]
+0x0100081c1c  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100081c20  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081c24  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100081c28  adrp     x8, #0x100265000
+0x0100081c2c  ldr      x0, [x8, #0xa30]
+0x0100081c30  bl       #0x1001c1e20  ; [sel sharedIdentityDaemon]
+0x0100081c34  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081c38  mov      x20, x0
+0x0100081c3c  bl       #0x1001be5c0  ; [sel sessionPairingIdentifier]
+0x0100081c40  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081c44  mov      x21, x0
+0x0100081c48  bl       #0x1001af6e0  ; [sel UUIDString]
+0x0100081c4c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081c50  mov      x22, x0
+0x0100081c54  mov      x0, x19
+0x0100081c58  mov      x2, x22
+0x0100081c5c  bl       #0x1001bfd80  ; [sel setIdentifier:]
+0x0100081c60  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100081c64  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081c68  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100081c6c  mov      x0, x19
+0x0100081c70  ldp      x29, x30, [sp, #0x20]
+0x0100081c74  ldp      x20, x19, [sp, #0x10]
+0x0100081c78  ldp      x22, x21, [sp], #0x30
+0x0100081c7c  autibsp  
+0x0100081c80  eor      x16, x30, x30, lsl #1
+0x0100081c84  tbz      x16, #0x3e, #0x100081c8c
+0x0100081c88  brk      #0xc471
+0x0100081c8c  b        #0x1001ae81c  ; -> _objc_autoreleaseReturnValue
+0x0100081c90  bl       #0x100195014
+0x0100081c94  b        #0x100081ba8  ; -> _OBJC_CLASS_$_RPIdentity
+0x0100081c98  cmp      x2, #1
+0x0100081c9c  b.ne     #0x100081ccc
+0x0100081ca0  pacibsp  
+0x0100081ca4  stp      x29, x30, [sp, #-0x10]!
+0x0100081ca8  mov      x29, sp
+0x0100081cac  bl       #0x1001af700  ; [sel _AWDLBonjourTransportServiceMetadata]
+0x0100081cb0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081cb4  ldp      x29, x30, [sp], #0x10
+0x0100081cb8  autibsp  
+0x0100081cbc  eor      x16, x30, x30, lsl #1
+0x0100081cc0  tbz      x16, #0x3e, #0x100081cc8
+0x0100081cc4  brk      #0xc471
+0x0100081cc8  b        #0x1001ae81c  ; -> _objc_autoreleaseReturnValue
+0x0100081ccc  mov      x0, #0
+0x0100081cd0  eor      x16, x30, x30, lsl #1

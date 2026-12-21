@@ -1,0 +1,288 @@
+0x010006f280  b        #0x10006f1a0
+0x010006f284  bl       #0x1001adb8c  ; -> ___stack_chk_fail
+0x010006f288  pacibsp  
+0x010006f28c  sub      sp, sp, #0x130
+0x010006f290  stp      d9, d8, [sp, #0xc0]
+0x010006f294  stp      x28, x27, [sp, #0xd0]
+0x010006f298  stp      x26, x25, [sp, #0xe0]
+0x010006f29c  stp      x24, x23, [sp, #0xf0]
+0x010006f2a0  stp      x22, x21, [sp, #0x100]
+0x010006f2a4  stp      x20, x19, [sp, #0x110]
+0x010006f2a8  stp      x29, x30, [sp, #0x120]
+0x010006f2ac  add      x29, sp, #0x120
+0x010006f2b0  mov      x20, x4
+0x010006f2b4  mov      x21, x3
+0x010006f2b8  mov      x24, x0
+0x010006f2bc  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x010006f2c0  mov      x19, x0
+0x010006f2c4  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x010006f2c8  mov      x21, x0
+0x010006f2cc  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x010006f2d0  mov      x25, x0
+0x010006f2d4  stur     wzr, [x29, #-0x6c]
+0x010006f2d8  bl       #0x1001ad38c  ; -> _CFStringGetTypeID
+0x010006f2dc  mov      x2, x0
+0x010006f2e0  adrp     x1, #0x10025d000
+0x010006f2e4  add      x1, x1, #0xdc0  ; CFSTR '_i'
+0x010006f2e8  sub      x3, x29, #0x6c
+0x010006f2ec  mov      x0, x19
+0x010006f2f0  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f2f4  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f2f8  mov      x22, x0
+0x010006f2fc  str      x21, [sp, #8]
+0x010006f300  cbz      x0, #0x10006f5c8
+0x010006f304  adrp     x8, #0x100265000
+0x010006f308  ldr      x0, [x8, #0xd70]
+0x010006f30c  bl       #0x1001ae7dc  ; -> _objc_alloc_init
+0x010006f310  mov      x23, x0
+0x010006f314  mov      x2, x22
+0x010006f318  bl       #0x1001bfd80  ; [sel setIdentifier:]
+0x010006f31c  mov      x0, x23
+0x010006f320  mov      x2, x22
+0x010006f324  bl       #0x1001bfe60  ; [sel setIdsDeviceIdentifier:]
+0x010006f328  bl       #0x1001ad38c  ; -> _CFStringGetTypeID
+0x010006f32c  mov      x2, x0
+0x010006f330  adrp     x1, #0x10025e000
+0x010006f334  add      x1, x1, #0x420  ; CFSTR '_accID'
+0x010006f338  sub      x3, x29, #0x6c
+0x010006f33c  mov      x0, x19
+0x010006f340  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f344  mov      x2, x0
+0x010006f348  mov      x0, x23
+0x010006f34c  bl       #0x1001be7a0  ; [sel setAccountID:]
+0x010006f350  bl       #0x1001ad38c  ; -> _CFStringGetTypeID
+0x010006f354  mov      x2, x0
+0x010006f358  adrp     x1, #0x10025e000
+0x010006f35c  add      x1, x1, #0x500  ; CFSTR '_aaltDSID'
+0x010006f360  sub      x3, x29, #0x6c
+0x010006f364  mov      x0, x19
+0x010006f368  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f36c  mov      x2, x0
+0x010006f370  mov      x0, x23
+0x010006f374  bl       #0x1001be780  ; [sel setAccountAltDSID:]
+0x010006f378  mov      x0, x21
+0x010006f37c  bl       #0x1001bc220  ; [sel peerDeviceInfo]
+0x010006f380  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f384  mov      x20, x0
+0x010006f388  mov      x0, x23
+0x010006f38c  mov      x2, x20
+0x010006f390  bl       #0x1001c33c0  ; [sel updateMultiUserDeviceWithPeer:]
+0x010006f394  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x010006f398  mov      x0, x23
+0x010006f39c  bl       #0x1001c2680  ; [sel statusFlags]
+0x010006f3a0  mov      x8, #-0x81
+0x010006f3a4  movk     x8, #0xfeff, lsl #32
+0x010006f3a8  and      x2, x0, x8
+0x010006f3ac  mov      x0, x23
+0x010006f3b0  bl       #0x1001c1680  ; [sel setStatusFlags:]
+0x010006f3b4  mov      x0, x23
+0x010006f3b8  bl       #0x1001c2680  ; [sel statusFlags]
+0x010006f3bc  orr      x2, x0, #0x20000000000
+0x010006f3c0  mov      x0, x23
+0x010006f3c4  bl       #0x1001c1680  ; [sel setStatusFlags:]
+0x010006f3c8  add      x8, sp, #0x90
+0x010006f3cc  stp      xzr, x8, [sp, #0x90]
+0x010006f3d0  adrp     x9, #0x1001ce000
+0x010006f3d4  ldr      d0, [x9, #0x9c0]
+0x010006f3d8  str      d0, [sp, #0xa0]
+0x010006f3dc  str      xzr, [sp, #0xa8]
+0x010006f3e0  add      x9, sp, #0x40
+0x010006f3e4  adrp     x16, #0x100266000
+0x010006f3e8  ldr      x16, [x16, #0x90]
+0x010006f3ec  mov      x17, x9
+0x010006f3f0  movk     x17, #0x6ae1, lsl #48
+0x010006f3f4  pacda    x16, x17
+0x010006f3f8  str      x16, [sp, #0x40]
+0x010006f3fc  adrp     x10, #0x1001ce000
+0x010006f400  ldr      d8, [x10, #0x9b0]
+0x010006f404  str      d8, [sp, #0x48]
+0x010006f408  add      x9, x9, #0x10
+0x010006f40c  adrp     x10, #0x100251000
+0x010006f410  add      x10, x10, #0x788
+0x010006f414  adrp     x16, #0x10006f000
+0x010006f418  add      x16, x16, #0x6dc
+0x010006f41c  pacia    x16, x9
+0x010006f420  stp      x16, x10, [sp, #0x50]
+0x010006f424  str      x23, [sp, #0x60]
+0x010006f428  str      x8, [sp, #0x88]
+0x010006f42c  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x010006f430  mov      x26, x0
+0x010006f434  stp      x0, x24, [sp, #0x68]
+0x010006f438  str      x22, [sp, #0x78]
+0x010006f43c  str      x25, [sp]
+0x010006f440  bl       #0x1001aeadc  ; -> _objc_retain_x25
+0x010006f444  str      x0, [sp, #0x80]
+0x010006f448  add      x0, sp, #0x40
+0x010006f44c  bl       #0x1001aea3c  ; -> _objc_retainBlock
+0x010006f450  mov      x24, x0
+0x010006f454  bl       #0x1001ad1ec  ; -> _CFDataGetTypeID
+0x010006f458  mov      x2, x0
+0x010006f45c  adrp     x1, #0x10025e000
+0x010006f460  add      x1, x1, #0x880  ; CFSTR '_sigRP'
+0x010006f464  sub      x3, x29, #0x6c
+0x010006f468  mov      x0, x19
+0x010006f46c  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f470  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f474  mov      x25, x0
+0x010006f478  mov      x0, x23
+0x010006f47c  bl       #0x1001b5500  ; [sel accountAltDSID]
+0x010006f480  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f484  mov      x20, x0
+0x010006f488  mov      x0, x26
+0x010006f48c  mov      x2, x25
+0x010006f490  mov      x3, x20
+0x010006f494  bl       #0x1001c3820  ; [sel verifyIdentityProof:accountAltDSID:]
+0x010006f498  ldr      x8, [sp, #0x98]
+0x010006f49c  ldr      x9, [x8, #0x18]
+0x010006f4a0  orr      x9, x9, x0
+0x010006f4a4  str      x9, [x8, #0x18]
+0x010006f4a8  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x010006f4ac  bl       #0x1001ad1ec  ; -> _CFDataGetTypeID
+0x010006f4b0  mov      x2, x0
+0x010006f4b4  adrp     x1, #0x10025e000
+0x010006f4b8  add      x1, x1, #0x8a0  ; CFSTR '_sigPD'
+0x010006f4bc  sub      x3, x29, #0x6c
+0x010006f4c0  mov      x0, x19
+0x010006f4c4  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f4c8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f4cc  mov      x27, x0
+0x010006f4d0  mov      x0, x23
+0x010006f4d4  bl       #0x1001b5500  ; [sel accountAltDSID]
+0x010006f4d8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f4dc  mov      x20, x0
+0x010006f4e0  mov      x0, x26
+0x010006f4e4  mov      x2, x27
+0x010006f4e8  mov      x3, x20
+0x010006f4ec  bl       #0x1001c3820  ; [sel verifyIdentityProof:accountAltDSID:]
+0x010006f4f0  ldr      x8, [sp, #0x98]
+0x010006f4f4  ldr      x9, [x8, #0x18]
+0x010006f4f8  orr      x9, x9, x0
+0x010006f4fc  str      x9, [x8, #0x18]
+0x010006f500  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x010006f504  bl       #0x1001ad38c  ; -> _CFStringGetTypeID
+0x010006f508  mov      x2, x0
+0x010006f50c  adrp     x1, #0x10025e000
+0x010006f510  add      x1, x1, #0x8c0  ; CFSTR '_idHKU'
+0x010006f514  sub      x3, x29, #0x6c
+0x010006f518  mov      x0, x19
+0x010006f51c  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f520  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f524  mov      x28, x0
+0x010006f528  bl       #0x1001ad1ec  ; -> _CFDataGetTypeID
+0x010006f52c  mov      x2, x0
+0x010006f530  adrp     x1, #0x10025e000
+0x010006f534  add      x1, x1, #0x8e0  ; CFSTR '_sigHKU'
+0x010006f538  sub      x3, x29, #0x6c
+0x010006f53c  mov      x0, x19
+0x010006f540  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010006f544  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f548  mov      x20, x0
+0x010006f54c  cbz      x28, #0x10006f62c
+0x010006f550  cbz      x20, #0x10006f62c
+0x010006f554  mov      x0, x23
+0x010006f558  bl       #0x1001b5500  ; [sel accountAltDSID]
+0x010006f55c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f560  mov      x21, x0
+0x010006f564  add      x8, sp, #0x10
+0x010006f568  adrp     x16, #0x100266000
+0x010006f56c  ldr      x16, [x16, #0x90]
+0x010006f570  mov      x17, x8
+0x010006f574  movk     x17, #0x6ae1, lsl #48
+0x010006f578  pacda    x16, x17
+0x010006f57c  str      x16, [sp, #0x10]
+0x010006f580  str      d8, [sp, #0x18]
+0x010006f584  add      x8, x8, #0x10
+0x010006f588  adrp     x16, #0x10006f000
+0x010006f58c  add      x16, x16, #0x8b4
+0x010006f590  pacia    x16, x8
+0x010006f594  adrp     x8, #0x100251000
+0x010006f598  add      x8, x8, #0x7b0
+0x010006f59c  stp      x16, x8, [sp, #0x20]
+0x010006f5a0  add      x8, sp, #0x90
+0x010006f5a4  stp      x24, x8, [sp, #0x30]
+0x010006f5a8  add      x5, sp, #0x10
+0x010006f5ac  mov      x0, x26
+0x010006f5b0  mov      x2, x20
+0x010006f5b4  mov      x3, x28
+0x010006f5b8  mov      x4, x21
+0x010006f5bc  bl       #0x1001c3840  ; [sel verifyMUHomeKitIdentityProof:identifier:accountAltDSID:completion:]
+0x010006f5c0  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x010006f5c4  b        #0x10006f63c
+0x010006f5c8  adrp     x8, #0x100285000
+0x010006f5cc  ldr      w8, [x8, #0x7a8]
+0x010006f5d0  cmp      w8, #0x5a
+0x010006f5d4  b.gt     #0x10006f5f4
+0x010006f5d8  cmn      w8, #1
+0x010006f5dc  b.ne     #0x10006f6ac
+0x010006f5e0  adrp     x0, #0x100285000
+0x010006f5e4  add      x0, x0, #0x7a8
+0x010006f5e8  mov      w1, #0x5a
+0x010006f5ec  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x010006f5f0  cbnz     w0, #0x10006f6ac
+0x010006f5f4  adrp     x1, #0x1001e6000
+0x010006f5f8  add      x1, x1, #0x3ea  ; str 'Multi-user device identifier missing'
+0x010006f5fc  mov      w0, #-0x1a34
+0x010006f600  bl       #0x10002b12c
+0x010006f604  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010006f608  mov      x23, x0
+0x010006f60c  mov      x8, x25
+0x010006f610  ldr      x9, [x8, #0x10]!
+0x010006f614  mov      x0, x25
+0x010006f618  mov      x1, #0
+0x010006f61c  mov      x2, #0
+0x010006f620  mov      x3, x23
+0x010006f624  blraa    x9, x8
+0x010006f628  b        #0x10006f670
+0x010006f62c  mov      x8, x24
+0x010006f630  ldr      x9, [x8, #0x10]!
+0x010006f634  mov      x0, x24
+0x010006f638  blraa    x9, x8
+0x010006f63c  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x010006f640  bl       #0x1001ae9cc  ; -> _objc_release_x28
+0x010006f644  bl       #0x1001ae9bc  ; -> _objc_release_x27
+0x010006f648  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x010006f64c  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x010006f650  ldr      x8, [sp, #0x80]
+0x010006f654  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010006f658  ldr      x8, [sp, #0x68]
+0x010006f65c  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010006f660  add      x0, sp, #0x90
+0x010006f664  mov      w1, #8
+0x010006f668  bl       #0x1001adadc  ; -> __Block_object_dispose
+0x010006f66c  ldr      x25, [sp]
+0x010006f670  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x010006f674  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x010006f678  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x010006f67c  ldr      x8, [sp, #8]
+0x010006f680  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010006f684  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x010006f688  ldp      x29, x30, [sp, #0x120]
+0x010006f68c  ldp      x20, x19, [sp, #0x110]
+0x010006f690  ldp      x22, x21, [sp, #0x100]
+0x010006f694  ldp      x24, x23, [sp, #0xf0]
+0x010006f698  ldp      x26, x25, [sp, #0xe0]
+0x010006f69c  ldp      x28, x27, [sp, #0xd0]
+0x010006f6a0  ldp      d9, d8, [sp, #0xc0]
+0x010006f6a4  add      sp, sp, #0x130
+0x010006f6a8  retab    
+0x010006f6ac  mov      x0, x19
+0x010006f6b0  bl       #0x10019259c
+0x010006f6b4  b        #0x10006f5f4
+0x010006f6b8  b        #0x10006f6c4
+0x010006f6bc  b        #0x10006f6c4
+0x010006f6c0  b        #0x10006f6c4
+0x010006f6c4  mov      x19, x0
+0x010006f6c8  add      x0, sp, #0x90
+0x010006f6cc  mov      w1, #8
+0x010006f6d0  bl       #0x1001adadc  ; -> __Block_object_dispose
+0x010006f6d4  mov      x0, x19
+0x010006f6d8  bl       #0x1001adb4c  ; -> __Unwind_Resume
+0x010006f6dc  pacibsp  
+0x010006f6e0  sub      sp, sp, #0x50
+0x010006f6e4  stp      x22, x21, [sp, #0x20]
+0x010006f6e8  stp      x20, x19, [sp, #0x30]
+0x010006f6ec  stp      x29, x30, [sp, #0x40]
+0x010006f6f0  add      x29, sp, #0x40
+0x010006f6f4  mov      x19, x0
+0x010006f6f8  mov      x20, x0
+0x010006f6fc  ldr      x21, [x20, #0x20]!

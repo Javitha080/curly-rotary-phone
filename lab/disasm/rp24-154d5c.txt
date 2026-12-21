@@ -1,0 +1,50 @@
+0x0100154d5c  mov      w5, #0xc
+0x0100154d60  bl       #0x1001adbdc  ; -> __os_log_impl
+0x0100154d64  adrp     x1, #0x100287000
+0x0100154d68  add      x1, x1, #0xcc0
+0x0100154d6c  adrp     x2, #0x1001d1000
+0x0100154d70  add      x2, x2, #0x3c0
+0x0100154d74  mov      x0, x26
+0x0100154d78  bl       #0x10000948c
+0x0100154d7c  mov      x0, x26
+0x0100154d80  mov      x1, #-1
+0x0100154d84  mov      x2, #-1
+0x0100154d88  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100154d8c  mov      x0, x25
+0x0100154d90  mov      x1, #-1
+0x0100154d94  mov      x2, #-1
+0x0100154d98  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100154d9c  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100154da0  ldr      x24, [x27]
+0x0100154da4  mov      x0, x21
+0x0100154da8  mov      x1, x23
+0x0100154dac  mov      x17, x27
+0x0100154db0  movk     x17, #0x4f8, lsl #48
+0x0100154db4  blraa    x24, x17
+0x0100154db8  b        #0x100154ddc
+0x0100154dbc  ldr      x24, [x27]
+0x0100154dc0  mov      x0, x21
+0x0100154dc4  mov      x1, x23
+0x0100154dc8  mov      x17, x27
+0x0100154dcc  movk     x17, #0x4f8, lsl #48
+0x0100154dd0  blraa    x24, x17
+0x0100154dd4  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100154dd8  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100154ddc  str      x24, [x22, #0x1b8]
+0x0100154de0  mov      x0, x19
+0x0100154de4  bl       #0x1001b8200  ; [sel deviceIRKData]
+0x0100154de8  mov      x29, x29
+0x0100154dec  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100154df0  cbz      x0, #0x100154e0c
+0x0100154df4  mov      x21, x0
+0x0100154df8  bl       #0x1001abd5c  ; -> _$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ
+0x0100154dfc  mov      x20, x0
+0x0100154e00  mov      x19, x1
+0x0100154e04  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100154e08  b        #0x100154e14
+0x0100154e0c  mov      x20, #0
+0x0100154e10  mov      x19, #-0x1000000000000000
+0x0100154e14  stp      x20, x19, [x22, #0x1c0]
+0x0100154e18  ldr      x1, [x22, #0x178]
+0x0100154e1c  adrp     x16, #0x100154000
+0x0100154e20  add      x16, x16, #0x4a0

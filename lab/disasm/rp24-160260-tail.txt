@@ -1,0 +1,92 @@
+0x0100160560  ldur     x8, [x8, #-0x100]
+0x0100160564  sub      x9, x29, #0x48
+0x0100160568  ldur     x9, [x9, #-0x100]
+0x010016056c  b.vs     #0x100161130
+0x0100160570  cmp      x19, x9
+0x0100160574  b.ge     #0x100160ae0
+0x0100160578  ldr      x26, [x8, x19, lsl #3]
+0x010016057c  cbnz     x26, #0x100160470
+0x0100160580  adds     x19, x19, #1
+0x0100160584  b.vc     #0x100160570
+0x0100160588  b        #0x100161130
+0x010016058c  mov      x0, x22
+0x0100160590  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160594  adrp     x8, #0x100283000
+0x0100160598  add      x0, x8, #0x988
+0x010016059c  bl       #0x1001ae8ec  ; -> _objc_opt_self
+0x01001605a0  mov      x20, x0
+0x01001605a4  mov      x0, x23
+0x01001605a8  mov      x1, x22
+0x01001605ac  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x01001605b0  mov      x24, x0
+0x01001605b4  mov      x0, x20
+0x01001605b8  mov      x2, x24
+0x01001605bc  bl       #0x1001b6580  ; [sel baseClientName:]
+0x01001605c0  mov      x29, x29
+0x01001605c4  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x01001605c8  mov      x21, x0
+0x01001605cc  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x01001605d0  cbnz     x21, #0x1001605f0
+0x01001605d4  mov      x0, #0
+0x01001605d8  bl       #0x1001ac7ac  ; -> _$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x01001605dc  mov      x24, x1
+0x01001605e0  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x01001605e4  mov      x21, x0
+0x01001605e8  mov      x0, x24
+0x01001605ec  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01001605f0  bl       #0x10001e75c  ; -> _CFArrayGetValueAtIndex
+0x01001605f4  ldp      x24, x25, [x0]
+0x01001605f8  mov      x0, x25
+0x01001605fc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160600  mov      x0, x24
+0x0100160604  mov      x1, x25
+0x0100160608  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x010016060c  mov      x24, x0
+0x0100160610  mov      x0, x25
+0x0100160614  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100160618  stur     xzr, [x29, #-0xd8]
+0x010016061c  sub      x4, x29, #0xd8
+0x0100160620  mov      x0, x20
+0x0100160624  mov      x2, x21
+0x0100160628  mov      x3, x24
+0x010016062c  bl       #0x1001bcdc0  ; [sel registerClient:forService:error:]
+0x0100160630  mov      x25, x0
+0x0100160634  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100160638  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x010016063c  ldur     x20, [x29, #-0xd8]
+0x0100160640  cbz      w25, #0x100160830
+0x0100160644  sub      x1, x29, #0xd8
+0x0100160648  ldur     x21, [x29, #-0xf8]
+0x010016064c  mov      x0, x21
+0x0100160650  mov      w2, #0x21
+0x0100160654  mov      x3, #0
+0x0100160658  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x010016065c  mov      x0, x22
+0x0100160660  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160664  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100160668  sub      x0, x29, #0xf0
+0x010016066c  mov      x1, x23
+0x0100160670  mov      x2, x22
+0x0100160674  mov      x20, x21
+0x0100160678  bl       #0x10003f7a4
+0x010016067c  sub      x0, x29, #0xd8
+0x0100160680  bl       #0x1001aef9c  ; -> _swift_endAccess
+0x0100160684  ldur     x0, [x29, #-0xe8]
+0x0100160688  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x010016068c  mov      w0, #8
+0x0100160690  bl       #0x1001adc9c  ; -> _clock_gettime_nsec_np
+0x0100160694  mov      x21, x0
+0x0100160698  sub      x1, x29, #0xd8
+0x010016069c  sub      x8, x29, #0x28
+0x01001606a0  ldur     x24, [x8, #-0x100]
+0x01001606a4  mov      x0, x24
+0x01001606a8  mov      w2, #0x21
+0x01001606ac  mov      x3, #0
+0x01001606b0  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x01001606b4  ldr      x0, [x24]
+0x01001606b8  bl       #0x1001af0ac  ; -> _swift_isUniquelyReferenced_nonNull_native
+0x01001606bc  mov      x3, x0
+0x01001606c0  ldr      x8, [x24]
+0x01001606c4  stur     x8, [x29, #-0xf0]
+0x01001606c8  mov      x8, #-0x8000000000000000
+0x01001606cc  str      x8, [x24]

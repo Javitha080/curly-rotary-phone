@@ -1,0 +1,33 @@
+class DeviceType @ 0x1003fec38
+  -[DeviceType init] = 0x1002eb6c8
+  -[DeviceType copyDeviceTreeProperty:key:] = 0x1002ebf80
+  -[DeviceType copyBootSessionUUID] = 0x1002ec01c
+  -[DeviceType copyBootArgs] = 0x1002ec0d4
+  -[DeviceType copyDeviceTreeInt:key:] = 0x1002ec174
+  -[DeviceType copyDeviceTreeInt:key:defaultValue:] = 0x1002ec26c
+  -[DeviceType copyDeviceTreeString:key:defaultValue:] = 0x1002ec2c4
+  -[DeviceType runningInRAMDisk] = 0x1002ec3ac
+  -[DeviceType product_type] = 0x1002ec448
+  -[DeviceType device_class] = 0x1002ec450
+  -[DeviceType hardware_model] = 0x1002ec458
+  -[DeviceType soc_generation] = 0x1002ec460
+  -[DeviceType device_supports_dcrt_oob] = 0x1002ec468
+  -[DeviceType device_supports_mfi_certificates] = 0x1002ec470
+  -[DeviceType device_supports_eda_certificates] = 0x1002ec478
+  -[DeviceType is_prodfused_demoted] = 0x1002ec480
+  -[DeviceType is_devfused_undemoted] = 0x1002ec488
+  -[DeviceType is_dev_board] = 0x1002ec490
+  -[DeviceType is_fpga] = 0x1002ec498
+  -[DeviceType is_ipod] = 0x1002ec4a0
+  -[DeviceType is_ipad] = 0x1002ec4a8
+  -[DeviceType is_iphone] = 0x1002ec4b0
+  -[DeviceType is_audio_accessory] = 0x1002ec4b8
+  -[DeviceType is_home_accessory] = 0x1002ec4c0
+  -[DeviceType has_baseband] = 0x1002ec4c8
+  -[DeviceType should_hactivate] = 0x1002ec4d0
+  -[DeviceType is_internal_build] = 0x1002ec4d8
+  -[DeviceType is_factory_restored] = 0x1002ec4e0
+  -[DeviceType has_internal_diagnostics] = 0x1002ec4e8
+  -[DeviceType ucrt_enforced] = 0x1002ec4f0
+  -[DeviceType .cxx_destruct] = 0x1002ec4f8
+  -[DeviceType L�R!] = 0x10000000c

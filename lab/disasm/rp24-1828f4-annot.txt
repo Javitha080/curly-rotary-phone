@@ -1,0 +1,259 @@
+0x01001828f4  bl       #0x1001ac66c  ; -> _$s7Rapport12RPIRKRatchetC18dateRatchetIRKData16fromPermanentIRK3for10Foundation4DataVAI_AG4DateVtKFZ
+0x01001828f8  cbz      x21, #0x100182a28
+0x01001828fc  mov      x20, x21
+0x0100182900  ldr      x0, [x22, #0x108]
+0x0100182904  ldp      x1, x8, [x22, #0xf0]
+0x0100182908  ldr      x9, [x8, #8]!
+0x010018290c  mov      x17, x8
+0x0100182910  movk     x17, #0x4f8, lsl #48
+0x0100182914  blraa    x9, x17
+0x0100182918  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x010018291c  b        #0x100182990
+0x0100182920  adrp     x8, #0x100213000
+0x0100182924  add      x8, x8, #0x1a0  ; str 'Failed to get me card'
+0x0100182928  sub      x8, x8, #0x20
+0x010018292c  orr      x19, x8, #0x8000000000000000
+0x0100182930  adrp     x8, #0x100213000
+0x0100182934  add      x8, x8, #0x1c0  ; str '/Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Pairing/RPPairingHelpers.swift'
+0x0100182938  sub      x8, x8, #0x20
+0x010018293c  orr      x21, x8, #0x8000000000000000
+0x0100182940  bl       #0x10011b5b0
+0x0100182944  mov      x1, x0
+0x0100182948  adrp     x0, #0x100257000
+0x010018294c  add      x0, x0, #0x298
+0x0100182950  mov      x2, #0
+0x0100182954  mov      w3, #0
+0x0100182958  bl       #0x1001aedbc  ; -> _swift_allocError
+0x010018295c  mov      x20, x0
+0x0100182960  mov      x8, #0x15
+0x0100182964  movk     x8, #0xd000, lsl #48
+0x0100182968  stp      x8, x19, [x1]
+0x010018296c  mov      w9, #0x8a
+0x0100182970  orr      x8, x8, x9
+0x0100182974  stp      x8, x21, [x1, #0x10]
+0x0100182978  mov      w8, #0x5b
+0x010018297c  str      x8, [x1, #0x20]
+0x0100182980  mov      w8, #1
+0x0100182984  strb     w8, [x1, #0x28]
+0x0100182988  mov      x21, x0
+0x010018298c  bl       #0x1001af40c  ; -> _swift_willThrow
+0x0100182990  ldp      x19, x0, [x22, #0x100]
+0x0100182994  ldp      x23, x21, [x22, #0xe0]
+0x0100182998  ldp      x25, x24, [x22, #0xc0]
+0x010018299c  ldp      x27, x26, [x22, #0xa0]
+0x01001829a0  ldr      x28, [x22, #0x88]
+0x01001829a4  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829a8  mov      x0, x19
+0x01001829ac  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829b0  mov      x0, x21
+0x01001829b4  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829b8  mov      x0, x23
+0x01001829bc  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829c0  mov      x0, x24
+0x01001829c4  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829c8  mov      x0, x25
+0x01001829cc  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829d0  mov      x0, x26
+0x01001829d4  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829d8  mov      x0, x27
+0x01001829dc  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829e0  mov      x0, x28
+0x01001829e4  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x01001829e8  mov      x0, x22
+0x01001829ec  ldr      x1, [x0, #8]!
+0x01001829f0  ldp      x29, x30, [sp, #0xd0]
+0x01001829f4  ldp      x21, x19, [sp, #0xb8]
+0x01001829f8  ldp      x24, x23, [sp, #0xa8]
+0x01001829fc  ldp      x26, x25, [sp, #0x98]
+0x0100182a00  ldp      x28, x27, [sp, #0x88]
+0x0100182a04  and      x29, x29, #0xefffffffffffffff
+0x0100182a08  add      sp, sp, #0xe0
+0x0100182a0c  autibsp  
+0x0100182a10  eor      x16, x30, x30, lsl #1
+0x0100182a14  tbz      x16, #0x3e, #0x100182a1c
+0x0100182a18  brk      #0xc471
+0x0100182a1c  mov      x16, x0
+0x0100182a20  movk     x16, #0xd707, lsl #48
+0x0100182a24  braa     x1, x16
+0x0100182a28  mov      x23, x0
+0x0100182a2c  mov      x27, x1
+0x0100182a30  mov      x0, x26
+0x0100182a34  bl       #0x1001b9d20  ; [sel imageData]
+0x0100182a38  mov      x29, x29
+0x0100182a3c  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100182a40  str      x24, [sp, #0x50]
+0x0100182a44  str      x19, [sp, #0x40]
+0x0100182a48  cbz      x0, #0x100182a60
+0x0100182a4c  mov      x20, x0
+0x0100182a50  bl       #0x1001abd5c  ; -> _$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ
+0x0100182a54  stp      x1, x0, [x29, #-0x60]
+0x0100182a58  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100182a5c  b        #0x100182a68
+0x0100182a60  mov      x8, #-0x1000000000000000
+0x0100182a64  stp      x8, xzr, [x29, #-0x60]
+0x0100182a68  ldr      x1, [x22, #0x108]
+0x0100182a6c  ldp      x2, x10, [x22, #0xf0]
+0x0100182a70  ldr      x8, [x22, #0xe8]
+0x0100182a74  ldp      x20, x9, [x22, #0xc8]
+0x0100182a78  ldp      x21, x24, [x22, #0xb0]
+0x0100182a7c  ldr      x19, [x22, #0x70]
+0x0100182a80  str      x9, [sp, #0x20]
+0x0100182a84  ldrsw    x9, [x9, #0x18]
+0x0100182a88  ldr      x11, [x10, #0x10]!
+0x0100182a8c  add      x0, x8, x9
+0x0100182a90  str      x10, [sp, #0x28]
+0x0100182a94  str      x11, [sp, #0x18]
+0x0100182a98  mov      x17, x10
+0x0100182a9c  movk     x17, #0xe3ba, lsl #48
+0x0100182aa0  blraa    x11, x17
+0x0100182aa4  ldr      q0, [x19]
+0x0100182aa8  stur     q0, [x22, #0x10]
+0x0100182aac  add      x0, x22, #0x10
+0x0100182ab0  add      x1, x22, #0x30
+0x0100182ab4  bl       #0x10011b994
+0x0100182ab8  mov      x8, x20
+0x0100182abc  bl       #0x1001abeac  ; -> _$s10Foundation4UUIDVACycfC
+0x0100182ac0  bl       #0x1001abe6c  ; -> _$s10Foundation4UUIDV10uuidStringSSvg
+0x0100182ac4  mov      x19, x0
+0x0100182ac8  str      x1, [sp, #0x68]
+0x0100182acc  ldr      x8, [x24, #8]!
+0x0100182ad0  mov      x0, x20
+0x0100182ad4  mov      x1, x21
+0x0100182ad8  str      x24, [sp, #0x38]
+0x0100182adc  str      x8, [sp, #0x10]
+0x0100182ae0  mov      x17, x24
+0x0100182ae4  movk     x17, #0x4f8, lsl #48
+0x0100182ae8  blraa    x8, x17
+0x0100182aec  mov      x0, x26
+0x0100182af0  bl       #0x1001b9480  ; [sel givenName]
+0x0100182af4  mov      x29, x29
+0x0100182af8  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100182afc  str      x25, [sp, #0x48]
+0x0100182b00  cbz      x0, #0x100182b1c
+0x0100182b04  mov      x21, x0
+0x0100182b08  bl       #0x1001ac7ac  ; -> _$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x0100182b0c  mov      x28, x0
+0x0100182b10  mov      x20, x1
+0x0100182b14  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100182b18  b        #0x100182b24
+0x0100182b1c  mov      x28, #0
+0x0100182b20  mov      x20, #-0x2000000000000000
+0x0100182b24  mov      x0, x26
+0x0100182b28  bl       #0x1001b8c60  ; [sel familyName]
+0x0100182b2c  mov      x29, x29
+0x0100182b30  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100182b34  cbz      x0, #0x100182b50
+0x0100182b38  mov      x25, x0
+0x0100182b3c  bl       #0x1001ac7ac  ; -> _$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x0100182b40  mov      x21, x0
+0x0100182b44  mov      x24, x1
+0x0100182b48  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x0100182b4c  b        #0x100182b58
+0x0100182b50  mov      x21, #0
+0x0100182b54  mov      x24, #-0x2000000000000000
+0x0100182b58  ldr      x8, [x22, #0xe8]
+0x0100182b5c  ldr      x11, [x22, #0xd0]
+0x0100182b60  ldr      x9, [x22, #0x70]
+0x0100182b64  ldr      q0, [x9, #0x30]
+0x0100182b68  stur     q0, [x22, #0x20]
+0x0100182b6c  stp      xzr, xzr, [x8]
+0x0100182b70  ldur     x10, [x29, #-0x58]
+0x0100182b74  str      x10, [x8, #0x10]
+0x0100182b78  ldur     x10, [x29, #-0x60]
+0x0100182b7c  str      x10, [x8, #0x18]
+0x0100182b80  ldrsw    x10, [x11, #0x1c]
+0x0100182b84  add      x10, x8, x10
+0x0100182b88  ldur     q0, [x22, #0x10]
+0x0100182b8c  str      q0, [x10]
+0x0100182b90  ldrsw    x10, [x11, #0x20]
+0x0100182b94  add      x10, x8, x10
+0x0100182b98  ldr      x12, [sp, #0x68]
+0x0100182b9c  stp      x19, x12, [x10]
+0x0100182ba0  ldrsw    x10, [x11, #0x24]
+0x0100182ba4  add      x10, x8, x10
+0x0100182ba8  stp      x28, x20, [x10]
+0x0100182bac  ldrsw    x10, [x11, #0x28]
+0x0100182bb0  add      x10, x8, x10
+0x0100182bb4  stp      x21, x24, [x10]
+0x0100182bb8  ldrsw    x10, [x11, #0x2c]
+0x0100182bbc  add      x10, x8, x10
+0x0100182bc0  stp      x23, x27, [x10]
+0x0100182bc4  str      x11, [sp, #0x30]
+0x0100182bc8  ldrsw    x10, [x11, #0x30]
+0x0100182bcc  add      x8, x8, x10
+0x0100182bd0  ldr      q0, [x9, #0x30]
+0x0100182bd4  str      q0, [x8]
+0x0100182bd8  add      x0, x22, #0x20
+0x0100182bdc  add      x1, x22, #0x40
+0x0100182be0  bl       #0x100182404
+0x0100182be4  adrp     x3, #0x100266000
+0x0100182be8  ldr      x3, [x3, #0x3f8]
+0x0100182bec  mov      w0, #0
+0x0100182bf0  mov      w1, #1
+0x0100182bf4  mov      w2, #1
+0x0100182bf8  bl       #0x100172034
+0x0100182bfc  mov      x3, x0
+0x0100182c00  ldp      x19, x8, [x0, #0x10]
+0x0100182c04  add      x20, x19, #1
+0x0100182c08  cmp      x19, x8, lsr #1
+0x0100182c0c  stur     x26, [x29, #-0x60]
+0x0100182c10  b.hs     #0x10018308c
+0x0100182c14  ldr      x10, [x22, #0x108]
+0x0100182c18  ldp      x8, x21, [x22, #0xf0]
+0x0100182c1c  str      x8, [sp, #0x68]
+0x0100182c20  ldr      x0, [x22, #0xe8]
+0x0100182c24  ldr      x8, [x22, #0xd8]
+0x0100182c28  ldp      x25, x27, [x22, #0xa0]
+0x0100182c2c  ldp      x9, x28, [x22, #0x90]
+0x0100182c30  stp      x10, x9, [sp, #0x58]
+0x0100182c34  ldp      x24, x23, [x22, #0x80]
+0x0100182c38  ldr      x26, [x22, #0x78]
+0x0100182c3c  str      x20, [x3, #0x10]
+0x0100182c40  ldrb     w9, [x8, #0x50]
+0x0100182c44  add      x10, x9, #0x20
+0x0100182c48  bic      x10, x10, x9
+0x0100182c4c  stur     x3, [x29, #-0x58]
+0x0100182c50  add      x9, x3, x10
+0x0100182c54  ldr      x8, [x8, #0x48]
+0x0100182c58  stp      x8, x10, [sp]
+0x0100182c5c  mul      x8, x8, x19
+0x0100182c60  add      x1, x9, x8
+0x0100182c64  bl       #0x10018709c
+0x0100182c68  mov      x8, x25
+0x0100182c6c  bl       #0x1001abedc  ; -> _$s10Foundation8CalendarV7RapportE013rp_irkRatchetB0ACvgZ
+0x0100182c70  adrp     x8, #0x100265000
+0x0100182c74  ldr      x8, [x8, #0xf78]
+0x0100182c78  ldr      w1, [x8]
+0x0100182c7c  mov      x8, x24
+0x0100182c80  ldr      x9, [x8, #0x68]!
+0x0100182c84  mov      x0, x23
+0x0100182c88  mov      x2, x26
+0x0100182c8c  mov      x17, x8
+0x0100182c90  movk     x17, #0xb2e4, lsl #48
+0x0100182c94  blraa    x9, x17
+0x0100182c98  mov      x8, x27
+0x0100182c9c  mov      x0, x23
+0x0100182ca0  mov      w1, #1
+0x0100182ca4  ldr      x2, [sp, #0x58]
+0x0100182ca8  mov      w3, #0
+0x0100182cac  mov      x20, x25
+0x0100182cb0  bl       #0x1001abecc  ; -> _$s10Foundation8CalendarV4date8byAdding5value2to18wrappingComponentsAA4DateVSgAC9ComponentO_SiAJSbtF
+0x0100182cb4  ldr      x8, [x24, #8]!
+0x0100182cb8  mov      x0, x23
+0x0100182cbc  mov      x1, x26
+0x0100182cc0  mov      x17, x24
+0x0100182cc4  movk     x17, #0x4f8, lsl #48
+0x0100182cc8  blraa    x8, x17
+0x0100182ccc  ldr      x8, [x28, #8]!
+0x0100182cd0  mov      x0, x25
+0x0100182cd4  ldr      x1, [sp, #0x60]
+0x0100182cd8  mov      x17, x28
+0x0100182cdc  movk     x17, #0x4f8, lsl #48
+0x0100182ce0  blraa    x8, x17
+0x0100182ce4  ldr      x8, [x21, #0x30]!
+0x0100182ce8  mov      x0, x27
+0x0100182cec  mov      w1, #1
+0x0100182cf0  ldr      x2, [sp, #0x68]
+0x0100182cf4  mov      x17, x21
+0x0100182cf8  movk     x17, #0x60f0, lsl #48
+0x0100182cfc  blraa    x8, x17

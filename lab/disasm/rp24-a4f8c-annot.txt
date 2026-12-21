@@ -1,0 +1,81 @@
+0x01000a4f8c  mov      x0, x21
+0x01000a4f90  ldp      x29, x30, [sp, #0xb0]
+0x01000a4f94  ldp      x20, x19, [sp, #0xa0]
+0x01000a4f98  ldp      x22, x21, [sp, #0x90]
+0x01000a4f9c  ldp      x24, x23, [sp, #0x80]
+0x01000a4fa0  ldp      x26, x25, [sp, #0x70]
+0x01000a4fa4  ldp      x28, x27, [sp, #0x60]
+0x01000a4fa8  add      sp, sp, #0xc0
+0x01000a4fac  retab    
+0x01000a4fb0  bl       #0x1001adb8c  ; -> ___stack_chk_fail
+0x01000a4fb4  pacibsp  
+0x01000a4fb8  sub      sp, sp, #0xa0
+0x01000a4fbc  stp      x28, x27, [sp, #0x40]
+0x01000a4fc0  stp      x26, x25, [sp, #0x50]
+0x01000a4fc4  stp      x24, x23, [sp, #0x60]
+0x01000a4fc8  stp      x22, x21, [sp, #0x70]
+0x01000a4fcc  stp      x20, x19, [sp, #0x80]
+0x01000a4fd0  stp      x29, x30, [sp, #0x90]
+0x01000a4fd4  add      x29, sp, #0x90
+0x01000a4fd8  mov      x20, x3
+0x01000a4fdc  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x01000a4fe0  mov      x19, x0
+0x01000a4fe4  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x01000a4fe8  mov      x20, x0
+0x01000a4fec  adrp     x8, #0x100265000
+0x01000a4ff0  ldr      x0, [x8, #0xa10]
+0x01000a4ff4  bl       #0x1001c1de0  ; -> [sel sharedCompanionLinkDaemon]
+0x01000a4ff8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a4ffc  mov      x21, x0
+0x01000a5000  bl       #0x1001bb1a0  ; -> [sel localDeviceInfo]
+0x01000a5004  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5008  mov      x28, x0
+0x01000a500c  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000a5010  mov      x0, x28
+0x01000a5014  bl       #0x1001b5500  ; -> [sel accountAltDSID]
+0x01000a5018  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a501c  mov      x23, x0
+0x01000a5020  cbz      x0, #0x1000a503c
+0x01000a5024  mov      x0, x19
+0x01000a5028  bl       #0x1001b5500  ; -> [sel accountAltDSID]
+0x01000a502c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5030  mov      x21, x0
+0x01000a5034  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000a5038  cbz      x21, #0x1000a5044
+0x01000a503c  mov      w27, #0
+0x01000a5040  b        #0x1000a5054
+0x01000a5044  mov      x0, x19
+0x01000a5048  mov      x2, x23
+0x01000a504c  bl       #0x1001be780  ; -> [sel setAccountAltDSID:]
+0x01000a5050  mov      w27, #0x2000000
+0x01000a5054  mov      x0, x28
+0x01000a5058  bl       #0x1001b5520  ; -> [sel accountID]
+0x01000a505c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5060  mov      x25, x0
+0x01000a5064  cbz      x0, #0x1000a5090
+0x01000a5068  mov      x0, x19
+0x01000a506c  bl       #0x1001b5520  ; -> [sel accountID]
+0x01000a5070  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a5074  mov      x21, x0
+0x01000a5078  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000a507c  cbnz     x21, #0x1000a5090
+0x01000a5080  mov      x0, x19
+0x01000a5084  mov      x2, x25
+0x01000a5088  bl       #0x1001be7a0  ; -> [sel setAccountID:]
+0x01000a508c  orr      w27, w27, #0x2000
+0x01000a5090  mov      x0, x20
+0x01000a5094  bl       #0x1001b8200  ; -> [sel deviceIRKData]
+0x01000a5098  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a509c  mov      x26, x0
+0x01000a50a0  cbz      x0, #0x1000a5114
+0x01000a50a4  mov      x0, x19
+0x01000a50a8  bl       #0x1001b8200  ; -> [sel deviceIRKData]
+0x01000a50ac  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000a50b0  bl       #0x1001ae9fc  ; -> _objc_retain
+0x01000a50b4  mov      x22, x0
+0x01000a50b8  bl       #0x1001aeaec  ; -> _objc_retain_x26
+0x01000a50bc  mov      x24, x0
+0x01000a50c0  cmp      x22, x0
+0x01000a50c4  b.eq     #0x1000a50f0
+0x01000a50c8  cbz      x22, #0x1000a5100
+0x01000a50cc  mov      x0, x22

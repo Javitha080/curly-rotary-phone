@@ -1,0 +1,68 @@
+0x010014d4b0  pacibsp  
+0x010014d4b4  orr      x29, x29, #0x1000000000000000
+0x010014d4b8  str      x23, [sp, #-0x30]!
+0x010014d4bc  stp      x21, x19, [sp, #8]
+0x010014d4c0  stp      x29, x30, [sp, #0x20]
+0x010014d4c4  add      x16, sp, #0x18
+0x010014d4c8  movk     x16, #0xc31a, lsl #48
+0x010014d4cc  mov      x17, x22
+0x010014d4d0  pacdb    x17, x16
+0x010014d4d4  str      x17, [sp, #0x18]
+0x010014d4d8  add      x29, sp, #0x20
+0x010014d4dc  ldr      x8, [x22, #0x10]
+0x010014d4e0  ldr      x20, [x8, #0xe8]
+0x010014d4e4  ldr      x0, [x8, #0x88]
+0x010014d4e8  cbz      x0, #0x10014d514
+0x010014d4ec  bl       #0x1001b8200  ; [sel deviceIRKData]
+0x010014d4f0  mov      x29, x29
+0x010014d4f4  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x010014d4f8  cbz      x0, #0x10014d514
+0x010014d4fc  mov      x23, x0
+0x010014d500  bl       #0x1001abd5c  ; -> _$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ
+0x010014d504  mov      x19, x0
+0x010014d508  mov      x21, x1
+0x010014d50c  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x010014d510  b        #0x10014d51c
+0x010014d514  mov      x19, #0
+0x010014d518  mov      x21, #-0x1000000000000000
+0x010014d51c  stp      x19, x21, [x22, #0x20]
+0x010014d520  adrp     x8, #0x1001d4000
+0x010014d524  add      x8, x8, #0x60
+0x010014d528  ldr      w0, [x8, #4]
+0x010014d52c  bl       #0x1001af30c  ; -> _swift_task_alloc
+0x010014d530  mov      x17, x22
+0x010014d534  str      x0, [x22, #0x30]
+0x010014d538  mov      x16, x0
+0x010014d53c  movk     x16, #0xbda2, lsl #48
+0x010014d540  pacda    x17, x16
+0x010014d544  str      x17, [x0]
+0x010014d548  add      x8, x0, #8
+0x010014d54c  adrp     x16, #0x10014d000
+0x010014d550  add      x16, x16, #0x594
+0x010014d554  mov      x17, x8
+0x010014d558  movk     x17, #0xd707, lsl #48
+0x010014d55c  pacia    x16, x17
+0x010014d560  str      x16, [x0, #8]
+0x010014d564  mov      x22, x0
+0x010014d568  mov      x0, x19
+0x010014d56c  mov      x1, x21
+0x010014d570  ldp      x29, x30, [sp, #0x20]
+0x010014d574  ldp      x21, x19, [sp, #8]
+0x010014d578  ldr      x23, [sp], #0x30
+0x010014d57c  and      x29, x29, #0xefffffffffffffff
+0x010014d580  autibsp  
+0x010014d584  eor      x16, x30, x30, lsl #1
+0x010014d588  tbz      x16, #0x3e, #0x10014d590
+0x010014d58c  brk      #0xc471
+0x010014d590  b        #0x100177dac
+0x010014d594  pacibsp  
+0x010014d598  orr      x29, x29, #0x1000000000000000
+0x010014d59c  sub      sp, sp, #0x40
+0x010014d5a0  stp      x24, x23, [sp, #8]
+0x010014d5a4  stp      x21, x19, [sp, #0x18]
+0x010014d5a8  stp      x29, x30, [sp, #0x30]
+0x010014d5ac  add      x16, sp, #0x28
+0x010014d5b0  movk     x16, #0xc31a, lsl #48
+0x010014d5b4  mov      x17, x22
+0x010014d5b8  pacdb    x17, x16
+0x010014d5bc  str      x17, [sp, #0x28]

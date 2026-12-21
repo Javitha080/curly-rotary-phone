@@ -1,0 +1,108 @@
+0x0100111dc0  mov      x9, sp
+0x0100111dc4  add      x10, x8, #0xf
+0x0100111dc8  and      x12, x10, #0xfffffffffffffff0
+0x0100111dcc  sub      x9, x9, x12
+0x0100111dd0  stur     x9, [x29, #-0xb8]
+0x0100111dd4  mov      sp, x9
+0x0100111dd8  mov      x9, x8
+0x0100111ddc  adrp     x17, #0x100266000
+0x0100111de0  add      x17, x17, #0x618
+0x0100111de4  ldr      x16, [x17]
+0x0100111de8  blraa    x16, x17
+0x0100111dec  mov      x9, sp
+0x0100111df0  sub      x9, x9, x12
+0x0100111df4  stur     x9, [x29, #-0xd0]
+0x0100111df8  mov      sp, x9
+0x0100111dfc  mov      x9, x8
+0x0100111e00  adrp     x17, #0x100266000
+0x0100111e04  add      x17, x17, #0x618
+0x0100111e08  ldr      x16, [x17]
+0x0100111e0c  blraa    x16, x17
+0x0100111e10  mov      x8, sp
+0x0100111e14  sub      x8, x8, x12
+0x0100111e18  stur     x8, [x29, #-0xa0]
+0x0100111e1c  mov      sp, x8
+0x0100111e20  adrp     x28, #0x100266000
+0x0100111e24  ldr      x28, [x28, #0x3f8]
+0x0100111e28  stur     x28, [x29, #-0x80]
+0x0100111e2c  mov      x27, x26
+0x0100111e30  ldr      x8, [x27, #0x38]!
+0x0100111e34  ldrb     w9, [x26, #0x20]
+0x0100111e38  and      x10, x9, #0x3f
+0x0100111e3c  mov      w11, #1
+0x0100111e40  lsl      x9, x11, x9
+0x0100111e44  mov      x11, #-1
+0x0100111e48  lsl      x12, x11, x9
+0x0100111e4c  cmp      w10, #6
+0x0100111e50  csinv    x10, x11, x12, hs
+0x0100111e54  and      x11, x10, x8
+0x0100111e58  adrp     x8, #0x100287000
+0x0100111e5c  ldr      x8, [x8, #0xc40]
+0x0100111e60  sub      x10, x29, #0xa0
+0x0100111e64  stur     x8, [x10, #-0x100]
+0x0100111e68  adrp     x8, #0x100287000
+0x0100111e6c  ldr      x8, [x8, #0xca0]
+0x0100111e70  sub      x10, x29, #0x50
+0x0100111e74  stur     x19, [x10, #-0x100]
+0x0100111e78  add      x10, x19, x8
+0x0100111e7c  sub      x8, x29, #0x60
+0x0100111e80  stur     x10, [x8, #-0x100]
+0x0100111e84  add      x8, x9, #0x3f
+0x0100111e88  lsr      x19, x8, #6
+0x0100111e8c  add      x9, x13, #0x10
+0x0100111e90  add      x8, x13, #0x20
+0x0100111e94  stp      x8, x9, [x29, #-0xe0]
+0x0100111e98  add      x8, x13, #0x58
+0x0100111e9c  stur     x8, [x29, #-0xe8]
+0x0100111ea0  adrp     x8, #0x100266000
+0x0100111ea4  ldr      x8, [x8, #0x1b0]
+0x0100111ea8  adrp     x9, #0x100266000
+0x0100111eac  ldr      x9, [x9, #0x1c0]
+0x0100111eb0  ldr      w8, [x8]
+0x0100111eb4  stur     w8, [x29, #-0xec]
+0x0100111eb8  ldr      w8, [x9]
+0x0100111ebc  sub      x9, x29, #0x44
+0x0100111ec0  stur     w8, [x9, #-0x100]
+0x0100111ec4  adrp     x8, #0x100266000
+0x0100111ec8  ldr      x8, [x8, #0x1b8]
+0x0100111ecc  ldr      w8, [x8]
+0x0100111ed0  sub      x9, x29, #0x74
+0x0100111ed4  stur     w8, [x9, #-0x100]
+0x0100111ed8  add      x8, x13, #0x60
+0x0100111edc  sub      x9, x29, #0x18
+0x0100111ee0  stur     x8, [x9, #-0x100]
+0x0100111ee4  add      x8, x24, #0x20
+0x0100111ee8  sub      x9, x29, #0x20
+0x0100111eec  stur     x8, [x9, #-0x100]
+0x0100111ef0  add      x8, x24, #0x10
+0x0100111ef4  sub      x9, x29, #0x28
+0x0100111ef8  stur     x8, [x9, #-0x100]
+0x0100111efc  add      x8, x20, #0x10
+0x0100111f00  sub      x9, x29, #0x88
+0x0100111f04  stur     x8, [x9, #-0x100]
+0x0100111f08  add      x8, x20, #8
+0x0100111f0c  sub      x9, x29, #0x90
+0x0100111f10  stur     x8, [x9, #-0x100]
+0x0100111f14  mov      x20, x0
+0x0100111f18  add      x8, x24, #8
+0x0100111f1c  sub      x9, x29, #0x30
+0x0100111f20  stur     x8, [x9, #-0x100]
+0x0100111f24  mov      x24, x21
+0x0100111f28  mov      x21, x23
+0x0100111f2c  stur     x13, [x29, #-0xc8]
+0x0100111f30  add      x8, x13, #8
+0x0100111f34  sub      x9, x29, #8
+0x0100111f38  stur     x8, [x9, #-0x100]
+0x0100111f3c  stur     x26, [x29, #-0xb0]
+0x0100111f40  mov      x0, x26
+0x0100111f44  mov      x26, x11
+0x0100111f48  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100111f4c  mov      x25, #0
+0x0100111f50  adrp     x8, #0x1001cf000
+0x0100111f54  ldr      d0, [x8, #0x5e8]
+0x0100111f58  sub      x8, x29, #0xf0
+0x0100111f5c  stur     q0, [x8, #-0x100]
+0x0100111f60  adrp     x8, #0x1001d1000
+0x0100111f64  ldr      q0, [x8, #0x370]
+0x0100111f68  sub      x8, x29, #0xd0
+0x0100111f6c  stur     q0, [x8, #-0x100]

@@ -1,0 +1,81 @@
+; section=__TEXT,__text
+0x01000e1200  e0031caa   mov      x0, x28
+0x01000e1204  577e0394   bl       #0x1001c0b60
+0x01000e1208  9d570394   bl       #0x1001b707c   ; -> _objc_claimAutoreleasedReturnValue
+0x01000e120c  10580394   bl       #0x1001b724c   ; -> _objc_retain
+0x01000e1210  f60300aa   mov      x22, x0
+0x01000e1214  36580394   bl       #0x1001b72ec   ; -> _objc_retain_x21
+0x01000e1218  f90300aa   mov      x25, x0
+0x01000e121c  df0200eb   cmp      x22, x0
+0x01000e1220  60010054   b.eq     #0x1000e124c
+0x01000e1224  d60100b4   cbz      x22, #0x1000e125c
+0x01000e1228  e00316aa   mov      x0, x22
+0x01000e122c  e20319aa   mov      x2, x25
+0x01000e1230  84880394   bl       #0x1001c3440
+0x01000e1234  fb0300aa   mov      x27, x0
+0x01000e1238  ed570394   bl       #0x1001b71ec   ; -> _objc_release_x25
+0x01000e123c  e0570394   bl       #0x1001b71bc   ; -> _objc_release_x22
+0x01000e1240  df570394   bl       #0x1001b71bc   ; -> _objc_release_x22
+0x01000e1244  fb000036   tbz      w27, #0, #0x1000e1260
+0x01000e1248  0a000014   b        #0x1000e1270
+0x01000e124c  e8570394   bl       #0x1001b71ec   ; -> _objc_release_x25
+0x01000e1250  db570394   bl       #0x1001b71bc   ; -> _objc_release_x22
+0x01000e1254  da570394   bl       #0x1001b71bc   ; -> _objc_release_x22
+0x01000e1258  06000014   b        #0x1000e1270
+0x01000e125c  e4570394   bl       #0x1001b71ec   ; -> _objc_release_x25
+0x01000e1260  e0031caa   mov      x0, x28
+0x01000e1264  e20319aa   mov      x2, x25
+0x01000e1268  669b0394   bl       #0x1001c8000
+0x01000e126c  5a031e32   orr      w26, w26, #4
+0x01000e1270  cf570394   bl       #0x1001b71ac   ; -> _objc_release_x21
+0x01000e1274  a8c35ab8   ldur     w8, [x29, #-0x54]
+0x01000e1278  28030034   cbz      w8, #0x1000e12dc
+0x01000e127c  890d00d0   adrp     x9, #0x100293000
+0x01000e1280  29f948b9   ldr      w9, [x9, #0x8f8]
+0x01000e1284  3ff10071   cmp      w9, #0x3c
+0x01000e1288  ac020054   b.gt     #0x1000e12dc
+0x01000e128c  3f050031   cmn      w9, #1
+0x01000e1290  c0010054   b.eq     #0x1000e12c8
+0x01000e1294  e80f00f9   str      x8, [sp, #0x18]
+0x01000e1298  e82b40f9   ldr      x8, [sp, #0x50]
+0x01000e129c  f4a300a9   stp      x20, x8, [sp, #8]
+0x01000e12a0  f30300f9   str      x19, [sp]
+0x01000e12a4  800d00d0   adrp     x0, #0x100293000
+0x01000e12a8  00e02391   add      x0, x0, #0x8f8
+0x01000e12ac  810900d0   adrp     x1, #0x100213000
+0x01000e12b0  211c3491   add      x1, x1, #0xd07
+0x01000e12b4  830900d0   adrp     x3, #0x100213000
+0x01000e12b8  637c3691   add      x3, x3, #0xd9f
+0x01000e12bc  82078052   mov      w2, #0x3c
+0x01000e12c0  1f530394   bl       #0x1001b5f3c   ; -> _LogPrintF
+0x01000e12c4  06000014   b        #0x1000e12dc
+0x01000e12c8  800d00d0   adrp     x0, #0x100293000
+0x01000e12cc  00e02391   add      x0, x0, #0x8f8
+0x01000e12d0  81078052   mov      w1, #0x3c
+0x01000e12d4  2e540394   bl       #0x1001b638c   ; -> __LogCategory_Initialize
+0x01000e12d8  20330035   cbnz     w0, #0x1000e193c
+0x01000e12dc  bfc31ab8   stur     wzr, [x29, #-0x54]
+0x01000e12e0  410c00f0   adrp     x1, #0x10026c000
+0x01000e12e4  21603d91   add      x1, x1, #0xf58
+0x01000e12e8  a35301d1   sub      x3, x29, #0x54
+0x01000e12ec  e00317aa   mov      x0, x23
+0x01000e12f0  02048052   mov      w2, #0x20
+0x01000e12f4  d6510394   bl       #0x1001b5a4c   ; -> _CFDictionaryGetCFDataOfLength
+0x01000e12f8  61570394   bl       #0x1001b707c   ; -> _objc_claimAutoreleasedReturnValue
+0x01000e12fc  f50300aa   mov      x21, x0
+0x01000e1300  a00300b4   cbz      x0, #0x1000e1374
+0x01000e1304  e0031caa   mov      x0, x28
+0x01000e1308  7e7f0394   bl       #0x1001c1100
+0x01000e130c  5c570394   bl       #0x1001b707c   ; -> _objc_claimAutoreleasedReturnValue
+0x01000e1310  cf570394   bl       #0x1001b724c   ; -> _objc_retain
+0x01000e1314  f60300aa   mov      x22, x0
+0x01000e1318  f5570394   bl       #0x1001b72ec   ; -> _objc_retain_x21
+0x01000e131c  f90300aa   mov      x25, x0
+0x01000e1320  df0200eb   cmp      x22, x0
+0x01000e1324  60010054   b.eq     #0x1000e1350
+0x01000e1328  d60100b4   cbz      x22, #0x1000e1360
+0x01000e132c  e00316aa   mov      x0, x22
+0x01000e1330  e20319aa   mov      x2, x25
+0x01000e1334  43880394   bl       #0x1001c3440
+0x01000e1338  fb0300aa   mov      x27, x0
+0x01000e133c  ac570394   bl       #0x1001b71ec   ; -> _objc_release_x25

@@ -1,0 +1,18 @@
+0x010001e72c  retab    
+0x010001e730  adrp     x0, #0x100264000
+0x010001e734  add      x0, x0, #0x470
+0x010001e738  ret      
+0x010001e73c  adrp     x0, #0x100264000
+0x010001e740  add      x0, x0, #0x480
+0x010001e744  ret      
+0x010001e748  pacibsp  
+0x010001e74c  stp      x28, x27, [sp, #-0x60]!
+0x010001e750  stp      x26, x25, [sp, #0x10]
+0x010001e754  stp      x24, x23, [sp, #0x20]
+0x010001e758  stp      x22, x21, [sp, #0x30]
+0x010001e75c  stp      x20, x19, [sp, #0x40]
+0x010001e760  stp      x29, x30, [sp, #0x50]
+0x010001e764  add      x29, sp, #0x50
+0x010001e768  sub      sp, sp, #0x30
+0x010001e76c  mov      x23, x3
+0x010001e770  mov      x25, x2

@@ -1,0 +1,192 @@
+0x0100152da4  mov      x1, #-1
+0x0100152da8  mov      x2, #-1
+0x0100152dac  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100152db0  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100152db4  ldr      x26, [x21, #8]!
+0x0100152db8  ldr      x0, [sp, #8]
+0x0100152dbc  mov      x1, x23
+0x0100152dc0  mov      x17, x21
+0x0100152dc4  movk     x17, #0x4f8, lsl #48
+0x0100152dc8  blraa    x26, x17
+0x0100152dcc  b        #0x100152df4
+0x0100152dd0  ldr      x26, [x21, #8]!
+0x0100152dd4  mov      x0, x8
+0x0100152dd8  mov      x1, x23
+0x0100152ddc  mov      x17, x21
+0x0100152de0  movk     x17, #0x4f8, lsl #48
+0x0100152de4  blraa    x26, x17
+0x0100152de8  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100152dec  mov      x0, x25
+0x0100152df0  bl       #0x1001563a8
+0x0100152df4  ldr      x8, [x22, #0x90]
+0x0100152df8  ldp      x21, x23, [x8]
+0x0100152dfc  add      x0, x28, #0xc8
+0x0100152e00  add      x1, x22, #0x78
+0x0100152e04  mov      w2, #0x21
+0x0100152e08  mov      x3, #0
+0x0100152e0c  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x0100152e10  mov      x0, x23
+0x0100152e14  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100152e18  add      x0, sp, #0x28
+0x0100152e1c  add      x20, x28, #0xc8
+0x0100152e20  mov      x1, x21
+0x0100152e24  mov      x2, x23
+0x0100152e28  bl       #0x10003f7a4
+0x0100152e2c  add      x0, x22, #0x78
+0x0100152e30  bl       #0x1001aef9c  ; -> _swift_endAccess
+0x0100152e34  ldr      x0, [sp, #0x30]
+0x0100152e38  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100152e3c  cbz      x27, #0x100152e90
+0x0100152e40  ldp      x20, x0, [x22, #0xb0]
+0x0100152e44  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x0100152e48  mov      x0, x20
+0x0100152e4c  bl       #0x1001af32c  ; -> _swift_task_dealloc
+0x0100152e50  mov      x0, x22
+0x0100152e54  ldr      x1, [x0, #8]!
+0x0100152e58  ldp      x29, x30, [sp, #0x80]
+0x0100152e5c  ldp      x21, x19, [sp, #0x68]
+0x0100152e60  ldp      x24, x23, [sp, #0x58]
+0x0100152e64  ldp      x26, x25, [sp, #0x48]
+0x0100152e68  ldp      x28, x27, [sp, #0x38]
+0x0100152e6c  and      x29, x29, #0xefffffffffffffff
+0x0100152e70  add      sp, sp, #0x90
+0x0100152e74  autibsp  
+0x0100152e78  eor      x16, x30, x30, lsl #1
+0x0100152e7c  tbz      x16, #0x3e, #0x100152e84
+0x0100152e80  brk      #0xc471
+0x0100152e84  mov      x16, x0
+0x0100152e88  movk     x16, #0xd707, lsl #48
+0x0100152e8c  braa     x1, x16
+0x0100152e90  movk     x19, #0xe3ba, lsl #48
+0x0100152e94  ldr      x20, [x22, #0xb0]
+0x0100152e98  ldr      x2, [x22, #0xa0]
+0x0100152e9c  mov      x0, x20
+0x0100152ea0  ldp      x8, x1, [sp, #0x18]
+0x0100152ea4  blraa    x8, x19
+0x0100152ea8  bl       #0x1001ac04c  ; -> _$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
+0x0100152eac  mov      x20, x0
+0x0100152eb0  bl       #0x1001acbcc  ; -> _$sSo13os_log_type_ta0A0E7defaultABvgZ
+0x0100152eb4  mov      x23, x0
+0x0100152eb8  and      w1, w0, #0xff
+0x0100152ebc  mov      x0, x20
+0x0100152ec0  bl       #0x1001aec0c  ; -> _os_log_type_enabled
+0x0100152ec4  ldp      x25, x19, [x22, #0xa8]
+0x0100152ec8  ldr      x21, [x22, #0xa0]
+0x0100152ecc  cbz      w0, #0x100152f38
+0x0100152ed0  mov      w0, #2
+0x0100152ed4  mov      x1, #-1
+0x0100152ed8  bl       #0x1001af2dc  ; -> _swift_slowAlloc
+0x0100152edc  mov      x24, x0
+0x0100152ee0  strh     wzr, [x0]
+0x0100152ee4  adrp     x0, #0x100000000
+0x0100152ee8  add      x0, x0, #0
+0x0100152eec  adrp     x3, #0x10023c000
+0x0100152ef0  add      x3, x3, #0x950
+0x0100152ef4  and      w2, w23, #0xff
+0x0100152ef8  mov      x1, x20
+0x0100152efc  mov      x4, x24
+0x0100152f00  mov      w5, #2
+0x0100152f04  bl       #0x1001adbdc  ; -> __os_log_impl
+0x0100152f08  mov      x0, x24
+0x0100152f0c  mov      x1, #-1
+0x0100152f10  mov      x2, #-1
+0x0100152f14  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100152f18  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100152f1c  add      x8, x25, #8
+0x0100152f20  mov      x0, x19
+0x0100152f24  mov      x1, x21
+0x0100152f28  mov      x17, x8
+0x0100152f2c  movk     x17, #0x4f8, lsl #48
+0x0100152f30  blraa    x26, x17
+0x0100152f34  b        #0x100152f54
+0x0100152f38  add      x8, x25, #8
+0x0100152f3c  mov      x0, x19
+0x0100152f40  mov      x1, x21
+0x0100152f44  mov      x17, x8
+0x0100152f48  movk     x17, #0x4f8, lsl #48
+0x0100152f4c  blraa    x26, x17
+0x0100152f50  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100152f54  ldr      x19, [x22, #0x98]
+0x0100152f58  ldr      x0, [x19, #0x80]
+0x0100152f5c  mov      w2, #1
+0x0100152f60  bl       #0x1001c0120  ; [sel setKnownType5Detected:]
+0x0100152f64  ldr      x20, [x19, #0xe8]
+0x0100152f68  ldr      x0, [x19, #0x88]
+0x0100152f6c  cbz      x0, #0x100152f98
+0x0100152f70  bl       #0x1001b8200  ; [sel deviceIRKData]
+0x0100152f74  mov      x29, x29
+0x0100152f78  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100152f7c  cbz      x0, #0x100152f98
+0x0100152f80  mov      x23, x0
+0x0100152f84  bl       #0x1001abd5c  ; -> _$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ
+0x0100152f88  mov      x19, x0
+0x0100152f8c  mov      x21, x1
+0x0100152f90  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100152f94  b        #0x100152fa0
+0x0100152f98  mov      x19, #0
+0x0100152f9c  mov      x21, #-0x1000000000000000
+0x0100152fa0  stp      x19, x21, [x22, #0xc0]
+0x0100152fa4  adrp     x8, #0x1001d4000
+0x0100152fa8  add      x8, x8, #0x18
+0x0100152fac  ldr      w0, [x8, #4]
+0x0100152fb0  bl       #0x1001af30c  ; -> _swift_task_alloc
+0x0100152fb4  mov      x17, x22
+0x0100152fb8  str      x0, [x22, #0xd0]
+0x0100152fbc  mov      x16, x0
+0x0100152fc0  movk     x16, #0xbda2, lsl #48
+0x0100152fc4  pacda    x17, x16
+0x0100152fc8  str      x17, [x0]
+0x0100152fcc  add      x8, x0, #8
+0x0100152fd0  adrp     x16, #0x100153000
+0x0100152fd4  add      x16, x16, #0x44
+0x0100152fd8  mov      x17, x8
+0x0100152fdc  movk     x17, #0xd707, lsl #48
+0x0100152fe0  pacia    x16, x17
+0x0100152fe4  str      x16, [x0, #8]
+0x0100152fe8  mov      x22, x0
+0x0100152fec  mov      x0, x19
+0x0100152ff0  mov      x1, x21
+0x0100152ff4  ldp      x29, x30, [sp, #0x80]
+0x0100152ff8  ldp      x21, x19, [sp, #0x68]
+0x0100152ffc  ldp      x24, x23, [sp, #0x58]
+0x0100153000  ldp      x26, x25, [sp, #0x48]
+0x0100153004  ldp      x28, x27, [sp, #0x38]
+0x0100153008  and      x29, x29, #0xefffffffffffffff
+0x010015300c  add      sp, sp, #0x90
+0x0100153010  autibsp  
+0x0100153014  eor      x16, x30, x30, lsl #1
+0x0100153018  tbz      x16, #0x3e, #0x100153020
+0x010015301c  brk      #0xc471
+0x0100153020  b        #0x100174e7c
+0x0100153024  adrp     x0, #0x10028a000
+0x0100153028  add      x0, x0, #0xd60
+0x010015302c  adrp     x16, #0x10014c000
+0x0100153030  add      x16, x16, #0x7c
+0x0100153034  paciza   x16
+0x0100153038  mov      x1, x16
+0x010015303c  bl       #0x1001af0bc  ; -> _swift_once
+0x0100153040  b        #0x100152c9c
+0x0100153044  pacibsp  
+0x0100153048  orr      x29, x29, #0x1000000000000000
+0x010015304c  str      x23, [sp, #-0x30]!
+0x0100153050  stp      x21, x19, [sp, #8]
+0x0100153054  stp      x29, x30, [sp, #0x20]
+0x0100153058  add      x16, sp, #0x18
+0x010015305c  movk     x16, #0xc31a, lsl #48
+0x0100153060  mov      x17, x22
+0x0100153064  pacdb    x17, x16
+0x0100153068  str      x17, [sp, #0x18]
+0x010015306c  add      x29, sp, #0x20
+0x0100153070  mov      x17, x22
+0x0100153074  ldr      x20, [x22]
+0x0100153078  mov      x16, x20
+0x010015307c  movk     x17, #0xbda2, lsl #48
+0x0100153080  autda    x16, x17
+0x0100153084  mov      x17, x16
+0x0100153088  xpacd    x17
+0x010015308c  cmp      x16, x17
+0x0100153090  b.eq     #0x100153098
+0x0100153094  brk      #0xc472
+0x0100153098  sub      x9, x29, #8
+0x010015309c  sub      x8, x29, #8
+0x01001530a0  movk     x8, #0xc31a, lsl #48

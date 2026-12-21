@@ -1,0 +1,19 @@
+0x010014d4e0  ldr      x20, [x8, #0xe8]
+0x010014d4e4  ldr      x0, [x8, #0x88]
+0x010014d4e8  cbz      x0, #0x10014d514
+0x010014d4ec  bl       #0x1001b8200  ; [sel deviceIRKData]
+0x010014d4f0  mov      x29, x29
+0x010014d4f4  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x010014d4f8  cbz      x0, #0x10014d514
+0x010014d4fc  mov      x23, x0
+0x010014d500  bl       #0x1001abd5c  ; -> _$s10Foundation4DataV36_unconditionallyBridgeFromObjectiveCyACSo6NSDataCSgFZ
+0x010014d504  mov      x19, x0
+0x010014d508  mov      x21, x1
+0x010014d50c  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x010014d510  b        #0x10014d51c
+0x010014d514  mov      x19, #0
+0x010014d518  mov      x21, #-0x1000000000000000
+0x010014d51c  stp      x19, x21, [x22, #0x20]
+0x010014d520  adrp     x8, #0x1001d4000
+0x010014d524  add      x8, x8, #0x60
+0x010014d528  ldr      w0, [x8, #4]

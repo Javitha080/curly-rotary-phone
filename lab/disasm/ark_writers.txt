@@ -1,0 +1,3184 @@
+_data_ark_set call sites: 74
+
+====================================================================================================
+0x1000061f0  in ___collection_activity_handler_block_invoke_3 +0x2c8  (0x100005f28)
+   0x100006160: mov      w1, #8
+   0x100006164: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___collection_activity_handler_block_invoke_3+0x23c
+   0x100006168: ldr      x0, [sp, #0x88]
+   0x10000616c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_3+0x244
+   0x100006170: add      x0, sp, #0x90
+   0x100006174: mov      w1, #8
+   0x100006178: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___collection_activity_handler_block_invoke_3+0x250
+   0x10000617c: sub      x0, x29, #0x90
+   0x100006180: mov      w1, #8
+   0x100006184: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___collection_activity_handler_block_invoke_3+0x25c
+   0x100006188: ldur     x0, [x29, #-0x68]
+   0x10000618c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_3+0x264
+   0x100006190: sub      x0, x29, #0x60
+   0x100006194: mov      w1, #8
+   0x100006198: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___collection_activity_handler_block_invoke_3+0x270
+   0x10000619c: ldur     x0, [x29, #-0x38]
+   0x1000061a0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_3+0x278
+   0x1000061a4: ldp      x29, x30, [sp, #0x140]
+   0x1000061a8: ldp      x20, x19, [sp, #0x130]
+   0x1000061ac: ldp      x22, x21, [sp, #0x120]
+   0x1000061b0: ldp      x28, x27, [sp, #0x110]
+   0x1000061b4: add      sp, sp, #0x150
+   0x1000061b8: retab    
+   0x1000061bc: adrp     x0, #0x1003f9000  ; page 0x1003f9000
+   0x1000061c0: add      x0, x0, #0xdd8  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x150
+   0x1000061c4: ldur     x9, [x29, #-0x88]
+   0x1000061c8: ldr      x8, [x9, #0x28]
+   0x1000061cc: str      x0, [x9, #0x28]
+   0x1000061d0: mov      x0, x8
+   0x1000061d4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_3+0x2ac
+   0x1000061d8: ldr      x0, [x19, #0x20]
+   0x1000061dc: ldur     x8, [x29, #-0x88]
+   0x1000061e0: ldr      x3, [x8, #0x28]
+   0x1000061e4: mov      x1, #0
+   0x1000061e8: mov      x2, x20
+   0x1000061ec: mov      w4, #1
+>> 0x1000061f0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___collection_activity_handler_block_invoke_3+0x2c8
+   0x1000061f4: ldur     x8, [x29, #-0x88]
+   0x1000061f8: ldr      x0, [x8, #0x28]
+   0x1000061fc: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___collection_activity_handler_block_invoke_3+0x2d4
+
+====================================================================================================
+0x1002da4f4  in _storeUCRT +0x7c4  (0x1002d9d30)
+   0x1002da464: add      x0, sp, #0x28
+   0x1002da468: bl       #0x100321f1c  ; _security_delete_legacy_uik+0x0  ; _storeUCRT+0x738
+   0x1002da46c: mov      x22, x0
+   0x1002da470: ldr      x0, [sp, #0x28]
+   0x1002da474: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _storeUCRT+0x744
+   0x1002da478: mov      x28, x0
+   0x1002da47c: mov      x0, x19
+   0x1002da480: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _storeUCRT+0x750
+   0x1002da484: tbz      w22, #0, #0x1002da524
+   0x1002da488: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x1002da48c: ldr      x0, [x8, #0x40]  ; -> _OBJC_CLASS_$_GestaltHlpr+0x0
+   0x1002da490: bl       #0x1003508a0  ; objc_msgSend$getSharedInstance  ; _storeUCRT+0x760
+   0x1002da494: mov      x29, x29
+   0x1002da498: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _storeUCRT+0x768
+   0x1002da49c: mov      x19, x0
+   0x1002da4a0: adrp     x2, #0x1003ec000  ; page 0x1003ec000
+   0x1002da4a4: add      x2, x2, #0xbe8  ; cf@"BuildVersion"
+   0x1002da4a8: bl       #0x10034fdc0  ; objc_msgSend$copyAnswer:  ; _storeUCRT+0x778
+   0x1002da4ac: mov      x22, x0
+   0x1002da4b0: mov      x0, x19
+   0x1002da4b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _storeUCRT+0x784
+   0x1002da4b8: mov      x0, x22
+   0x1002da4bc: bl       #0x100002480  ; _isNSString+0x0  ; _storeUCRT+0x78c
+   0x1002da4c0: mov      x29, x29
+   0x1002da4c4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _storeUCRT+0x794
+   0x1002da4c8: mov      x19, x0
+   0x1002da4cc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _storeUCRT+0x79c
+   0x1002da4d0: cbz      x19, #0x1002da5bc
+   0x1002da4d4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da4d8: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002da4dc: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002da4e0: mov      w19, #1
+   0x1002da4e4: ldr      x0, [sp, #0x18]
+   0x1002da4e8: mov      x1, #0
+   0x1002da4ec: mov      x3, x22
+   0x1002da4f0: mov      w4, #1
+>> 0x1002da4f4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _storeUCRT+0x7c4
+   0x1002da4f8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da4fc: add      x8, x8, #0x668  ; c@"hD?"
+   0x1002da500: ldr      x2, [x8]  ; -> cf@"ActivationState"
+
+====================================================================================================
+0x1002da51c  in _storeUCRT +0x7ec  (0x1002d9d30)
+   0x1002da48c: ldr      x0, [x8, #0x40]
+   0x1002da490: bl       #0x1003508a0  ; objc_msgSend$getSharedInstance  ; _storeUCRT+0x760
+   0x1002da494: mov      x29, x29
+   0x1002da498: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _storeUCRT+0x768
+   0x1002da49c: mov      x19, x0
+   0x1002da4a0: adrp     x2, #0x1003ec000  ; page 0x1003ec000
+   0x1002da4a4: add      x2, x2, #0xbe8  ; cf@"BuildVersion"
+   0x1002da4a8: bl       #0x10034fdc0  ; objc_msgSend$copyAnswer:  ; _storeUCRT+0x778
+   0x1002da4ac: mov      x22, x0
+   0x1002da4b0: mov      x0, x19
+   0x1002da4b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _storeUCRT+0x784
+   0x1002da4b8: mov      x0, x22
+   0x1002da4bc: bl       #0x100002480  ; _isNSString+0x0  ; _storeUCRT+0x78c
+   0x1002da4c0: mov      x29, x29
+   0x1002da4c4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _storeUCRT+0x794
+   0x1002da4c8: mov      x19, x0
+   0x1002da4cc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _storeUCRT+0x79c
+   0x1002da4d0: cbz      x19, #0x1002da5bc
+   0x1002da4d4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da4d8: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002da4dc: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002da4e0: mov      w19, #1
+   0x1002da4e4: ldr      x0, [sp, #0x18]
+   0x1002da4e8: mov      x1, #0
+   0x1002da4ec: mov      x3, x22
+   0x1002da4f0: mov      w4, #1
+   0x1002da4f4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _storeUCRT+0x7c4
+   0x1002da4f8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da4fc: add      x8, x8, #0x668  ; c@"hD?"
+   0x1002da500: ldr      x2, [x8]  ; -> cf@"ActivationState"
+   0x1002da504: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da508: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002da50c: ldr      x3, [x8]  ; -> cf@"Activated"
+   0x1002da510: ldr      x0, [sp, #0x18]
+   0x1002da514: mov      x1, #0
+   0x1002da518: mov      w4, #1
+>> 0x1002da51c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _storeUCRT+0x7ec
+   0x1002da520: b        #0x1002da600
+   0x1002da524: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002da528: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+
+====================================================================================================
+0x1002dd888  in ___create_cert_request_block_invoke_2 +0x190  (0x1002dd6f8)
+   0x1002dd7f8: ldr      x8, [x8, #8]
+   0x1002dd7fc: ldr      x0, [x8, #0x28]
+   0x1002dd800: str      xzr, [x8, #0x28]
+   0x1002dd804: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___create_cert_request_block_invoke_2+0x10c
+   0x1002dd808: ldp      x8, x9, [x19, #0x28]
+   0x1002dd80c: ldr      x22, [x8, #8]
+   0x1002dd810: ldr      x10, [x22, #0x28]!
+   0x1002dd814: ldr      x23, [x9, #8]
+   0x1002dd818: ldr      x8, [x23, #0x28]!
+   0x1002dd81c: stp      x8, x10, [sp, #0x10]
+   0x1002dd820: ldr      x8, [x19, #0x38]
+   0x1002dd824: ldr      x24, [x8, #8]
+   0x1002dd828: ldr      x8, [x24, #0x28]!
+   0x1002dd82c: str      x8, [sp, #8]
+   0x1002dd830: add      x1, sp, #0x18
+   0x1002dd834: add      x2, sp, #0x10
+   0x1002dd838: add      x3, sp, #8
+   0x1002dd83c: mov      w0, #0x400
+   0x1002dd840: bl       #0x1002e87a8  ; _lockcrypto_genenerate_keypair+0x0  ; ___create_cert_request_block_invoke_2+0x148
+   0x1002dd844: mov      x25, x0
+   0x1002dd848: ldr      x1, [sp, #0x18]
+   0x1002dd84c: mov      x0, x22
+   0x1002dd850: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x158
+   0x1002dd854: ldr      x1, [sp, #0x10]
+   0x1002dd858: mov      x0, x23
+   0x1002dd85c: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x164
+   0x1002dd860: ldr      x1, [sp, #8]
+   0x1002dd864: mov      x0, x24
+   0x1002dd868: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x170
+   0x1002dd86c: tbz      w25, #0, #0x1002dd8b0
+   0x1002dd870: ldp      x0, x8, [x19, #0x20]
+   0x1002dd874: ldr      x8, [x8, #8]
+   0x1002dd878: ldr      x3, [x8, #0x28]
+   0x1002dd87c: mov      x1, #0
+   0x1002dd880: mov      x2, x20
+   0x1002dd884: mov      w4, #0
+>> 0x1002dd888: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___create_cert_request_block_invoke_2+0x190
+   0x1002dd88c: ldr      x0, [x19, #0x20]
+   0x1002dd890: ldr      x8, [x19, #0x30]
+   0x1002dd894: ldr      x8, [x8, #8]
+
+====================================================================================================
+0x1002dd8a8  in ___create_cert_request_block_invoke_2 +0x1b0  (0x1002dd6f8)
+   0x1002dd818: ldr      x8, [x23, #0x28]!
+   0x1002dd81c: stp      x8, x10, [sp, #0x10]
+   0x1002dd820: ldr      x8, [x19, #0x38]
+   0x1002dd824: ldr      x24, [x8, #8]
+   0x1002dd828: ldr      x8, [x24, #0x28]!
+   0x1002dd82c: str      x8, [sp, #8]
+   0x1002dd830: add      x1, sp, #0x18
+   0x1002dd834: add      x2, sp, #0x10
+   0x1002dd838: add      x3, sp, #8
+   0x1002dd83c: mov      w0, #0x400
+   0x1002dd840: bl       #0x1002e87a8  ; _lockcrypto_genenerate_keypair+0x0  ; ___create_cert_request_block_invoke_2+0x148
+   0x1002dd844: mov      x25, x0
+   0x1002dd848: ldr      x1, [sp, #0x18]
+   0x1002dd84c: mov      x0, x22
+   0x1002dd850: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x158
+   0x1002dd854: ldr      x1, [sp, #0x10]
+   0x1002dd858: mov      x0, x23
+   0x1002dd85c: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x164
+   0x1002dd860: ldr      x1, [sp, #8]
+   0x1002dd864: mov      x0, x24
+   0x1002dd868: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___create_cert_request_block_invoke_2+0x170
+   0x1002dd86c: tbz      w25, #0, #0x1002dd8b0
+   0x1002dd870: ldp      x0, x8, [x19, #0x20]
+   0x1002dd874: ldr      x8, [x8, #8]
+   0x1002dd878: ldr      x3, [x8, #0x28]
+   0x1002dd87c: mov      x1, #0
+   0x1002dd880: mov      x2, x20
+   0x1002dd884: mov      w4, #0
+   0x1002dd888: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___create_cert_request_block_invoke_2+0x190
+   0x1002dd88c: ldr      x0, [x19, #0x20]
+   0x1002dd890: ldr      x8, [x19, #0x30]
+   0x1002dd894: ldr      x8, [x8, #8]
+   0x1002dd898: ldr      x3, [x8, #0x28]
+   0x1002dd89c: mov      x1, #0
+   0x1002dd8a0: mov      x2, x21
+   0x1002dd8a4: mov      w4, #0
+>> 0x1002dd8a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___create_cert_request_block_invoke_2+0x1b0
+   0x1002dd8ac: b        #0x1002dd904
+   0x1002dd8b0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002dd8b4: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+
+====================================================================================================
+0x1002e44dc  in ___40-[MACollectionInterface copyIngestData:]_block_invoke_2 +0x1fc  (0x1002e42e0)
+   0x1002e444c: mov      x0, x22
+   0x1002e4450: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x170
+   0x1002e4454: ldr      x8, [x19, #0x40]
+   0x1002e4458: ldr      x8, [x8, #8]
+   0x1002e445c: ldr      x0, [x8, #0x28]
+   0x1002e4460: str      x23, [x8, #0x28]
+   0x1002e4464: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x184
+   0x1002e4468: ldr      x8, [x19, #0x40]
+   0x1002e446c: ldr      x8, [x8, #8]
+   0x1002e4470: ldr      x0, [x8, #0x28]
+   0x1002e4474: cbz      x0, #0x1002e4514
+   0x1002e4478: mov      x2, #0
+   0x1002e447c: bl       #0x10034faa0  ; objc_msgSend$base64EncodedStringWithOptions:  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x19c
+   0x1002e4480: mov      x29, x29
+   0x1002e4484: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1a4
+   0x1002e4488: ldr      x8, [x19, #0x30]
+   0x1002e448c: ldr      x9, [x8, #8]
+   0x1002e4490: ldr      x8, [x9, #0x28]
+   0x1002e4494: str      x0, [x9, #0x28]
+   0x1002e4498: mov      x0, x8
+   0x1002e449c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1bc
+   0x1002e44a0: ldr      x8, [x19, #0x30]
+   0x1002e44a4: ldr      x8, [x8, #8]
+   0x1002e44a8: ldr      x8, [x8, #0x28]
+   0x1002e44ac: cbz      x8, #0x1002e4548
+   0x1002e44b0: ldr      x0, [x19, #0x20]
+   0x1002e44b4: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1d4
+   0x1002e44b8: mov      x29, x29
+   0x1002e44bc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1dc
+   0x1002e44c0: mov      x22, x0
+   0x1002e44c4: ldr      x8, [x19, #0x30]
+   0x1002e44c8: ldr      x8, [x8, #8]
+   0x1002e44cc: ldr      x3, [x8, #0x28]
+   0x1002e44d0: mov      x1, #0
+   0x1002e44d4: mov      x2, x20
+   0x1002e44d8: mov      w4, #1
+>> 0x1002e44dc: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1fc
+   0x1002e44e0: mov      x0, x22
+   0x1002e44e4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x204
+   0x1002e44e8: ldr      x0, [x19, #0x20]
+
+====================================================================================================
+0x1002e450c  in ___40-[MACollectionInterface copyIngestData:]_block_invoke_2 +0x22c  (0x1002e42e0)
+   0x1002e447c: bl       #0x10034faa0  ; objc_msgSend$base64EncodedStringWithOptions:  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x19c
+   0x1002e4480: mov      x29, x29
+   0x1002e4484: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1a4
+   0x1002e4488: ldr      x8, [x19, #0x30]
+   0x1002e448c: ldr      x9, [x8, #8]
+   0x1002e4490: ldr      x8, [x9, #0x28]
+   0x1002e4494: str      x0, [x9, #0x28]
+   0x1002e4498: mov      x0, x8
+   0x1002e449c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1bc
+   0x1002e44a0: ldr      x8, [x19, #0x30]
+   0x1002e44a4: ldr      x8, [x8, #8]
+   0x1002e44a8: ldr      x8, [x8, #0x28]
+   0x1002e44ac: cbz      x8, #0x1002e4548
+   0x1002e44b0: ldr      x0, [x19, #0x20]
+   0x1002e44b4: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1d4
+   0x1002e44b8: mov      x29, x29
+   0x1002e44bc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1dc
+   0x1002e44c0: mov      x22, x0
+   0x1002e44c4: ldr      x8, [x19, #0x30]
+   0x1002e44c8: ldr      x8, [x8, #8]
+   0x1002e44cc: ldr      x3, [x8, #0x28]
+   0x1002e44d0: mov      x1, #0
+   0x1002e44d4: mov      x2, x20
+   0x1002e44d8: mov      w4, #1
+   0x1002e44dc: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x1fc
+   0x1002e44e0: mov      x0, x22
+   0x1002e44e4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x204
+   0x1002e44e8: ldr      x0, [x19, #0x20]
+   0x1002e44ec: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x20c
+   0x1002e44f0: mov      x29, x29
+   0x1002e44f4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x214
+   0x1002e44f8: mov      x20, x0
+   0x1002e44fc: ldr      x3, [x19, #0x28]
+   0x1002e4500: mov      x1, #0
+   0x1002e4504: mov      x2, x21
+   0x1002e4508: mov      w4, #1
+>> 0x1002e450c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___40-[MACollectionInterface copyIngestData:]_block_invoke_2+0x22c
+   0x1002e4510: b        #0x1002e458c
+   0x1002e4514: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002e4518: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+
+====================================================================================================
+0x1002e5710  in ___init_lockdown_server_block_invoke +0x150  (0x1002e55c0)
+   0x1002e5680: mov      x0, x19
+   0x1002e5684: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___init_lockdown_server_block_invoke+0xc4
+   0x1002e5688: mov      x29, x29
+   0x1002e568c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___init_lockdown_server_block_invoke+0xcc
+   0x1002e5690: mov      x21, x0
+   0x1002e5694: bl       #0x100002480  ; _isNSString+0x0  ; ___init_lockdown_server_block_invoke+0xd4
+   0x1002e5698: mov      x29, x29
+   0x1002e569c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___init_lockdown_server_block_invoke+0xdc
+   0x1002e56a0: cmp      x0, #0
+   0x1002e56a4: cset     w22, eq
+   0x1002e56a8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___init_lockdown_server_block_invoke+0xe8
+   0x1002e56ac: mov      x0, x21
+   0x1002e56b0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___init_lockdown_server_block_invoke+0xf0
+   0x1002e56b4: tbnz     w22, #0, #0x1002e56d8
+   0x1002e56b8: adrp     x1, #0x1003ee000  ; page 0x1003ee000
+   0x1002e56bc: add      x1, x1, #0xe8  ; cf@"ClientName"
+   0x1002e56c0: mov      x0, x19
+   0x1002e56c4: bl       #0x10034e23c  ; __merge_dict_cb.cold.1+0x7c  ; ___init_lockdown_server_block_invoke+0x104
+   0x1002e56c8: mov      x29, x29
+   0x1002e56cc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___init_lockdown_server_block_invoke+0x10c
+   0x1002e56d0: mov      x19, x0
+   0x1002e56d4: b        #0x1002e56e0
+   0x1002e56d8: adrp     x19, #0x1003ee000  ; page 0x1003ee000
+   0x1002e56dc: add      x19, x19, #0xc8  ; cf@"unknown"
+   0x1002e56e0: ldr      x0, [x20, #0x20]
+   0x1002e56e4: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___init_lockdown_server_block_invoke+0x124
+   0x1002e56e8: mov      x29, x29
+   0x1002e56ec: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___init_lockdown_server_block_invoke+0x12c
+   0x1002e56f0: mov      x21, x0
+   0x1002e56f4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002e56f8: add      x8, x8, #0x830  ; c@"HK?"
+   0x1002e56fc: ldr      x2, [x8]  ; -> cf@"HostProcessName"
+   0x1002e5700: mov      x1, #0
+   0x1002e5704: str      x2, [sp, #0x10]
+   0x1002e5708: mov      x3, x19
+   0x1002e570c: mov      w4, #0
+>> 0x1002e5710: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___init_lockdown_server_block_invoke+0x150
+   0x1002e5714: mov      x0, x21
+   0x1002e5718: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___init_lockdown_server_block_invoke+0x158
+   0x1002e571c: sub      x1, x29, #0x88
+
+====================================================================================================
+0x1002ed5a0  in ___bridge_init_server_block_invoke_2 +0x338  (0x1002ed268)
+   0x1002ed510: mov      x23, x0
+   0x1002ed514: bl       #0x10033a108  ; _isNSDictionary+0x0  ; ___bridge_init_server_block_invoke_2+0x2ac
+   0x1002ed518: mov      x29, x29
+   0x1002ed51c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___bridge_init_server_block_invoke_2+0x2b4
+   0x1002ed520: mov      x20, x0
+   0x1002ed524: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___bridge_init_server_block_invoke_2+0x2bc
+   0x1002ed528: str      x22, [sp, #0x30]
+   0x1002ed52c: cbz      x20, #0x1002ed7dc
+   0x1002ed530: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002ed534: add      x8, x8, #0x830  ; c@"HK?"
+   0x1002ed538: ldr      x20, [x8]  ; -> cf@"HostProcessName"
+   0x1002ed53c: mov      x0, x23
+   0x1002ed540: mov      x2, x20
+   0x1002ed544: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___bridge_init_server_block_invoke_2+0x2dc
+   0x1002ed548: mov      x29, x29
+   0x1002ed54c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___bridge_init_server_block_invoke_2+0x2e4
+   0x1002ed550: mov      x26, x0
+   0x1002ed554: bl       #0x100002480  ; _isNSString+0x0  ; ___bridge_init_server_block_invoke_2+0x2ec
+   0x1002ed558: mov      x29, x29
+   0x1002ed55c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___bridge_init_server_block_invoke_2+0x2f4
+   0x1002ed560: mov      x21, x0
+   0x1002ed564: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___bridge_init_server_block_invoke_2+0x2fc
+   0x1002ed568: cbnz     x21, #0x1002ed57c
+   0x1002ed56c: mov      x0, x26
+   0x1002ed570: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___bridge_init_server_block_invoke_2+0x308
+   0x1002ed574: adrp     x26, #0x1003ee000  ; page 0x1003ee000
+   0x1002ed578: add      x26, x26, #0xc8  ; cf@"unknown"
+   0x1002ed57c: ldr      x0, [x24, #0x20]
+   0x1002ed580: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___bridge_init_server_block_invoke_2+0x318
+   0x1002ed584: mov      x29, x29
+   0x1002ed588: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___bridge_init_server_block_invoke_2+0x320
+   0x1002ed58c: mov      x21, x0
+   0x1002ed590: mov      x1, #0
+   0x1002ed594: mov      x2, x20
+   0x1002ed598: mov      x3, x26
+   0x1002ed59c: mov      w4, #0
+>> 0x1002ed5a0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___bridge_init_server_block_invoke_2+0x338
+   0x1002ed5a4: mov      x0, x21
+   0x1002ed5a8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___bridge_init_server_block_invoke_2+0x340
+   0x1002ed5ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+
+====================================================================================================
+0x1002ef594  in _store_fairplay_blob +0x250  (0x1002ef344)
+   0x1002ef504: tbnz     w0, #0, #0x1002ef5f0
+   0x1002ef508: add      x2, sp, #0x40
+   0x1002ef50c: mov      x0, #0
+   0x1002ef510: mov      w1, #0
+   0x1002ef514: bl       #0x100094634  ; _zxcm2Qme0x+0x0  ; _store_fairplay_blob+0x1d0
+   0x1002ef518: cbz      w0, #0x1002ef548
+   0x1002ef51c: sxtw     x8, w0
+   0x1002ef520: str      x8, [sp]
+   0x1002ef524: adrp     x0, #0x1003b7000  ; page 0x1003b7000
+   0x1002ef528: add      x0, x0, #0xc84  ; c@"create_fairplay_context"
+   0x1002ef52c: mov      w1, #0x39
+   0x1002ef530: mov      x2, x28
+   0x1002ef534: mov      x3, #-1
+   0x1002ef538: mov      x4, #0
+   0x1002ef53c: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1002ef540: add      x5, x5, #0x488  ; cf@"Failed to query fairplay HW info: %ld"
+   0x1002ef544: b        #0x1002ef5cc
+   0x1002ef548: add      x1, sp, #0x40
+   0x1002ef54c: add      x3, sp, #0x3c
+   0x1002ef550: mov      x0, #0
+   0x1002ef554: adrp     x2, #0x1003b7000  ; page 0x1003b7000
+   0x1002ef558: add      x2, x2, #0xc54  ; c@"/private/var/mobile/Media/iTunes_Control/iTunes"
+   0x1002ef55c: bl       #0x100007a7c  ; _XtCqEf5X+0x0  ; _store_fairplay_blob+0x218
+   0x1002ef560: cbnz     w0, #0x1002ef5a4
+   0x1002ef564: ldr      w2, [sp, #0x3c]
+   0x1002ef568: cbz      w2, #0x1002ef5a4
+   0x1002ef56c: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x1002ef570: ldr      x0, [x8, #0x240]  ; -> __mh_execute_header+0x1af
+   0x1002ef574: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; _store_fairplay_blob+0x230
+   0x1002ef578: mov      x29, x29
+   0x1002ef57c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _store_fairplay_blob+0x238
+   0x1002ef580: mov      x21, x0
+   0x1002ef584: mov      x0, x27
+   0x1002ef588: ldp      x2, x1, [sp, #0x20]
+   0x1002ef58c: mov      x3, x21
+   0x1002ef590: mov      w4, #0
+>> 0x1002ef594: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _store_fairplay_blob+0x250
+   0x1002ef598: mov      w25, #0
+   0x1002ef59c: mov      x23, x26
+   0x1002ef5a0: b        #0x1002ef5e8
+
+====================================================================================================
+0x1002f2de0  in ___performMigration_block_invoke +0xc0c  (0x1002f21d4)
+   0x1002f2d50: strb     w9, [x8, #0xc30]
+   0x1002f2d54: b        #0x1002f2da0
+   0x1002f2d58: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f2d5c: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002f2d60: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002f2d64: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f2d68: add      x0, x0, #0x18c  ; c@"performMigration_block_invoke"
+   0x1002f2d6c: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1002f2d70: add      x5, x5, #0x928  ; cf@"Failed to register XPC activities."
+   0x1002f2d74: mov      w1, #0x941
+   0x1002f2d78: mov      x3, #-1
+   0x1002f2d7c: mov      x4, x23
+   0x1002f2d80: bl       #0x1002d7bd0  ; _createAndLogError+0x0  ; ___performMigration_block_invoke+0xbac
+   0x1002f2d84: mov      x29, x29
+   0x1002f2d88: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___performMigration_block_invoke+0xbb4
+   0x1002f2d8c: mov      x19, x0
+   0x1002f2d90: mov      x0, x23
+   0x1002f2d94: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0xbc0
+   0x1002f2d98: mov      x23, x19
+   0x1002f2d9c: ldr      x21, [sp, #0x88]
+   0x1002f2da0: adrp     x8, #0x100400000  ; page 0x100400000
+   0x1002f2da4: ldr      x19, [x8, #0xc40]  ; -> __mh_execute_header+0x0
+   0x1002f2da8: str      x23, [x8, #0xc40]
+   0x1002f2dac: mov      x0, x23
+   0x1002f2db0: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___performMigration_block_invoke+0xbdc
+   0x1002f2db4: mov      x20, x0
+   0x1002f2db8: mov      x0, x19
+   0x1002f2dbc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0xbe8
+   0x1002f2dc0: ldr      x0, [x21, #0x20]
+   0x1002f2dc4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f2dc8: add      x8, x8, #0x968  ; c@"(P?"
+   0x1002f2dcc: ldr      x2, [x8]  ; -> cf@"DataMigrationCompleted"
+   0x1002f2dd0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f2dd4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f2dd8: mov      x1, #0
+   0x1002f2ddc: mov      w4, #0
+>> 0x1002f2de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0xc0c
+   0x1002f2de4: mov      x0, x20
+   0x1002f2de8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0xc14
+   0x1002f2dec: bl       #0x100338cec  ; _copySignpostLoggingHandle+0x0  ; ___performMigration_block_invoke+0xc18
+
+====================================================================================================
+0x1002f3de0  in ___performMigration_block_invoke +0x1c0c  (0x1002f21d4)
+   0x1002f3d50: mov      x29, x29
+   0x1002f3d54: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___performMigration_block_invoke+0x1b80
+   0x1002f3d58: mov      x19, x0
+   0x1002f3d5c: mov      x0, x23
+   0x1002f3d60: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1b8c
+   0x1002f3d64: mov      x0, x21
+   0x1002f3d68: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1b94
+   0x1002f3d6c: mov      x0, x19
+   0x1002f3d70: bl       #0x10034f02c  ; __merge_dict_cb.cold.1+0xe6c  ; ___performMigration_block_invoke+0x1b9c
+   0x1002f3d74: mov      x23, x19
+   0x1002f3d78: ldr      x20, [sp, #0x40]
+   0x1002f3d7c: mov      x0, x23
+   0x1002f3d80: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bac
+   0x1002f3d84: ldr      x0, [sp, #0x48]
+   0x1002f3d88: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bb4
+   0x1002f3d8c: mov      x0, x19
+   0x1002f3d90: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___performMigration_block_invoke+0x1bbc
+   0x1002f3d94: mov      x21, x0
+   0x1002f3d98: mov      x0, x20
+   0x1002f3d9c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bc8
+   0x1002f3da0: mov      x25, #-0x1111111111111112
+   0x1002f3da4: movk     x25, #0xb2b2, lsl #16
+   0x1002f3da8: movk     x25, #0xb0b5, lsl #32
+   0x1002f3dac: ldr      w8, [sp, #0x28]
+   0x1002f3db0: tbz      w8, #0, #0x1002f3e74
+   0x1002f3db4: bl       #0x10033cdac  ; _is_dsp_device+0x0  ; ___performMigration_block_invoke+0x1be0
+   0x1002f3db8: ldp      x23, x22, [sp, #0x30]
+   0x1002f3dbc: cbz      w0, #0x1002f3de4
+   0x1002f3dc0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3dc4: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002f3dc8: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002f3dcc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3dd0: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3dd4: ldr      x0, [sp, #0x48]
+   0x1002f3dd8: mov      x1, #0
+   0x1002f3ddc: mov      w4, #1
+>> 0x1002f3de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c0c
+   0x1002f3de4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3de8: add      x8, x8, #0x950  ; _kMAPreSydroDataMigrationCompleted+0x0
+   0x1002f3dec: ldr      x2, [x8]  ; -> cf@"PreSydroDataMigrationCompleted"
+
+====================================================================================================
+0x1002f3e10  in ___performMigration_block_invoke +0x1c3c  (0x1002f21d4)
+   0x1002f3d80: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bac
+   0x1002f3d84: ldr      x0, [sp, #0x48]
+   0x1002f3d88: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bb4
+   0x1002f3d8c: mov      x0, x19
+   0x1002f3d90: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___performMigration_block_invoke+0x1bbc
+   0x1002f3d94: mov      x21, x0
+   0x1002f3d98: mov      x0, x20
+   0x1002f3d9c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___performMigration_block_invoke+0x1bc8
+   0x1002f3da0: mov      x25, #-0x1111111111111112
+   0x1002f3da4: movk     x25, #0xb2b2, lsl #16
+   0x1002f3da8: movk     x25, #0xb0b5, lsl #32
+   0x1002f3dac: ldr      w8, [sp, #0x28]
+   0x1002f3db0: tbz      w8, #0, #0x1002f3e74
+   0x1002f3db4: bl       #0x10033cdac  ; _is_dsp_device+0x0  ; ___performMigration_block_invoke+0x1be0
+   0x1002f3db8: ldp      x23, x22, [sp, #0x30]
+   0x1002f3dbc: cbz      w0, #0x1002f3de4
+   0x1002f3dc0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3dc4: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002f3dc8: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002f3dcc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3dd0: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3dd4: ldr      x0, [sp, #0x48]
+   0x1002f3dd8: mov      x1, #0
+   0x1002f3ddc: mov      w4, #1
+   0x1002f3de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c0c
+   0x1002f3de4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3de8: add      x8, x8, #0x950  ; _kMAPreSydroDataMigrationCompleted+0x0
+   0x1002f3dec: ldr      x2, [x8]  ; -> cf@"PreSydroDataMigrationCompleted"
+   0x1002f3df0: adrp     x19, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3df4: ldr      x19, [x19, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3df8: mov      w20, #1
+   0x1002f3dfc: ldr      x24, [sp, #0x48]
+   0x1002f3e00: mov      x0, x24
+   0x1002f3e04: mov      x1, #0
+   0x1002f3e08: mov      x3, x19
+   0x1002f3e0c: mov      w4, #1
+>> 0x1002f3e10: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c3c
+   0x1002f3e14: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3e18: add      x8, x8, #0x958  ; _kMAPreDawnDataMigrationCompleted+0x0
+   0x1002f3e1c: ldr      x2, [x8]  ; -> cf@"PreDawnDataMigrationCompleted"
+
+====================================================================================================
+0x1002f3e30  in ___performMigration_block_invoke +0x1c5c  (0x1002f21d4)
+   0x1002f3da0: mov      x25, #-0x1111111111111112
+   0x1002f3da4: movk     x25, #0xb2b2, lsl #16
+   0x1002f3da8: movk     x25, #0xb0b5, lsl #32
+   0x1002f3dac: ldr      w8, [sp, #0x28]
+   0x1002f3db0: tbz      w8, #0, #0x1002f3e74
+   0x1002f3db4: bl       #0x10033cdac  ; _is_dsp_device+0x0  ; ___performMigration_block_invoke+0x1be0
+   0x1002f3db8: ldp      x23, x22, [sp, #0x30]
+   0x1002f3dbc: cbz      w0, #0x1002f3de4
+   0x1002f3dc0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3dc4: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002f3dc8: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002f3dcc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3dd0: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3dd4: ldr      x0, [sp, #0x48]
+   0x1002f3dd8: mov      x1, #0
+   0x1002f3ddc: mov      w4, #1
+   0x1002f3de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c0c
+   0x1002f3de4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3de8: add      x8, x8, #0x950  ; _kMAPreSydroDataMigrationCompleted+0x0
+   0x1002f3dec: ldr      x2, [x8]  ; -> cf@"PreSydroDataMigrationCompleted"
+   0x1002f3df0: adrp     x19, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3df4: ldr      x19, [x19, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3df8: mov      w20, #1
+   0x1002f3dfc: ldr      x24, [sp, #0x48]
+   0x1002f3e00: mov      x0, x24
+   0x1002f3e04: mov      x1, #0
+   0x1002f3e08: mov      x3, x19
+   0x1002f3e0c: mov      w4, #1
+   0x1002f3e10: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c3c
+   0x1002f3e14: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3e18: add      x8, x8, #0x958  ; _kMAPreDawnDataMigrationCompleted+0x0
+   0x1002f3e1c: ldr      x2, [x8]  ; -> cf@"PreDawnDataMigrationCompleted"
+   0x1002f3e20: mov      x0, x24
+   0x1002f3e24: mov      x1, #0
+   0x1002f3e28: mov      x3, x19
+   0x1002f3e2c: mov      w4, #1
+>> 0x1002f3e30: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c5c
+   0x1002f3e34: mov      x0, x24
+   0x1002f3e38: mov      x1, #0
+   0x1002f3e3c: ldr      x2, [sp, #0x68]
+
+====================================================================================================
+0x1002f3e48  in ___performMigration_block_invoke +0x1c74  (0x1002f21d4)
+   0x1002f3db8: ldp      x23, x22, [sp, #0x30]
+   0x1002f3dbc: cbz      w0, #0x1002f3de4
+   0x1002f3dc0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3dc4: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002f3dc8: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002f3dcc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3dd0: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3dd4: ldr      x0, [sp, #0x48]
+   0x1002f3dd8: mov      x1, #0
+   0x1002f3ddc: mov      w4, #1
+   0x1002f3de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c0c
+   0x1002f3de4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3de8: add      x8, x8, #0x950  ; _kMAPreSydroDataMigrationCompleted+0x0
+   0x1002f3dec: ldr      x2, [x8]  ; -> cf@"PreSydroDataMigrationCompleted"
+   0x1002f3df0: adrp     x19, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3df4: ldr      x19, [x19, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3df8: mov      w20, #1
+   0x1002f3dfc: ldr      x24, [sp, #0x48]
+   0x1002f3e00: mov      x0, x24
+   0x1002f3e04: mov      x1, #0
+   0x1002f3e08: mov      x3, x19
+   0x1002f3e0c: mov      w4, #1
+   0x1002f3e10: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c3c
+   0x1002f3e14: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3e18: add      x8, x8, #0x958  ; _kMAPreDawnDataMigrationCompleted+0x0
+   0x1002f3e1c: ldr      x2, [x8]  ; -> cf@"PreDawnDataMigrationCompleted"
+   0x1002f3e20: mov      x0, x24
+   0x1002f3e24: mov      x1, #0
+   0x1002f3e28: mov      x3, x19
+   0x1002f3e2c: mov      w4, #1
+   0x1002f3e30: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c5c
+   0x1002f3e34: mov      x0, x24
+   0x1002f3e38: mov      x1, #0
+   0x1002f3e3c: ldr      x2, [sp, #0x68]
+   0x1002f3e40: mov      x3, x22
+   0x1002f3e44: mov      w4, #1
+>> 0x1002f3e48: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c74
+   0x1002f3e4c: mov      x0, x24
+   0x1002f3e50: mov      x1, #0
+   0x1002f3e54: ldr      x2, [sp, #0x60]
+
+====================================================================================================
+0x1002f3e60  in ___performMigration_block_invoke +0x1c8c  (0x1002f21d4)
+   0x1002f3dd0: ldr      x3, [x3, #0x198]
+   0x1002f3dd4: ldr      x0, [sp, #0x48]
+   0x1002f3dd8: mov      x1, #0
+   0x1002f3ddc: mov      w4, #1
+   0x1002f3de0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c0c
+   0x1002f3de4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3de8: add      x8, x8, #0x950  ; _kMAPreSydroDataMigrationCompleted+0x0
+   0x1002f3dec: ldr      x2, [x8]  ; -> cf@"PreSydroDataMigrationCompleted"
+   0x1002f3df0: adrp     x19, #0x1003fb000  ; page 0x1003fb000
+   0x1002f3df4: ldr      x19, [x19, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f3df8: mov      w20, #1
+   0x1002f3dfc: ldr      x24, [sp, #0x48]
+   0x1002f3e00: mov      x0, x24
+   0x1002f3e04: mov      x1, #0
+   0x1002f3e08: mov      x3, x19
+   0x1002f3e0c: mov      w4, #1
+   0x1002f3e10: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c3c
+   0x1002f3e14: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f3e18: add      x8, x8, #0x958  ; _kMAPreDawnDataMigrationCompleted+0x0
+   0x1002f3e1c: ldr      x2, [x8]  ; -> cf@"PreDawnDataMigrationCompleted"
+   0x1002f3e20: mov      x0, x24
+   0x1002f3e24: mov      x1, #0
+   0x1002f3e28: mov      x3, x19
+   0x1002f3e2c: mov      w4, #1
+   0x1002f3e30: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c5c
+   0x1002f3e34: mov      x0, x24
+   0x1002f3e38: mov      x1, #0
+   0x1002f3e3c: ldr      x2, [sp, #0x68]
+   0x1002f3e40: mov      x3, x22
+   0x1002f3e44: mov      w4, #1
+   0x1002f3e48: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c74
+   0x1002f3e4c: mov      x0, x24
+   0x1002f3e50: mov      x1, #0
+   0x1002f3e54: ldr      x2, [sp, #0x60]
+   0x1002f3e58: ldr      x3, [sp, #0x78]
+   0x1002f3e5c: mov      w4, #1
+>> 0x1002f3e60: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___performMigration_block_invoke+0x1c8c
+   0x1002f3e64: mov      x0, x24
+   0x1002f3e68: bl       #0x100310e98  ; _rollSplunkLogUUID+0x0  ; ___performMigration_block_invoke+0x1c94
+   0x1002f3e6c: mov      x19, #0
+
+====================================================================================================
+0x1002f4120  in _dealwith_activation +0x104  (0x1002f401c)
+   0x1002f4090: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4094: add      x8, x8, #0x668  ; c@"hD?"
+   0x1002f4098: ldr      x22, [x8]  ; -> cf@"ActivationState"
+   0x1002f409c: mov      x1, #0
+   0x1002f40a0: mov      x2, x22
+   0x1002f40a4: bl       #0x1000020e0  ; _data_ark_copy+0x0  ; _dealwith_activation+0x88
+   0x1002f40a8: mov      x29, x29
+   0x1002f40ac: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0x90
+   0x1002f40b0: mov      x23, x0
+   0x1002f40b4: bl       #0x100002480  ; _isNSString+0x0  ; _dealwith_activation+0x98
+   0x1002f40b8: mov      x29, x29
+   0x1002f40bc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0xa0
+   0x1002f40c0: mov      x21, x0
+   0x1002f40c4: mov      x0, x23
+   0x1002f40c8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _dealwith_activation+0xac
+   0x1002f40cc: cbnz     x21, #0x1002f40e4
+   0x1002f40d0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f40d4: add      x8, x8, #0x340  ; c@"H8?"
+   0x1002f40d8: ldr      x0, [x8]  ; -> cf@"Unactivated"
+   0x1002f40dc: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _dealwith_activation+0xc0
+   0x1002f40e0: mov      x21, x0
+   0x1002f40e4: bl       #0x1002ec654  ; _use_hactivation+0x0  ; _dealwith_activation+0xc8
+   0x1002f40e8: cbz      w0, #0x1002f4164
+   0x1002f40ec: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f40f0: add      x0, x0, #0xb7b  ; c@"dealwith_activation"
+   0x1002f40f4: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1002f40f8: add      x2, x2, #0xe8  ; cf@"Hactivation is enabled, short circuiting activation state to Activated."
+   0x1002f40fc: mov      w1, #0
+   0x1002f4100: bl       #0x1002d7aec  ; _maLog+0x0  ; _dealwith_activation+0xe4
+   0x1002f4104: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4108: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002f410c: ldr      x3, [x8]  ; -> cf@"Activated"
+   0x1002f4110: mov      x0, x19
+   0x1002f4114: mov      x1, #0
+   0x1002f4118: mov      x2, x22
+   0x1002f411c: mov      w4, #0
+>> 0x1002f4120: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x104
+   0x1002f4124: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4128: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002f412c: ldr      x2, [x8]  ; -> cf@"BrickState"
+
+====================================================================================================
+0x1002f4144  in _dealwith_activation +0x128  (0x1002f401c)
+   0x1002f40b4: bl       #0x100002480  ; _isNSString+0x0  ; _dealwith_activation+0x98
+   0x1002f40b8: mov      x29, x29
+   0x1002f40bc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0xa0
+   0x1002f40c0: mov      x21, x0
+   0x1002f40c4: mov      x0, x23
+   0x1002f40c8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _dealwith_activation+0xac
+   0x1002f40cc: cbnz     x21, #0x1002f40e4
+   0x1002f40d0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f40d4: add      x8, x8, #0x340  ; c@"H8?"
+   0x1002f40d8: ldr      x0, [x8]  ; -> cf@"Unactivated"
+   0x1002f40dc: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _dealwith_activation+0xc0
+   0x1002f40e0: mov      x21, x0
+   0x1002f40e4: bl       #0x1002ec654  ; _use_hactivation+0x0  ; _dealwith_activation+0xc8
+   0x1002f40e8: cbz      w0, #0x1002f4164
+   0x1002f40ec: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f40f0: add      x0, x0, #0xb7b  ; c@"dealwith_activation"
+   0x1002f40f4: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1002f40f8: add      x2, x2, #0xe8  ; cf@"Hactivation is enabled, short circuiting activation state to Activated."
+   0x1002f40fc: mov      w1, #0
+   0x1002f4100: bl       #0x1002d7aec  ; _maLog+0x0  ; _dealwith_activation+0xe4
+   0x1002f4104: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4108: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002f410c: ldr      x3, [x8]  ; -> cf@"Activated"
+   0x1002f4110: mov      x0, x19
+   0x1002f4114: mov      x1, #0
+   0x1002f4118: mov      x2, x22
+   0x1002f411c: mov      w4, #0
+   0x1002f4120: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x104
+   0x1002f4124: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4128: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002f412c: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002f4130: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f4134: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f4138: mov      x0, x19
+   0x1002f413c: mov      x1, #0
+   0x1002f4140: mov      w4, #0
+>> 0x1002f4144: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x128
+   0x1002f4148: mov      x25, #0
+   0x1002f414c: mov      x26, #0
+   0x1002f4150: mov      x27, #0
+
+====================================================================================================
+0x1002f4364  in _dealwith_activation +0x348  (0x1002f401c)
+   0x1002f42d4: mov      x2, #-1
+   0x1002f42d8: mov      w4, #0xed8
+   0x1002f42dc: mov      x5, #0
+   0x1002f42e0: bl       #0x10030dbb0  ; _writeSplunkLog+0x0  ; _dealwith_activation+0x2c4
+   0x1002f42e4: mov      x0, x19
+   0x1002f42e8: mov      w1, #1
+   0x1002f42ec: bl       #0x1002fc178  ; _handle_deactivate+0x0  ; _dealwith_activation+0x2d0
+   0x1002f42f0: mov      x25, #0
+   0x1002f42f4: mov      x26, #0
+   0x1002f42f8: mov      x27, #0
+   0x1002f42fc: mov      x24, #0
+   0x1002f4300: mov      w28, #0
+   0x1002f4304: mov      x0, x19
+   0x1002f4308: mov      x1, #0
+   0x1002f430c: mov      x2, x22
+   0x1002f4310: bl       #0x1000020e0  ; _data_ark_copy+0x0  ; _dealwith_activation+0x2f4
+   0x1002f4314: mov      x29, x29
+   0x1002f4318: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0x2fc
+   0x1002f431c: mov      x22, x0
+   0x1002f4320: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f4324: add      x0, x0, #0xb7b  ; c@"dealwith_activation"
+   0x1002f4328: str      x22, [sp]
+   0x1002f432c: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1002f4330: add      x2, x2, #0x1e8  ; cf@"Activation State: %@"
+   0x1002f4334: mov      w1, #0
+   0x1002f4338: bl       #0x1002d7aec  ; _maLog+0x0  ; _dealwith_activation+0x31c
+   0x1002f433c: mov      x0, x22
+   0x1002f4340: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _dealwith_activation+0x324
+   0x1002f4344: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4348: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002f434c: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002f4350: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f4354: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f4358: mov      x0, x19
+   0x1002f435c: mov      x1, #0
+   0x1002f4360: mov      w4, #1
+>> 0x1002f4364: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x348
+   0x1002f4368: cmp      x20, #0
+   0x1002f436c: csinc    w8, w28, wzr, ne
+   0x1002f4370: tbnz     w8, #0, #0x1002f4384
+
+====================================================================================================
+0x1002f4588  in _dealwith_activation +0x56c  (0x1002f401c)
+   0x1002f44f8: ldr      x2, [x8]
+   0x1002f44fc: mov      x0, x19
+   0x1002f4500: mov      x1, #0
+   0x1002f4504: bl       #0x1000020e0  ; _data_ark_copy+0x0  ; _dealwith_activation+0x4e8
+   0x1002f4508: mov      x29, x29
+   0x1002f450c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0x4f0
+   0x1002f4510: mov      x26, x0
+   0x1002f4514: bl       #0x10000240c  ; _isNSNumber+0x0  ; _dealwith_activation+0x4f8
+   0x1002f4518: mov      x29, x29
+   0x1002f451c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0x500
+   0x1002f4520: mov      x25, x0
+   0x1002f4524: mov      x0, x26
+   0x1002f4528: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _dealwith_activation+0x50c
+   0x1002f452c: mov      x0, x25
+   0x1002f4530: bl       #0x10034fac0  ; objc_msgSend$boolValue  ; _dealwith_activation+0x514
+   0x1002f4534: cbz      w0, #0x1002f4568
+   0x1002f4538: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f453c: add      x0, x0, #0xb7b  ; c@"dealwith_activation"
+   0x1002f4540: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1002f4544: add      x2, x2, #0x168  ; cf@"Activation has expired, deactivating device."
+   0x1002f4548: mov      w1, #0
+   0x1002f454c: bl       #0x1002d7aec  ; _maLog+0x0  ; _dealwith_activation+0x530
+   0x1002f4550: mov      x0, x19
+   0x1002f4554: mov      w1, #1
+   0x1002f4558: bl       #0x1002fc178  ; _handle_deactivate+0x0  ; _dealwith_activation+0x53c
+   0x1002f455c: mov      x26, #0
+   0x1002f4560: mov      x27, #0
+   0x1002f4564: b        #0x1002f4300
+   0x1002f4568: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f456c: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002f4570: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002f4574: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f4578: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f457c: mov      x0, x19
+   0x1002f4580: mov      x1, #0
+   0x1002f4584: mov      w4, #1
+>> 0x1002f4588: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x56c
+   0x1002f458c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4590: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002f4594: ldr      x3, [x8]  ; -> cf@"Activated"
+
+====================================================================================================
+0x1002f45a8  in _dealwith_activation +0x58c  (0x1002f401c)
+   0x1002f4518: mov      x29, x29
+   0x1002f451c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _dealwith_activation+0x500
+   0x1002f4520: mov      x25, x0
+   0x1002f4524: mov      x0, x26
+   0x1002f4528: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _dealwith_activation+0x50c
+   0x1002f452c: mov      x0, x25
+   0x1002f4530: bl       #0x10034fac0  ; objc_msgSend$boolValue  ; _dealwith_activation+0x514
+   0x1002f4534: cbz      w0, #0x1002f4568
+   0x1002f4538: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f453c: add      x0, x0, #0xb7b  ; c@"dealwith_activation"
+   0x1002f4540: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1002f4544: add      x2, x2, #0x168  ; cf@"Activation has expired, deactivating device."
+   0x1002f4548: mov      w1, #0
+   0x1002f454c: bl       #0x1002d7aec  ; _maLog+0x0  ; _dealwith_activation+0x530
+   0x1002f4550: mov      x0, x19
+   0x1002f4554: mov      w1, #1
+   0x1002f4558: bl       #0x1002fc178  ; _handle_deactivate+0x0  ; _dealwith_activation+0x53c
+   0x1002f455c: mov      x26, #0
+   0x1002f4560: mov      x27, #0
+   0x1002f4564: b        #0x1002f4300
+   0x1002f4568: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f456c: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002f4570: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002f4574: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f4578: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f457c: mov      x0, x19
+   0x1002f4580: mov      x1, #0
+   0x1002f4584: mov      w4, #1
+   0x1002f4588: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x56c
+   0x1002f458c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f4590: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002f4594: ldr      x3, [x8]  ; -> cf@"Activated"
+   0x1002f4598: mov      x0, x19
+   0x1002f459c: mov      x1, #0
+   0x1002f45a0: mov      x2, x22
+   0x1002f45a4: mov      w4, #1
+>> 0x1002f45a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _dealwith_activation+0x58c
+   0x1002f45ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f45b0: add      x8, x8, #0x908  ; _kMAEnhancedActivationValidationBootSessionUUID+0x0
+   0x1002f45b4: ldr      x2, [x8]  ; -> cf@"EnhancedActivationValidationBootSessionUUID"
+
+====================================================================================================
+0x1002f595c  in ___issueDCRT_block_invoke +0xda4  (0x1002f4bb8)
+   0x1002f58cc: mov      w1, #0xa3d
+   0x1002f58d0: mov      x3, #-1
+   0x1002f58d4: mov      x4, #0
+   0x1002f58d8: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___issueDCRT_block_invoke+0xd20
+   0x1002f58dc: mov      x29, x29
+   0x1002f58e0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueDCRT_block_invoke+0xd28
+   0x1002f58e4: mov      x8, x0
+   0x1002f58e8: b        #0x1002f583c
+   0x1002f58ec: adrp     x8, #0x10035a000  ; page 0x10035a000
+   0x1002f58f0: add      x8, x8, #0x624  ; cf@"_"
+   0x1002f58f4: ldr      w2, [x8]  ; -> __mh_execute_header+0x0
+   0x1002f58f8: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; ___issueDCRT_block_invoke+0xd40
+   0x1002f58fc: mov      x29, x29
+   0x1002f5900: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueDCRT_block_invoke+0xd48
+   0x1002f5904: mov      x28, x0
+   0x1002f5908: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f590c: add      x8, x8, #0xed0  ; _kMAOptionsBAACertType+0x0
+   0x1002f5910: ldr      x3, [x8]  ; -> cf@"CertType"
+   0x1002f5914: mov      x0, x22
+   0x1002f5918: mov      x2, x28
+   0x1002f591c: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___issueDCRT_block_invoke+0xd64
+   0x1002f5920: ldr      w8, [sp, #0x20]
+   0x1002f5924: cmp      w8, #0
+   0x1002f5928: csel     x0, x28, x28, ne
+   0x1002f592c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueDCRT_block_invoke+0xd74
+   0x1002f5930: cbz      x26, #0x1002f5944
+   0x1002f5934: mov      x0, x22
+   0x1002f5938: mov      x2, x26
+   0x1002f593c: ldr      x3, [sp, #0x30]
+   0x1002f5940: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___issueDCRT_block_invoke+0xd88
+   0x1002f5944: ldr      x0, [x20, #0x28]
+   0x1002f5948: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f594c: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f5950: mov      x1, #0
+   0x1002f5954: ldr      x2, [sp, #0x60]
+   0x1002f5958: mov      w4, #0
+>> 0x1002f595c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueDCRT_block_invoke+0xda4
+   0x1002f5960: ldp      x28, x8, [x20, #0x28]
+   0x1002f5964: str      x8, [sp, #0x30]
+   0x1002f5968: add      x8, sp, #0x68
+
+====================================================================================================
+0x1002f6018  in ___issueDCRT_block_invoke_3 +0x290  (0x1002f5d88)
+   0x1002f5f88: add      x3, sp, #0x18
+   0x1002f5f8c: mov      w4, #1
+   0x1002f5f90: bl       #0x100350540  ; objc_msgSend$dictionaryWithObjects:forKeys:count:  ; ___issueDCRT_block_invoke_3+0x208
+   0x1002f5f94: mov      x29, x29
+   0x1002f5f98: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueDCRT_block_invoke_3+0x210
+   0x1002f5f9c: ldr      x8, [x19, #0x68]
+   0x1002f5fa0: b        #0x1002f60f4
+   0x1002f5fa4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f5fa8: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002f5fac: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002f5fb0: ldr      x8, [x19, #0x28]
+   0x1002f5fb4: str      x8, [sp]
+   0x1002f5fb8: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f5fbc: add      x0, x0, #0x360  ; c@"issueDCRT_block_invoke_3"
+   0x1002f5fc0: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1002f5fc4: add      x5, x5, #0xa88  ; cf@"Failed to retrieve %@."
+   0x1002f5fc8: mov      w1, #0xa5f
+   0x1002f5fcc: mov      x3, #-1
+   0x1002f5fd0: mov      x4, #0
+   0x1002f5fd4: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___issueDCRT_block_invoke_3+0x24c
+   0x1002f5fd8: mov      x29, x29
+   0x1002f5fdc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueDCRT_block_invoke_3+0x254
+   0x1002f5fe0: ldr      x8, [x19, #0x58]
+   0x1002f5fe4: ldr      x9, [x8, #8]  ; -> cf@"com.apple.MobileActivation.ServerErrorDomain"
+   0x1002f5fe8: ldr      x8, [x9, #0x28]  ; -> __mh_execute_header+0x7c8
+   0x1002f5fec: str      x0, [x9, #0x28]
+   0x1002f5ff0: mov      x0, x8
+   0x1002f5ff4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueDCRT_block_invoke_3+0x26c
+   0x1002f5ff8: mov      x0, x20
+   0x1002f5ffc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueDCRT_block_invoke_3+0x274
+   0x1002f6000: mov      x21, #0
+   0x1002f6004: ldp      x0, x2, [x19, #0x40]
+   0x1002f6008: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f600c: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f6010: mov      x1, #0
+   0x1002f6014: mov      w4, #0
+>> 0x1002f6018: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueDCRT_block_invoke_3+0x290
+   0x1002f601c: ldr      x0, [x19, #0x50]
+   0x1002f6020: cbz      x0, #0x1002f6048
+   0x1002f6024: ldr      x8, [x19, #0x68]
+
+====================================================================================================
+0x1002f6974  in ___issueCollection_block_invoke +0x43c  (0x1002f6538)
+   0x1002f68e4: mov      x29, x29
+   0x1002f68e8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke+0x3b0
+   0x1002f68ec: mov      x22, x0
+   0x1002f68f0: bl       #0x10000240c  ; _isNSNumber+0x0  ; ___issueCollection_block_invoke+0x3b8
+   0x1002f68f4: mov      x29, x29
+   0x1002f68f8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke+0x3c0
+   0x1002f68fc: mov      x24, x0
+   0x1002f6900: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke+0x3c8
+   0x1002f6904: cbnz     x24, #0x1002f6918
+   0x1002f6908: mov      x0, x22
+   0x1002f690c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke+0x3d4
+   0x1002f6910: adrp     x22, #0x1003fb000  ; page 0x1003fb000
+   0x1002f6914: ldr      x22, [x22, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f6918: mov      x0, x22
+   0x1002f691c: bl       #0x10034fac0  ; objc_msgSend$boolValue  ; ___issueCollection_block_invoke+0x3e4
+   0x1002f6920: cbz      w0, #0x1002f695c
+   0x1002f6924: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f6928: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002f692c: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002f6930: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f6934: add      x0, x0, #0x3a4  ; c@"issueCollection_block_invoke"
+   0x1002f6938: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1002f693c: add      x5, x5, #0xac8  ; cf@"Another collection request is already in flight."
+   0x1002f6940: mov      w1, #0xacb
+   0x1002f6944: mov      x3, #-0xd
+   0x1002f6948: mov      x4, #0
+   0x1002f694c: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___issueCollection_block_invoke+0x414
+   0x1002f6950: mov      x29, x29
+   0x1002f6954: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke+0x41c
+   0x1002f6958: b        #0x1002f67bc
+   0x1002f695c: ldr      x0, [x19, #0x28]
+   0x1002f6960: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f6964: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f6968: mov      x1, #0
+   0x1002f696c: mov      x2, x23
+   0x1002f6970: mov      w4, #0
+>> 0x1002f6974: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueCollection_block_invoke+0x43c
+   0x1002f6978: ldp      x23, x0, [x19, #0x20]
+   0x1002f697c: ldr      x24, [x19, #0x30]
+   0x1002f6980: add      x8, sp, #8
+
+====================================================================================================
+0x1002f708c  in ___issueCollection_block_invoke_3 +0x270  (0x1002f6e1c)
+   0x1002f6ffc: bl       #0x10034e86c  ; __merge_dict_cb.cold.1+0x6ac  ; ___issueCollection_block_invoke_3+0x1e0
+   0x1002f7000: mov      x0, x20
+   0x1002f7004: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke_3+0x1e8
+   0x1002f7008: ldr      x8, [x19, #0x68]
+   0x1002f700c: cbz      x8, #0x1002f706c
+   0x1002f7010: ldr      x8, [x19, #0x58]
+   0x1002f7014: ldr      x8, [x8, #8]
+   0x1002f7018: ldr      x0, [x8, #0x28]
+   0x1002f701c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7020: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002f7024: ldr      x1, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002f7028: mov      x2, #-0x16
+   0x1002f702c: bl       #0x100312760  ; _mobileactivationErrorHasDomainAndErrorCode+0x0  ; ___issueCollection_block_invoke_3+0x210
+   0x1002f7030: tbnz     w0, #0, #0x1002f706c
+   0x1002f7034: ldr      x0, [x19, #0x20]
+   0x1002f7038: ldr      x2, [x19, #0x68]
+   0x1002f703c: ldr      x8, [x19, #0x58]
+   0x1002f7040: ldr      x8, [x8, #8]  ; -> cf@"com.apple.MobileActivation.ServerErrorDomain"
+   0x1002f7044: ldr      x8, [x8, #0x28]  ; -> __mh_execute_header+0x7c8
+   0x1002f7048: str      x8, [sp]
+   0x1002f704c: adrp     x3, #0x1003b8000  ; page 0x1003b8000
+   0x1002f7050: add      x3, x3, #0x3a4  ; c@"issueCollection_block_invoke"
+   0x1002f7054: adrp     x6, #0x1003ec000  ; page 0x1003ec000
+   0x1002f7058: add      x6, x6, #0x588  ; cf@"%@"
+   0x1002f705c: mov      w1, #0x10
+   0x1002f7060: mov      w4, #0xb35
+   0x1002f7064: mov      x5, #0
+   0x1002f7068: bl       #0x10030dbb0  ; _writeSplunkLog+0x0  ; ___issueCollection_block_invoke_3+0x24c
+   0x1002f706c: ldr      x0, [x19, #0x20]
+   0x1002f7070: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7074: add      x8, x8, #0x8a8  ; c@"(M?"
+   0x1002f7078: ldr      x2, [x8]  ; -> cf@"InFieldCollectionInFlight"
+   0x1002f707c: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f7080: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f7084: mov      x1, #0
+   0x1002f7088: mov      w4, #0
+>> 0x1002f708c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueCollection_block_invoke_3+0x270
+   0x1002f7090: ldr      x0, [x19, #0x48]
+   0x1002f7094: cbz      x0, #0x1002f70b8
+   0x1002f7098: ldp      x9, x8, [x19, #0x58]
+
+====================================================================================================
+0x1002f74e4  in ___issueCollection_block_invoke_3 +0x6c8  (0x1002f6e1c)
+   0x1002f7454: str      x8, [sp, #0x40]
+   0x1002f7458: add      x3, sp, #0x40
+   0x1002f745c: mov      x0, x23
+   0x1002f7460: mov      x2, x26
+   0x1002f7464: bl       #0x100351700  ; objc_msgSend$processSUInfo:withError:  ; ___issueCollection_block_invoke_3+0x648
+   0x1002f7468: mov      x28, x0
+   0x1002f746c: ldr      x1, [sp, #0x40]
+   0x1002f7470: mov      x0, x27
+   0x1002f7474: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___issueCollection_block_invoke_3+0x658
+   0x1002f7478: tbz      w28, #0, #0x1002f76c4
+   0x1002f747c: ldr      x0, [x19, #0x20]
+   0x1002f7480: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7484: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x1002f7488: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x1002f748c: mov      x1, #0
+   0x1002f7490: str      x2, [sp, #0x28]
+   0x1002f7494: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___issueCollection_block_invoke_3+0x678
+   0x1002f7498: ldr      x0, [x19, #0x38]
+   0x1002f749c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f74a0: add      x8, x8, #0xe70  ; c@"hc?"
+   0x1002f74a4: ldr      x2, [x8]  ; -> cf@"x-iservice-token"
+   0x1002f74a8: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___issueCollection_block_invoke_3+0x68c
+   0x1002f74ac: mov      x29, x29
+   0x1002f74b0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke_3+0x694
+   0x1002f74b4: mov      x27, x0
+   0x1002f74b8: bl       #0x100002480  ; _isNSString+0x0  ; ___issueCollection_block_invoke_3+0x69c
+   0x1002f74bc: mov      x29, x29
+   0x1002f74c0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke_3+0x6a4
+   0x1002f74c4: mov      x28, x0
+   0x1002f74c8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke_3+0x6ac
+   0x1002f74cc: cbz      x28, #0x1002f74e8
+   0x1002f74d0: ldr      x0, [x19, #0x20]
+   0x1002f74d4: mov      x1, #0
+   0x1002f74d8: ldr      x2, [sp, #0x28]
+   0x1002f74dc: mov      x3, x27
+   0x1002f74e0: mov      w4, #1
+>> 0x1002f74e4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueCollection_block_invoke_3+0x6c8
+   0x1002f74e8: ldr      x0, [x19, #0x20]
+   0x1002f74ec: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f74f0: add      x8, x8, #0x7c8  ; _kMACollectionLastPerformed+0x0
+
+====================================================================================================
+0x1002f7504  in ___issueCollection_block_invoke_3 +0x6e8  (0x1002f6e1c)
+   0x1002f7474: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___issueCollection_block_invoke_3+0x658
+   0x1002f7478: tbz      w28, #0, #0x1002f76c4
+   0x1002f747c: ldr      x0, [x19, #0x20]
+   0x1002f7480: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7484: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x1002f7488: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x1002f748c: mov      x1, #0
+   0x1002f7490: str      x2, [sp, #0x28]
+   0x1002f7494: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___issueCollection_block_invoke_3+0x678
+   0x1002f7498: ldr      x0, [x19, #0x38]
+   0x1002f749c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f74a0: add      x8, x8, #0xe70  ; c@"hc?"
+   0x1002f74a4: ldr      x2, [x8]  ; -> cf@"x-iservice-token"
+   0x1002f74a8: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___issueCollection_block_invoke_3+0x68c
+   0x1002f74ac: mov      x29, x29
+   0x1002f74b0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke_3+0x694
+   0x1002f74b4: mov      x27, x0
+   0x1002f74b8: bl       #0x100002480  ; _isNSString+0x0  ; ___issueCollection_block_invoke_3+0x69c
+   0x1002f74bc: mov      x29, x29
+   0x1002f74c0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueCollection_block_invoke_3+0x6a4
+   0x1002f74c4: mov      x28, x0
+   0x1002f74c8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke_3+0x6ac
+   0x1002f74cc: cbz      x28, #0x1002f74e8
+   0x1002f74d0: ldr      x0, [x19, #0x20]
+   0x1002f74d4: mov      x1, #0
+   0x1002f74d8: ldr      x2, [sp, #0x28]
+   0x1002f74dc: mov      x3, x27
+   0x1002f74e0: mov      w4, #1
+   0x1002f74e4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueCollection_block_invoke_3+0x6c8
+   0x1002f74e8: ldr      x0, [x19, #0x20]
+   0x1002f74ec: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f74f0: add      x8, x8, #0x7c8  ; _kMACollectionLastPerformed+0x0
+   0x1002f74f4: ldr      x2, [x8]  ; -> cf@"CollectionLastPerformed"
+   0x1002f74f8: mov      x1, #0
+   0x1002f74fc: mov      x3, x22
+   0x1002f7500: mov      w4, #1
+>> 0x1002f7504: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueCollection_block_invoke_3+0x6e8
+   0x1002f7508: mov      x0, x22
+   0x1002f750c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueCollection_block_invoke_3+0x6f0
+   0x1002f7510: mov      x0, x27
+
+====================================================================================================
+0x1002f7f84  in ___issueUCRT_block_invoke +0x4f0  (0x1002f7a94)
+   0x1002f7ef4: mov      x29, x29
+   0x1002f7ef8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueUCRT_block_invoke+0x464
+   0x1002f7efc: b        #0x1002f7b6c
+   0x1002f7f00: adrp     x28, #0x1003fb000  ; page 0x1003fb000
+   0x1002f7f04: ldr      x0, [x28, #0x160]  ; -> __mh_execute_header+0x193
+   0x1002f7f08: bl       #0x10034ef1c  ; __merge_dict_cb.cold.1+0xd5c  ; ___issueUCRT_block_invoke+0x474
+   0x1002f7f0c: mov      x27, x0
+   0x1002f7f10: cbz      x0, #0x1002f8054
+   0x1002f7f14: ldr      x0, [x19, #0x20]
+   0x1002f7f18: bl       #0x100351360  ; objc_msgSend$mutableCopy  ; ___issueUCRT_block_invoke+0x484
+   0x1002f7f1c: mov      x25, x0
+   0x1002f7f20: mov      x0, x27
+   0x1002f7f24: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueUCRT_block_invoke+0x490
+   0x1002f7f28: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7f2c: add      x8, x8, #0x450  ; _kMAOptionsUseCommittedUIK+0x0
+   0x1002f7f30: ldr      x3, [x8]  ; -> cf@"UseCommittedUIK"
+   0x1002f7f34: adrp     x2, #0x1003fb000  ; page 0x1003fb000
+   0x1002f7f38: ldr      x2, [x2, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f7f3c: mov      x0, x25
+   0x1002f7f40: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___issueUCRT_block_invoke+0x4ac
+   0x1002f7f44: ldr      x0, [x28, #0x160]  ; -> __mh_execute_header+0x193
+   0x1002f7f48: bl       #0x10034ef1c  ; __merge_dict_cb.cold.1+0xd5c  ; ___issueUCRT_block_invoke+0x4b4
+   0x1002f7f4c: mov      x27, x0
+   0x1002f7f50: cbz      x0, #0x1002f80d0
+   0x1002f7f54: ldr      x2, [x19, #0x30]
+   0x1002f7f58: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f7f5c: add      x8, x8, #0xd58  ; c@"H_?"
+   0x1002f7f60: ldr      x3, [x8]  ; -> cf@"clientName"
+   0x1002f7f64: mov      x0, x27
+   0x1002f7f68: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___issueUCRT_block_invoke+0x4d4
+   0x1002f7f6c: ldr      x0, [x19, #0x28]
+   0x1002f7f70: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f7f74: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f7f78: mov      x1, #0
+   0x1002f7f7c: mov      x2, x26
+   0x1002f7f80: mov      w4, #0
+>> 0x1002f7f84: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueUCRT_block_invoke+0x4f0
+   0x1002f7f88: ldp      x28, x9, [x19, #0x28]
+   0x1002f7f8c: add      x8, sp, #0x10
+   0x1002f7f90: adrp     x16, #0x1003fb000  ; page 0x1003fb000
+
+====================================================================================================
+0x1002f8700  in ___issueUCRT_block_invoke_3 +0x1b8  (0x1002f8548)
+   0x1002f8670: mov      x23, x0
+   0x1002f8674: mov      x0, x24
+   0x1002f8678: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueUCRT_block_invoke_3+0x130
+   0x1002f867c: mov      x0, x23
+   0x1002f8680: bl       #0x100002480  ; _isNSString+0x0  ; ___issueUCRT_block_invoke_3+0x138
+   0x1002f8684: mov      x29, x29
+   0x1002f8688: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueUCRT_block_invoke_3+0x140
+   0x1002f868c: mov      x24, x0
+   0x1002f8690: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueUCRT_block_invoke_3+0x148
+   0x1002f8694: cbz      x24, #0x1002f8a3c
+   0x1002f8698: ldr      x0, [x19, #0x38]
+   0x1002f869c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f86a0: add      x8, x8, #0x8f0  ; c@"HN?"
+   0x1002f86a4: ldr      x3, [x8]  ; -> cf@"ServerResponseDate"
+   0x1002f86a8: mov      x2, x22
+   0x1002f86ac: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___issueUCRT_block_invoke_3+0x164
+   0x1002f86b0: ldr      x1, [x19, #0x28]
+   0x1002f86b4: ldp      x2, x0, [x19, #0x38]
+   0x1002f86b8: ldr      x8, [x19, #0x58]
+   0x1002f86bc: ldr      x24, [x8, #8]  ; -> cf@"ServerResponseCode"
+   0x1002f86c0: ldr      x8, [x24, #0x28]!  ; -> __mh_execute_header+0x7c8
+   0x1002f86c4: str      x8, [sp, #0x10]
+   0x1002f86c8: add      x3, sp, #0x10
+   0x1002f86cc: bl       #0x1002d9d30  ; _storeUCRT+0x0  ; ___issueUCRT_block_invoke_3+0x184
+   0x1002f86d0: mov      x25, x0
+   0x1002f86d4: ldr      x1, [sp, #0x10]
+   0x1002f86d8: mov      x0, x24
+   0x1002f86dc: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___issueUCRT_block_invoke_3+0x194
+   0x1002f86e0: tbz      w25, #0, #0x1002f8a68
+   0x1002f86e4: ldr      x0, [x19, #0x40]
+   0x1002f86e8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f86ec: add      x8, x8, #0x7e0  ; _kMAUCRTOOBLastPerformed+0x0
+   0x1002f86f0: ldr      x2, [x8]  ; -> cf@"UCRTOOBLastPerformed"
+   0x1002f86f4: mov      x1, #0
+   0x1002f86f8: mov      x3, x23
+   0x1002f86fc: mov      w4, #1
+>> 0x1002f8700: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueUCRT_block_invoke_3+0x1b8
+   0x1002f8704: ldr      x0, [x19, #0x40]
+   0x1002f8708: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f870c: add      x8, x8, #0x938  ; c@"hO?"
+
+====================================================================================================
+0x1002f8910  in ___issueUCRT_block_invoke_3 +0x3c8  (0x1002f8548)
+   0x1002f8880: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1002f8884: add      x5, x5, #0xb68  ; cf@"Invalid server response."
+   0x1002f8888: mov      w1, #0xbc4
+   0x1002f888c: mov      x3, #-6
+   0x1002f8890: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___issueUCRT_block_invoke_3+0x348
+   0x1002f8894: mov      x29, x29
+   0x1002f8898: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueUCRT_block_invoke_3+0x350
+   0x1002f889c: ldr      x8, [x19, #0x58]
+   0x1002f88a0: ldr      x9, [x8, #8]
+   0x1002f88a4: ldr      x8, [x9, #0x28]
+   0x1002f88a8: str      x0, [x9, #0x28]
+   0x1002f88ac: mov      x0, x8
+   0x1002f88b0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueUCRT_block_invoke_3+0x368
+   0x1002f88b4: ldr      x8, [x19, #0x58]
+   0x1002f88b8: ldr      x8, [x8, #8]
+   0x1002f88bc: ldr      x8, [x8, #0x28]
+   0x1002f88c0: cbz      x8, #0x1002f88f0
+   0x1002f88c4: ldr      x2, [x19, #0x68]
+   0x1002f88c8: cbz      x2, #0x1002f88f0
+   0x1002f88cc: ldp      x0, x5, [x19, #0x40]
+   0x1002f88d0: str      x8, [sp]
+   0x1002f88d4: adrp     x3, #0x1003b8000  ; page 0x1003b8000
+   0x1002f88d8: add      x3, x3, #0x5be  ; c@"issueUCRT_block_invoke_3"
+   0x1002f88dc: adrp     x6, #0x1003ec000  ; page 0x1003ec000
+   0x1002f88e0: add      x6, x6, #0x588  ; cf@"%@"
+   0x1002f88e4: mov      w1, #0x20
+   0x1002f88e8: mov      w4, #0xbf7
+   0x1002f88ec: bl       #0x10030dbb0  ; _writeSplunkLog+0x0  ; ___issueUCRT_block_invoke_3+0x3a4
+   0x1002f88f0: ldr      x0, [x19, #0x40]
+   0x1002f88f4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f88f8: add      x8, x8, #0x8a0  ; _kMAUCRTIssuanceInFlight+0x0
+   0x1002f88fc: ldr      x2, [x8]  ; -> cf@"UCRTIssuanceInFlight"
+   0x1002f8900: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f8904: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002f8908: mov      x1, #0
+   0x1002f890c: mov      w4, #0
+>> 0x1002f8910: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueUCRT_block_invoke_3+0x3c8
+   0x1002f8914: ldr      x0, [x19, #0x50]
+   0x1002f8918: cbz      x0, #0x1002f893c
+   0x1002f891c: ldp      x9, x8, [x19, #0x58]
+
+====================================================================================================
+0x1002f956c  in ___issueClientCertificateWithReferenceKey_block_invoke +0x8a8  (0x1002f8cc4)
+   0x1002f94dc: b        #0x1002f9640
+   0x1002f94e0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f94e4: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002f94e8: ldr      x27, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002f94ec: ldur     x8, [x29, #-0xa0]
+   0x1002f94f0: ldr      x4, [x8, #0x28]
+   0x1002f94f4: adrp     x0, #0x1003b8000  ; page 0x1003b8000
+   0x1002f94f8: add      x0, x0, #0x658  ; c@"issueClientCertificateWithReferenceKey_block_invoke"
+   0x1002f94fc: adrp     x5, #0x1003ec000  ; page 0x1003ec000
+   0x1002f9500: add      x5, x5, #0xdc8  ; cf@"Failed to copy UCRT."
+   0x1002f9504: mov      w1, #0xc59
+   0x1002f9508: mov      x2, x27
+   0x1002f950c: mov      x3, #-1
+   0x1002f9510: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x84c
+   0x1002f9514: mov      x29, x29
+   0x1002f9518: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x854
+   0x1002f951c: mov      x25, x0
+   0x1002f9520: mov      x1, x27
+   0x1002f9524: mov      x2, #-4
+   0x1002f9528: bl       #0x100312760  ; _mobileactivationErrorHasDomainAndErrorCode+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x864
+   0x1002f952c: mov      x8, x0
+   0x1002f9530: ldr      x0, [x19, #0x20]
+   0x1002f9534: cbz      w8, #0x1002f9648
+   0x1002f9538: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f953c: add      x8, x8, #0x808  ; _kMAUCRTOOBRetryAttempt+0x0
+   0x1002f9540: ldr      x2, [x8]  ; -> cf@"UCRTOOBRetryAttempt"
+   0x1002f9544: mov      x1, #0
+   0x1002f9548: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x884
+   0x1002f954c: ldr      x0, [x19, #0x20]
+   0x1002f9550: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002f9554: add      x8, x8, #0x6d0  ; _kMAUCRTHealingRequired+0x0
+   0x1002f9558: ldr      x2, [x8]  ; -> cf@"UCRTHealingRequired"
+   0x1002f955c: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002f9560: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002f9564: mov      x1, #0
+   0x1002f9568: mov      w4, #1
+>> 0x1002f956c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x8a8
+   0x1002f9570: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x8ac
+   0x1002f9574: mov      x29, x29
+   0x1002f9578: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueClientCertificateWithReferenceKey_block_invoke+0x8b4
+
+====================================================================================================
+0x1002fc034  in ___issueClientCertificateWithReferenceKey_block_invoke_2 +0x104  (0x1002fbf30)
+   0x1002fbfa4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0x74
+   0x1002fbfa8: cbnz     x20, #0x1002fbfc8
+   0x1002fbfac: ldr      x8, [x19, #0x28]
+   0x1002fbfb0: ldr      x8, [x8, #8]
+   0x1002fbfb4: ldr      x0, [x8, #0x28]
+   0x1002fbfb8: adrp     x9, #0x1003fb000  ; page 0x1003fb000
+   0x1002fbfbc: ldr      x9, [x9, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002fbfc0: str      x9, [x8, #0x28]
+   0x1002fbfc4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0x94
+   0x1002fbfc8: ldr      x8, [x19, #0x30]
+   0x1002fbfcc: ldr      x8, [x8, #8]
+   0x1002fbfd0: ldr      x0, [x8, #0x28]
+   0x1002fbfd4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fbfd8: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1002fbfdc: ldr      x20, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1002fbfe0: mov      x1, x20
+   0x1002fbfe4: mov      x2, #-0x10
+   0x1002fbfe8: bl       #0x100312760  ; _mobileactivationErrorHasDomainAndErrorCode+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0xb8
+   0x1002fbfec: cbz      w0, #0x1002fc0cc
+   0x1002fbff0: ldr      x8, [x19, #0x28]
+   0x1002fbff4: ldr      x8, [x8, #8]  ; -> cf@"com.apple.MobileActivation.ServerErrorDomain"
+   0x1002fbff8: ldr      x0, [x8, #0x28]  ; -> __mh_execute_header+0x7c8
+   0x1002fbffc: bl       #0x10034fac0  ; objc_msgSend$boolValue  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0xcc
+   0x1002fc000: tbnz     w0, #0, #0x1002fc0cc
+   0x1002fc004: ldr      x0, [x19, #0x20]
+   0x1002fc008: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc00c: add      x8, x8, #0x808  ; _kMAUCRTOOBRetryAttempt+0x0
+   0x1002fc010: ldr      x2, [x8]  ; -> cf@"UCRTOOBRetryAttempt"
+   0x1002fc014: mov      x1, #0
+   0x1002fc018: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0xe8
+   0x1002fc01c: ldr      x0, [x19, #0x20]
+   0x1002fc020: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fc024: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002fc028: mov      x1, #0
+   0x1002fc02c: mov      x2, x21
+   0x1002fc030: mov      w4, #1
+>> 0x1002fc034: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0x104
+   0x1002fc038: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0x108
+   0x1002fc03c: mov      x29, x29
+   0x1002fc040: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___issueClientCertificateWithReferenceKey_block_invoke_2+0x110
+
+====================================================================================================
+0x1002fc504  in _handle_deactivate +0x38c  (0x1002fc178)
+   0x1002fc474: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc478: add      x8, x8, #0x6d8  ; _kMAUCRTUpgradeRequired+0x0
+   0x1002fc47c: ldr      x2, [x8]  ; -> cf@"UCRTUpgradeRequired"
+   0x1002fc480: mov      x0, x19
+   0x1002fc484: mov      x1, #0
+   0x1002fc488: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x310
+   0x1002fc48c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc490: add      x8, x8, #0x6f0  ; c@"HF?"
+   0x1002fc494: ldr      x2, [x8]  ; -> cf@"UIKUpgradeRequired"
+   0x1002fc498: mov      x0, x19
+   0x1002fc49c: mov      x1, #0
+   0x1002fc4a0: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x328
+   0x1002fc4a4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4a8: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fc4ac: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002fc4b0: mov      x0, x19
+   0x1002fc4b4: mov      x1, #0
+   0x1002fc4b8: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x340
+   0x1002fc4bc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4c0: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002fc4c4: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002fc4c8: mov      x0, x19
+   0x1002fc4cc: mov      x1, #0
+   0x1002fc4d0: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x358
+   0x1002fc4d4: mov      x0, x20
+   0x1002fc4d8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_deactivate+0x360
+   0x1002fc4dc: b        #0x1002fc4e4
+   0x1002fc4e0: mov      x21, #0
+   0x1002fc4e4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4e8: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002fc4ec: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002fc4f0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fc4f4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002fc4f8: mov      x0, x19
+   0x1002fc4fc: mov      x1, #0
+   0x1002fc500: mov      w4, #1
+>> 0x1002fc504: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_deactivate+0x38c
+   0x1002fc508: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc50c: add      x8, x8, #0x668  ; c@"hD?"
+   0x1002fc510: ldr      x2, [x8]  ; -> cf@"ActivationState"
+
+====================================================================================================
+0x1002fc52c  in _handle_deactivate +0x3b4  (0x1002fc178)
+   0x1002fc49c: mov      x1, #0
+   0x1002fc4a0: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x328
+   0x1002fc4a4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4a8: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fc4ac: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002fc4b0: mov      x0, x19
+   0x1002fc4b4: mov      x1, #0
+   0x1002fc4b8: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x340
+   0x1002fc4bc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4c0: add      x8, x8, #0x6c8  ; _kMAActivationExpired+0x0
+   0x1002fc4c4: ldr      x2, [x8]  ; -> cf@"ActivationExpired"
+   0x1002fc4c8: mov      x0, x19
+   0x1002fc4cc: mov      x1, #0
+   0x1002fc4d0: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _handle_deactivate+0x358
+   0x1002fc4d4: mov      x0, x20
+   0x1002fc4d8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_deactivate+0x360
+   0x1002fc4dc: b        #0x1002fc4e4
+   0x1002fc4e0: mov      x21, #0
+   0x1002fc4e4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc4e8: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002fc4ec: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002fc4f0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fc4f4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002fc4f8: mov      x0, x19
+   0x1002fc4fc: mov      x1, #0
+   0x1002fc500: mov      w4, #1
+   0x1002fc504: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_deactivate+0x38c
+   0x1002fc508: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc50c: add      x8, x8, #0x668  ; c@"hD?"
+   0x1002fc510: ldr      x2, [x8]  ; -> cf@"ActivationState"
+   0x1002fc514: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc518: add      x8, x8, #0x340  ; c@"H8?"
+   0x1002fc51c: ldr      x3, [x8]  ; -> cf@"Unactivated"
+   0x1002fc520: mov      x0, x19
+   0x1002fc524: mov      x1, #0
+   0x1002fc528: mov      w4, #1
+>> 0x1002fc52c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_deactivate+0x3b4
+   0x1002fc530: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fc534: add      x8, x8, #0xca0  ; c@"h\?"
+   0x1002fc538: ldr      x0, [x8]  ; -> cf@"com.apple.mobileactivationd.temporalactivation"
+
+====================================================================================================
+0x1002fcc48  in ___dealwith_activation_block_invoke +0x244  (0x1002fca04)
+   0x1002fcbb8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dealwith_activation_block_invoke+0x1b4
+   0x1002fcbbc: mov      x22, x0
+   0x1002fcbc0: add      x8, sp, #8
+   0x1002fcbc4: adrp     x16, #0x1003fb000  ; page 0x1003fb000
+   0x1002fcbc8: ldr      x16, [x16, #0x498]  ; -> __mh_execute_header+0x1fa
+   0x1002fcbcc: mov      x17, x8
+   0x1002fcbd0: movk     x17, #0x6ae1, lsl #48
+   0x1002fcbd4: pacda    x16, x17
+   0x1002fcbd8: str      x16, [sp, #8]
+   0x1002fcbdc: adrp     x9, #0x100353000  ; page 0x100353000
+   0x1002fcbe0: ldr      d0, [x9, #0x8a0]
+   0x1002fcbe4: str      d0, [sp, #0x10]
+   0x1002fcbe8: add      x8, x8, #0x10
+   0x1002fcbec: adrp     x16, #0x1002fc000  ; page 0x1002fc000
+   0x1002fcbf0: add      x16, x16, #0xc74  ; ___dealwith_activation_block_invoke_2+0x0
+   0x1002fcbf4: pacia    x16, x8
+   0x1002fcbf8: adrp     x8, #0x1003d0000  ; page 0x1003d0000
+   0x1002fcbfc: add      x8, x8, #0x40  ; ___block_descriptor_40_e8_32s_e5_v8?0l+0x0
+   0x1002fcc00: stp      x16, x8, [sp, #0x18]
+   0x1002fcc04: ldr      x0, [x21, #0x20]
+   0x1002fcc08: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dealwith_activation_block_invoke+0x204
+   0x1002fcc0c: str      x0, [sp, #0x28]
+   0x1002fcc10: add      x1, sp, #8
+   0x1002fcc14: mov      x0, x22
+   0x1002fcc18: bl       #0x10034ec8c  ; __merge_dict_cb.cold.1+0xacc  ; ___dealwith_activation_block_invoke+0x214
+   0x1002fcc1c: mov      x0, x22
+   0x1002fcc20: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dealwith_activation_block_invoke+0x21c
+   0x1002fcc24: ldr      x0, [sp, #0x28]
+   0x1002fcc28: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dealwith_activation_block_invoke+0x224
+   0x1002fcc2c: b        #0x1002fcc4c
+   0x1002fcc30: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fcc34: add      x8, x8, #0x908  ; _kMAEnhancedActivationValidationBootSessionUUID+0x0
+   0x1002fcc38: ldr      x2, [x8]  ; -> cf@"EnhancedActivationValidationBootSessionUUID"
+   0x1002fcc3c: ldp      x0, x3, [x21, #0x20]
+   0x1002fcc40: mov      x1, #0
+   0x1002fcc44: mov      w4, #1
+>> 0x1002fcc48: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dealwith_activation_block_invoke+0x244
+   0x1002fcc4c: mov      x0, x20
+   0x1002fcc50: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dealwith_activation_block_invoke+0x24c
+   0x1002fcc54: mov      x0, x19
+
+====================================================================================================
+0x1002fdb20  in _handle_activate +0xcf0  (0x1002fce30)
+   0x1002fda90: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0xc60
+   0x1002fda94: ldr      x24, [sp, #0xb8]
+   0x1002fda98: mov      x0, x24
+   0x1002fda9c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0xc6c
+   0x1002fdaa0: ldr      x23, [sp, #0x30]
+   0x1002fdaa4: mov      x0, x23
+   0x1002fdaa8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0xc78
+   0x1002fdaac: mov      x0, x26
+   0x1002fdab0: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _handle_activate+0xc80
+   0x1002fdab4: mov      x22, x0
+   0x1002fdab8: mov      x0, x20
+   0x1002fdabc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0xc8c
+   0x1002fdac0: tbz      w19, #0, #0x1002fdb6c
+   0x1002fdac4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fdac8: add      x8, x8, #0x350  ; _kMAActivationStateFactoryActivated+0x0
+   0x1002fdacc: ldr      x20, [x8]  ; -> cf@"FactoryActivated"
+   0x1002fdad0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fdad4: add      x8, x8, #0x348  ; c@"h8?"
+   0x1002fdad8: ldr      x8, [x8]  ; -> cf@"Activated"
+   0x1002fdadc: cmp      w27, #0
+   0x1002fdae0: csel     x0, x20, x8, ne
+   0x1002fdae4: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _handle_activate+0xcb4
+   0x1002fdae8: mov      x26, x0
+   0x1002fdaec: mov      x2, x20
+   0x1002fdaf0: bl       #0x100350ea0  ; objc_msgSend$isEqualToString:  ; _handle_activate+0xcc0
+   0x1002fdaf4: str      x26, [sp, #0xa0]
+   0x1002fdaf8: cbz      w0, #0x1002fdbdc
+   0x1002fdafc: bl       #0x1002ec93c  ; _is_product_cellular+0x0  ; _handle_activate+0xccc
+   0x1002fdb00: cbz      w0, #0x1002fdfbc
+   0x1002fdb04: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fdb08: add      x8, x8, #0xa68  ; _kMATemporalActivationRecord+0x0
+   0x1002fdb0c: ldr      x2, [x8]  ; -> cf@"TemporalActivationRecord"
+   0x1002fdb10: mov      x0, x23
+   0x1002fdb14: mov      x1, #0
+   0x1002fdb18: mov      x3, x24
+   0x1002fdb1c: mov      w4, #0
+>> 0x1002fdb20: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0xcf0
+   0x1002fdb24: stur     x22, [x29, #-0xb8]
+   0x1002fdb28: sub      x3, x29, #0xb8
+   0x1002fdb2c: mov      x0, x23
+
+====================================================================================================
+0x1002fe1a8  in _handle_activate +0x1378  (0x1002fce30)
+   0x1002fe118: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _handle_activate+0x12e8
+   0x1002fe11c: mov      x21, x0
+   0x1002fe120: mov      x0, x22
+   0x1002fe124: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x12f4
+   0x1002fe128: tbz      w24, #0, #0x1002fe39c
+   0x1002fe12c: mov      x22, x21
+   0x1002fe130: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x1002fe134: ldr      x0, [x8, #0x40]  ; -> _OBJC_CLASS_$_GestaltHlpr+0x0
+   0x1002fe138: bl       #0x1003508a0  ; objc_msgSend$getSharedInstance  ; _handle_activate+0x1308
+   0x1002fe13c: mov      x29, x29
+   0x1002fe140: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _handle_activate+0x1310
+   0x1002fe144: mov      x21, x0
+   0x1002fe148: adrp     x2, #0x1003ec000  ; page 0x1003ec000
+   0x1002fe14c: add      x2, x2, #0xbe8  ; cf@"BuildVersion"
+   0x1002fe150: bl       #0x10034fdc0  ; objc_msgSend$copyAnswer:  ; _handle_activate+0x1320
+   0x1002fe154: mov      x24, x0
+   0x1002fe158: mov      x0, x21
+   0x1002fe15c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x132c
+   0x1002fe160: str      x24, [sp, #0x50]
+   0x1002fe164: mov      x0, x24
+   0x1002fe168: bl       #0x100002480  ; _isNSString+0x0  ; _handle_activate+0x1338
+   0x1002fe16c: mov      x29, x29
+   0x1002fe170: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _handle_activate+0x1340
+   0x1002fe174: mov      x21, x0
+   0x1002fe178: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x1348
+   0x1002fe17c: ldr      x24, [sp, #0x38]
+   0x1002fe180: cbz      x21, #0x1002fe3e8
+   0x1002fe184: str      x22, [sp, #0x60]
+   0x1002fe188: ldr      x2, [x25]
+   0x1002fe18c: ldr      w21, [sp, #0x4c]
+   0x1002fe190: eor      w4, w21, #1
+   0x1002fe194: str      x20, [sp, #0x20]
+   0x1002fe198: ldr      x20, [sp, #0x30]
+   0x1002fe19c: mov      x0, x20
+   0x1002fe1a0: mov      x1, #0
+   0x1002fe1a4: ldr      x3, [sp, #0xa0]
+>> 0x1002fe1a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x1378
+   0x1002fe1ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1b0: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fe1b4: ldr      x2, [x8]  ; -> cf@"LastActivated"
+
+====================================================================================================
+0x1002fe1cc  in _handle_activate +0x139c  (0x1002fce30)
+   0x1002fe13c: mov      x29, x29
+   0x1002fe140: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _handle_activate+0x1310
+   0x1002fe144: mov      x21, x0
+   0x1002fe148: adrp     x2, #0x1003ec000  ; page 0x1003ec000
+   0x1002fe14c: add      x2, x2, #0xbe8  ; cf@"BuildVersion"
+   0x1002fe150: bl       #0x10034fdc0  ; objc_msgSend$copyAnswer:  ; _handle_activate+0x1320
+   0x1002fe154: mov      x24, x0
+   0x1002fe158: mov      x0, x21
+   0x1002fe15c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x132c
+   0x1002fe160: str      x24, [sp, #0x50]
+   0x1002fe164: mov      x0, x24
+   0x1002fe168: bl       #0x100002480  ; _isNSString+0x0  ; _handle_activate+0x1338
+   0x1002fe16c: mov      x29, x29
+   0x1002fe170: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _handle_activate+0x1340
+   0x1002fe174: mov      x21, x0
+   0x1002fe178: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x1348
+   0x1002fe17c: ldr      x24, [sp, #0x38]
+   0x1002fe180: cbz      x21, #0x1002fe3e8
+   0x1002fe184: str      x22, [sp, #0x60]
+   0x1002fe188: ldr      x2, [x25]
+   0x1002fe18c: ldr      w21, [sp, #0x4c]
+   0x1002fe190: eor      w4, w21, #1
+   0x1002fe194: str      x20, [sp, #0x20]
+   0x1002fe198: ldr      x20, [sp, #0x30]
+   0x1002fe19c: mov      x0, x20
+   0x1002fe1a0: mov      x1, #0
+   0x1002fe1a4: ldr      x3, [sp, #0xa0]
+   0x1002fe1a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x1378
+   0x1002fe1ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1b0: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fe1b4: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002fe1b8: eor      w4, w21, #1
+   0x1002fe1bc: mov      x0, x20
+   0x1002fe1c0: mov      x1, #0
+   0x1002fe1c4: ldr      x22, [sp, #0x50]
+   0x1002fe1c8: mov      x3, x22
+>> 0x1002fe1cc: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x139c
+   0x1002fe1d0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1d4: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002fe1d8: ldr      x2, [x8]  ; -> cf@"BrickState"
+
+====================================================================================================
+0x1002fe1f0  in _handle_activate +0x13c0  (0x1002fce30)
+   0x1002fe160: str      x24, [sp, #0x50]
+   0x1002fe164: mov      x0, x24
+   0x1002fe168: bl       #0x100002480  ; _isNSString+0x0  ; _handle_activate+0x1338
+   0x1002fe16c: mov      x29, x29
+   0x1002fe170: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _handle_activate+0x1340
+   0x1002fe174: mov      x21, x0
+   0x1002fe178: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _handle_activate+0x1348
+   0x1002fe17c: ldr      x24, [sp, #0x38]
+   0x1002fe180: cbz      x21, #0x1002fe3e8
+   0x1002fe184: str      x22, [sp, #0x60]
+   0x1002fe188: ldr      x2, [x25]
+   0x1002fe18c: ldr      w21, [sp, #0x4c]
+   0x1002fe190: eor      w4, w21, #1
+   0x1002fe194: str      x20, [sp, #0x20]
+   0x1002fe198: ldr      x20, [sp, #0x30]
+   0x1002fe19c: mov      x0, x20
+   0x1002fe1a0: mov      x1, #0
+   0x1002fe1a4: ldr      x3, [sp, #0xa0]
+   0x1002fe1a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x1378
+   0x1002fe1ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1b0: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fe1b4: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002fe1b8: eor      w4, w21, #1
+   0x1002fe1bc: mov      x0, x20
+   0x1002fe1c0: mov      x1, #0
+   0x1002fe1c4: ldr      x22, [sp, #0x50]
+   0x1002fe1c8: mov      x3, x22
+   0x1002fe1cc: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x139c
+   0x1002fe1d0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1d4: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002fe1d8: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002fe1dc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fe1e0: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002fe1e4: eor      w4, w21, #1
+   0x1002fe1e8: mov      x0, x20
+   0x1002fe1ec: mov      x1, #0
+>> 0x1002fe1f0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x13c0
+   0x1002fe1f4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1f8: add      x8, x8, #0x678  ; _kMAEnforceValidActivationRecordKey+0x0
+   0x1002fe1fc: ldr      x2, [x8]  ; -> cf@"EnforceValidActivationRecord"
+
+====================================================================================================
+0x1002fe220  in _handle_activate +0x13f0  (0x1002fce30)
+   0x1002fe190: eor      w4, w21, #1
+   0x1002fe194: str      x20, [sp, #0x20]
+   0x1002fe198: ldr      x20, [sp, #0x30]
+   0x1002fe19c: mov      x0, x20
+   0x1002fe1a0: mov      x1, #0
+   0x1002fe1a4: ldr      x3, [sp, #0xa0]
+   0x1002fe1a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x1378
+   0x1002fe1ac: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1b0: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x1002fe1b4: ldr      x2, [x8]  ; -> cf@"LastActivated"
+   0x1002fe1b8: eor      w4, w21, #1
+   0x1002fe1bc: mov      x0, x20
+   0x1002fe1c0: mov      x1, #0
+   0x1002fe1c4: ldr      x22, [sp, #0x50]
+   0x1002fe1c8: mov      x3, x22
+   0x1002fe1cc: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x139c
+   0x1002fe1d0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1d4: add      x8, x8, #0x6f8  ; c@"hF?"
+   0x1002fe1d8: ldr      x2, [x8]  ; -> cf@"BrickState"
+   0x1002fe1dc: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fe1e0: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1002fe1e4: eor      w4, w21, #1
+   0x1002fe1e8: mov      x0, x20
+   0x1002fe1ec: mov      x1, #0
+   0x1002fe1f0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x13c0
+   0x1002fe1f4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002fe1f8: add      x8, x8, #0x678  ; _kMAEnforceValidActivationRecordKey+0x0
+   0x1002fe1fc: ldr      x2, [x8]  ; -> cf@"EnforceValidActivationRecord"
+   0x1002fe200: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002fe204: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002fe208: mov      w8, #1
+   0x1002fe20c: str      w8, [sp, #0x4c]
+   0x1002fe210: mov      x0, x20
+   0x1002fe214: ldr      x20, [sp, #0x20]
+   0x1002fe218: mov      x1, #0
+   0x1002fe21c: mov      w4, #1
+>> 0x1002fe220: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _handle_activate+0x13f0
+   0x1002fe224: ldr      x21, [sp, #0x28]
+   0x1002fe228: b        #0x1002fd824
+   0x1002fe22c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+
+====================================================================================================
+0x1002ffa58  in ___dcrt_oob_load_spreading_activity_handler_block_invoke +0xc0  (0x1002ff998)
+   0x1002ff9c8: add      x10, x10, #0x6e0
+   0x1002ff9cc: cmp      w9, #0
+   0x1002ff9d0: csel     x8, x8, x10, ne
+   0x1002ff9d4: ldr      x0, [x8]
+   0x1002ff9d8: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0x40
+   0x1002ff9dc: mov      x19, x0
+   0x1002ff9e0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1002ff9e4: add      x8, x8, #0xc88  ; _kMASDCRTOOBActivityID+0x0
+   0x1002ff9e8: ldrb     w9, [x20, #0x28]
+   0x1002ff9ec: adrp     x10, #0x1003d1000  ; page 0x1003d1000
+   0x1002ff9f0: add      x10, x10, #0xc80  ; _kMADCRTOOBActivityID+0x0
+   0x1002ff9f4: cmp      w9, #0
+   0x1002ff9f8: csel     x8, x8, x10, ne
+   0x1002ff9fc: ldr      x0, [x8]
+   0x1002ffa00: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0x68
+   0x1002ffa04: mov      x21, x0
+   0x1002ffa08: ldrb     w8, [x20, #0x28]
+   0x1002ffa0c: adrp     x9, #0x1003ec000  ; page 0x1003ec000
+   0x1002ffa10: add      x9, x9, #0x7a8  ; cf@"DCRT"
+   0x1002ffa14: adrp     x10, #0x1003ec000  ; page 0x1003ec000
+   0x1002ffa18: add      x10, x10, #0x828  ; cf@"SDCRT"
+   0x1002ffa1c: cmp      w8, #0
+   0x1002ffa20: csel     x0, x10, x9, ne
+   0x1002ffa24: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0x8c
+   0x1002ffa28: mov      x22, x0
+   0x1002ffa2c: ldr      x0, [x20, #0x20]
+   0x1002ffa30: ldrb     w1, [x20, #0x28]
+   0x1002ffa34: mov      w2, #1
+   0x1002ffa38: bl       #0x1002fc7b4  ; _dcrtOOBAlreadyPerformed+0x0  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0xa0
+   0x1002ffa3c: tbnz     w0, #0, #0x1002ffb4c
+   0x1002ffa40: ldr      x0, [x20, #0x20]
+   0x1002ffa44: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1002ffa48: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1002ffa4c: mov      x1, #0
+   0x1002ffa50: mov      x2, x19
+   0x1002ffa54: mov      w4, #1
+>> 0x1002ffa58: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0xc0
+   0x1002ffa5c: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0xc4
+   0x1002ffa60: mov      x29, x29
+   0x1002ffa64: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_load_spreading_activity_handler_block_invoke+0xcc
+
+====================================================================================================
+0x1003004a8  in ___dcrt_oob_activity_handler_block_invoke.462 +0x3ac  (0x1003000fc)
+   0x100300418: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x31c
+   0x10030041c: sub      x0, x29, #0xc0
+   0x100300420: mov      w1, #8
+   0x100300424: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x328
+   0x100300428: sub      x0, x29, #0xa0
+   0x10030042c: mov      w1, #8
+   0x100300430: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x334
+   0x100300434: ldur     x0, [x29, #-0x78]
+   0x100300438: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x33c
+   0x10030043c: sub      x0, x29, #0x70
+   0x100300440: mov      w1, #8
+   0x100300444: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x348
+   0x100300448: ldur     x0, [x29, #-0x48]
+   0x10030044c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x350
+   0x100300450: mov      x0, x22
+   0x100300454: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x358
+   0x100300458: add      sp, sp, #0x240
+   0x10030045c: ldp      x29, x30, [sp, #0x40]
+   0x100300460: ldp      x20, x19, [sp, #0x30]
+   0x100300464: ldp      x22, x21, [sp, #0x20]
+   0x100300468: ldp      x24, x23, [sp, #0x10]
+   0x10030046c: ldp      x28, x27, [sp], #0x50
+   0x100300470: retab    
+   0x100300474: adrp     x0, #0x1003f9000  ; page 0x1003f9000
+   0x100300478: add      x0, x0, #0xdd8  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x150
+   0x10030047c: ldur     x9, [x29, #-0x98]
+   0x100300480: ldr      x8, [x9, #0x28]
+   0x100300484: str      x0, [x9, #0x28]
+   0x100300488: mov      x0, x8
+   0x10030048c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x390
+   0x100300490: ldr      x0, [x19, #0x20]
+   0x100300494: ldr      x2, [x19, #0x30]
+   0x100300498: ldur     x8, [x29, #-0x98]
+   0x10030049c: ldr      x3, [x8, #0x28]
+   0x1003004a0: mov      x1, #0
+   0x1003004a4: mov      w4, #1
+>> 0x1003004a8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_activity_handler_block_invoke.462+0x3ac
+   0x1003004ac: ldur     x8, [x29, #-0x98]
+   0x1003004b0: ldr      x0, [x8, #0x28]
+   0x1003004b4: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___dcrt_oob_activity_handler_block_invoke.462+0x3b8
+
+====================================================================================================
+0x10030097c  in ___dcrt_oob_activity_handler_block_invoke.462 +0x880  (0x1003000fc)
+   0x1003008ec: adrp     x8, #0x100353000  ; page 0x100353000
+   0x1003008f0: add      x8, x8, #0x8e8  ; _XPC_AVERAGE_DCRT_REQUEST_BYTES+0x0
+   0x1003008f4: ldr      w4, [x8]  ; -> _copyDCRT+0x278
+   0x1003008f8: adrp     x8, #0x100353000  ; page 0x100353000
+   0x1003008fc: add      x8, x8, #0x8ec  ; _XPC_AVERAGE_DCRT_RESPONSE_BYTES+0x0
+   0x100300900: ldr      w5, [x8]  ; -> c@"/System/Library/PrivateFrameworks/FindMyDevice.framework/Fin"
+   0x100300904: add      x6, sp, #0xc8
+   0x100300908: adrp     x16, #0x1003fb000  ; page 0x1003fb000
+   0x10030090c: ldr      x16, [x16, #0x498]  ; -> __mh_execute_header+0x1fa
+   0x100300910: mov      x17, x6
+   0x100300914: movk     x17, #0x6ae1, lsl #48
+   0x100300918: pacda    x16, x17
+   0x10030091c: str      x16, [sp, #0xc8]
+   0x100300920: adrp     x8, #0x100355000  ; page 0x100355000
+   0x100300924: ldr      d0, [x8, #0xe50]
+   0x100300928: str      d0, [sp, #0xd0]
+   0x10030092c: add      x8, x6, #0x10
+   0x100300930: adrp     x16, #0x100300000  ; page 0x100300000
+   0x100300934: add      x16, x16, #0xc28  ; ___dcrt_oob_activity_handler_block_invoke.466+0x0
+   0x100300938: pacia    x16, x8
+   0x10030093c: str      x16, [sp, #0xd8]
+   0x100300940: adrp     x8, #0x1003d0000  ; page 0x1003d0000
+   0x100300944: add      x8, x8, #0x830  ; ___block_descriptor_33_e17_v16?0"DataArk"8l+0x0
+   0x100300948: str      x8, [x6, #0x18]
+   0x10030094c: ldrb     w8, [x19, #0x68]
+   0x100300950: strb     w8, [x6, #0x20]
+   0x100300954: mov      x0, x22
+   0x100300958: mov      w3, #1
+   0x10030095c: bl       #0x1002d82d0  ; _scheduleXPCActivity+0x0  ; ___dcrt_oob_activity_handler_block_invoke.462+0x860
+   0x100300960: b        #0x1003003e0
+   0x100300964: ldr      x0, [x19, #0x20]
+   0x100300968: ldr      x2, [x19, #0x38]
+   0x10030096c: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100300970: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100300974: mov      x1, #0
+   0x100300978: mov      w4, #0
+>> 0x10030097c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_activity_handler_block_invoke.462+0x880
+   0x100300980: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___dcrt_oob_activity_handler_block_invoke.462+0x884
+   0x100300984: mov      x29, x29
+   0x100300988: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke.462+0x88c
+
+====================================================================================================
+0x1003010f8  in ___dcrt_oob_activity_handler_block_invoke_2.469 +0x1c8  (0x100300f30)
+   0x100301068: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x138
+   0x10030106c: mov      x21, x0
+   0x100301070: bl       #0x10000240c  ; _isNSNumber+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x140
+   0x100301074: mov      x29, x29
+   0x100301078: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x148
+   0x10030107c: mov      x22, x0
+   0x100301080: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x150
+   0x100301084: mov      x0, x21
+   0x100301088: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x158
+   0x10030108c: cbz      x22, #0x100301160
+   0x100301090: ldr      x0, [x19, #0x38]
+   0x100301094: mov      x2, x20
+   0x100301098: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x168
+   0x10030109c: mov      x29, x29
+   0x1003010a0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x170
+   0x1003010a4: mov      x20, x0
+   0x1003010a8: bl       #0x100350d60  ; objc_msgSend$intValue  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x178
+   0x1003010ac: mov      x26, x0
+   0x1003010b0: mov      x0, x20
+   0x1003010b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x184
+   0x1003010b8: b        #0x100301164
+   0x1003010bc: mov      x23, #0
+   0x1003010c0: mov      x24, #0
+   0x1003010c4: mov      x21, #0
+   0x1003010c8: mov      x20, #0
+   0x1003010cc: mov      x22, #0
+   0x1003010d0: mov      x25, #0
+   0x1003010d4: ldp      x0, x2, [x19, #0x28]
+   0x1003010d8: mov      x1, #0
+   0x1003010dc: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x1ac
+   0x1003010e0: ldr      x0, [x19, #0x28]
+   0x1003010e4: ldr      x2, [x19, #0x70]
+   0x1003010e8: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003010ec: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1003010f0: mov      x1, #0
+   0x1003010f4: mov      w4, #0
+>> 0x1003010f8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x1c8
+   0x1003010fc: ldr      x8, [x19, #0x98]
+   0x100301100: ldr      x8, [x8, #8]
+   0x100301104: ldr      x0, [x8, #0x28]
+
+====================================================================================================
+0x1003011ac  in ___dcrt_oob_activity_handler_block_invoke_2.469 +0x27c  (0x100300f30)
+   0x10030111c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x1ec
+   0x100301120: mov      x0, x21
+   0x100301124: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x1f4
+   0x100301128: mov      x0, x20
+   0x10030112c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x1fc
+   0x100301130: mov      x0, x22
+   0x100301134: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x204
+   0x100301138: mov      x0, x25
+   0x10030113c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x20c
+   0x100301140: ldp      x29, x30, [sp, #0xa0]
+   0x100301144: ldp      x20, x19, [sp, #0x90]
+   0x100301148: ldp      x22, x21, [sp, #0x80]
+   0x10030114c: ldp      x24, x23, [sp, #0x70]
+   0x100301150: ldp      x26, x25, [sp, #0x60]
+   0x100301154: ldp      x28, x27, [sp, #0x50]
+   0x100301158: add      sp, sp, #0xb0
+   0x10030115c: retab    
+   0x100301160: mov      w26, #0
+   0x100301164: ldr      x0, [x19, #0x20]
+   0x100301168: cbz      x0, #0x1003011e4
+   0x10030116c: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x23c
+   0x100301170: mov      x25, x0
+   0x100301174: ldrb     w8, [x19, #0xa1]
+   0x100301178: tbnz     w8, #0, #0x1003011c8
+   0x10030117c: ldr      x0, [x19, #0x20]
+   0x100301180: mov      x1, x27
+   0x100301184: mov      x2, #-0x10
+   0x100301188: bl       #0x100312760  ; _mobileactivationErrorHasDomainAndErrorCode+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x258
+   0x10030118c: cbz      w0, #0x1003011c8
+   0x100301190: ldr      x0, [x19, #0x28]
+   0x100301194: ldr      x2, [x19, #0x40]
+   0x100301198: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x10030119c: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1003011a0: mov      w28, #1
+   0x1003011a4: mov      x1, #0
+   0x1003011a8: mov      w4, #1
+>> 0x1003011ac: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x27c
+   0x1003011b0: mov      x22, #0
+   0x1003011b4: mov      x20, #0
+   0x1003011b8: mov      x21, #0
+
+====================================================================================================
+0x1003013c4  in ___dcrt_oob_activity_handler_block_invoke_2.469 +0x494  (0x100300f30)
+   0x100301334: bl       #0x100351540  ; objc_msgSend$objectAtIndexedSubscript:  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x404
+   0x100301338: mov      x29, x29
+   0x10030133c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x40c
+   0x100301340: mov      x25, x0
+   0x100301344: mov      x0, x23
+   0x100301348: mov      x2, x25
+   0x10030134c: bl       #0x10034f920  ; objc_msgSend$appendData:  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x41c
+   0x100301350: mov      x0, x25
+   0x100301354: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x424
+   0x100301358: mov      x0, x24
+   0x10030135c: mov      w2, #1
+   0x100301360: bl       #0x100351540  ; objc_msgSend$objectAtIndexedSubscript:  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x430
+   0x100301364: mov      x29, x29
+   0x100301368: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x438
+   0x10030136c: mov      x25, x0
+   0x100301370: mov      x0, x23
+   0x100301374: mov      x2, x25
+   0x100301378: bl       #0x10034f920  ; objc_msgSend$appendData:  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x448
+   0x10030137c: mov      x0, x25
+   0x100301380: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x450
+   0x100301384: ldr      x0, [x19, #0x28]
+   0x100301388: str      xzr, [sp, #0x48]
+   0x10030138c: add      x3, sp, #0x48
+   0x100301390: mov      x1, x23
+   0x100301394: mov      x2, x20
+   0x100301398: bl       #0x1002d8b38  ; _storeDCRT+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x468
+   0x10030139c: mov      x28, x0
+   0x1003013a0: ldr      x0, [sp, #0x48]
+   0x1003013a4: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x474
+   0x1003013a8: mov      x25, x0
+   0x1003013ac: tbz      w28, #0, #0x1003017c8
+   0x1003013b0: ldr      x0, [x19, #0x28]
+   0x1003013b4: ldr      x2, [x19, #0x50]
+   0x1003013b8: mov      x1, #0
+   0x1003013bc: mov      x3, x22
+   0x1003013c0: mov      w4, #1
+>> 0x1003013c4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___dcrt_oob_activity_handler_block_invoke_2.469+0x494
+   0x1003013c8: ldr      x0, [x19, #0x28]
+   0x1003013cc: ldr      x2, [x19, #0x58]
+   0x1003013d0: mov      x1, #0
+
+====================================================================================================
+0x1003026d4  in ___collection_activity_handler_block_invoke_2.481 +0x8a4  (0x100301e30)
+   0x100302644: mov      x0, x23
+   0x100302648: mov      x2, x27
+   0x10030264c: bl       #0x100351700  ; objc_msgSend$processSUInfo:withError:  ; ___collection_activity_handler_block_invoke_2.481+0x81c
+   0x100302650: mov      x21, x0
+   0x100302654: ldr      x0, [sp, #0x50]
+   0x100302658: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___collection_activity_handler_block_invoke_2.481+0x828
+   0x10030265c: mov      x25, x0
+   0x100302660: mov      x0, x28
+   0x100302664: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_2.481+0x834
+   0x100302668: tbz      w21, #0, #0x100302948
+   0x10030266c: ldr      x0, [x19, #0x20]
+   0x100302670: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100302674: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x100302678: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x10030267c: mov      x1, #0
+   0x100302680: str      x2, [sp, #0x30]
+   0x100302684: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x854
+   0x100302688: ldr      x0, [x19, #0x30]
+   0x10030268c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100302690: add      x8, x8, #0xe70  ; c@"hc?"
+   0x100302694: ldr      x2, [x8]  ; -> cf@"x-iservice-token"
+   0x100302698: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___collection_activity_handler_block_invoke_2.481+0x868
+   0x10030269c: mov      x29, x29
+   0x1003026a0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___collection_activity_handler_block_invoke_2.481+0x870
+   0x1003026a4: mov      x28, x0
+   0x1003026a8: bl       #0x100002480  ; _isNSString+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x878
+   0x1003026ac: mov      x29, x29
+   0x1003026b0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___collection_activity_handler_block_invoke_2.481+0x880
+   0x1003026b4: mov      x21, x0
+   0x1003026b8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_2.481+0x888
+   0x1003026bc: cbz      x21, #0x1003026d8
+   0x1003026c0: ldr      x0, [x19, #0x20]
+   0x1003026c4: mov      x1, #0
+   0x1003026c8: ldr      x2, [sp, #0x30]
+   0x1003026cc: mov      x3, x28
+   0x1003026d0: mov      w4, #1
+>> 0x1003026d4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x8a4
+   0x1003026d8: ldr      x0, [x19, #0x20]
+   0x1003026dc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003026e0: add      x8, x8, #0x7c8  ; _kMACollectionLastPerformed+0x0
+
+====================================================================================================
+0x1003026f4  in ___collection_activity_handler_block_invoke_2.481 +0x8c4  (0x100301e30)
+   0x100302664: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_2.481+0x834
+   0x100302668: tbz      w21, #0, #0x100302948
+   0x10030266c: ldr      x0, [x19, #0x20]
+   0x100302670: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100302674: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x100302678: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x10030267c: mov      x1, #0
+   0x100302680: str      x2, [sp, #0x30]
+   0x100302684: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x854
+   0x100302688: ldr      x0, [x19, #0x30]
+   0x10030268c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100302690: add      x8, x8, #0xe70  ; c@"hc?"
+   0x100302694: ldr      x2, [x8]  ; -> cf@"x-iservice-token"
+   0x100302698: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; ___collection_activity_handler_block_invoke_2.481+0x868
+   0x10030269c: mov      x29, x29
+   0x1003026a0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___collection_activity_handler_block_invoke_2.481+0x870
+   0x1003026a4: mov      x28, x0
+   0x1003026a8: bl       #0x100002480  ; _isNSString+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x878
+   0x1003026ac: mov      x29, x29
+   0x1003026b0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___collection_activity_handler_block_invoke_2.481+0x880
+   0x1003026b4: mov      x21, x0
+   0x1003026b8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___collection_activity_handler_block_invoke_2.481+0x888
+   0x1003026bc: cbz      x21, #0x1003026d8
+   0x1003026c0: ldr      x0, [x19, #0x20]
+   0x1003026c4: mov      x1, #0
+   0x1003026c8: ldr      x2, [sp, #0x30]
+   0x1003026cc: mov      x3, x28
+   0x1003026d0: mov      w4, #1
+   0x1003026d4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x8a4
+   0x1003026d8: ldr      x0, [x19, #0x20]
+   0x1003026dc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003026e0: add      x8, x8, #0x7c8  ; _kMACollectionLastPerformed+0x0
+   0x1003026e4: ldr      x2, [x8]  ; -> cf@"CollectionLastPerformed"
+   0x1003026e8: mov      x1, #0
+   0x1003026ec: mov      x3, x22
+   0x1003026f0: mov      w4, #1
+>> 0x1003026f4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___collection_activity_handler_block_invoke_2.481+0x8c4
+   0x1003026f8: ldr      x0, [x19, #0x20]
+   0x1003026fc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100302700: add      x8, x8, #0x800  ; _kMACollectionRetryAttempt+0x0
+
+====================================================================================================
+0x1003032ec  in ___ucrt_oob_activity_handler_block_invoke_3 +0x6c4  (0x100302c28)
+   0x10030325c: mov      w1, #8
+   0x100303260: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x638
+   0x100303264: ldur     x0, [x29, #-0xa0]
+   0x100303268: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x640
+   0x10030326c: sub      x0, x29, #0x98
+   0x100303270: mov      w1, #8
+   0x100303274: bl       #0x10034e75c  ; __merge_dict_cb.cold.1+0x59c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x64c
+   0x100303278: ldur     x0, [x29, #-0x70]
+   0x10030327c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x654
+   0x100303280: ldur     x8, [x29, #-0x58]
+   0x100303284: adrp     x9, #0x1003fb000  ; page 0x1003fb000
+   0x100303288: ldr      x9, [x9, #0x4a8]  ; -> __mh_execute_header+0x1fc
+   0x10030328c: ldr      x9, [x9]
+   0x100303290: cmp      x9, x8
+   0x100303294: b.ne     #0x1003037dc
+   0x100303298: add      sp, sp, #0x210
+   0x10030329c: ldp      x29, x30, [sp, #0x50]
+   0x1003032a0: ldp      x20, x19, [sp, #0x40]
+   0x1003032a4: ldp      x22, x21, [sp, #0x30]
+   0x1003032a8: ldp      x24, x23, [sp, #0x20]
+   0x1003032ac: ldp      x26, x25, [sp, #0x10]
+   0x1003032b0: ldp      x28, x27, [sp], #0x60
+   0x1003032b4: retab    
+   0x1003032b8: adrp     x0, #0x1003f9000  ; page 0x1003f9000
+   0x1003032bc: add      x0, x0, #0xdd8  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x150
+   0x1003032c0: ldur     x9, [x29, #-0xc0]
+   0x1003032c4: ldr      x8, [x9, #0x28]
+   0x1003032c8: str      x0, [x9, #0x28]
+   0x1003032cc: mov      x0, x8
+   0x1003032d0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x6a8
+   0x1003032d4: ldr      x0, [x20, #0x20]
+   0x1003032d8: ldur     x8, [x29, #-0xc0]
+   0x1003032dc: ldr      x3, [x8, #0x28]
+   0x1003032e0: mov      x1, #0
+   0x1003032e4: mov      x2, x21
+   0x1003032e8: mov      w4, #1
+>> 0x1003032ec: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0x6c4
+   0x1003032f0: ldur     x8, [x29, #-0xc0]
+   0x1003032f4: ldr      x0, [x8, #0x28]
+   0x1003032f8: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___ucrt_oob_activity_handler_block_invoke_3+0x6d0
+
+====================================================================================================
+0x100303628  in ___ucrt_oob_activity_handler_block_invoke_3 +0xa00  (0x100302c28)
+   0x100303598: tbz      w8, #0, #0x100303754
+   0x10030359c: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0x974
+   0x1003035a0: mov      x29, x29
+   0x1003035a4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x97c
+   0x1003035a8: mov      x25, x0
+   0x1003035ac: mov      w1, #0
+   0x1003035b0: bl       #0x10034f10c  ; __merge_dict_cb.cold.1+0xf4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x988
+   0x1003035b4: cbz      w0, #0x1003035e0
+   0x1003035b8: strh     wzr, [sp, #0x80]
+   0x1003035bc: adrp     x0, #0x100000000  ; page 0x100000000
+   0x1003035c0: add      x0, x0, #0  ; __mh_execute_header+0x0
+   0x1003035c4: adrp     x3, #0x1003c7000  ; page 0x1003c7000
+   0x1003035c8: add      x3, x3, #0xc89  ; c@"Performing UCRT OOB."
+   0x1003035cc: add      x4, sp, #0x80
+   0x1003035d0: mov      x1, x25
+   0x1003035d4: mov      w2, #0
+   0x1003035d8: mov      w5, #2
+   0x1003035dc: bl       #0x10034e86c  ; __merge_dict_cb.cold.1+0x6ac  ; ___ucrt_oob_activity_handler_block_invoke_3+0x9b4
+   0x1003035e0: mov      x0, x25
+   0x1003035e4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x9bc
+   0x1003035e8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003035ec: add      x8, x8, #0xc78  ; _kMAUCRTOOBActivityID+0x0
+   0x1003035f0: ldr      x0, [x8]  ; -> cf@"com.apple.mobileactivationd.UCRT.OOB"
+   0x1003035f4: bl       #0x10034f5c0  ; objc_msgSend$UTF8String  ; ___ucrt_oob_activity_handler_block_invoke_3+0x9cc
+   0x1003035f8: bl       #0x10034f13c  ; __merge_dict_cb.cold.1+0xf7c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x9d0
+   0x1003035fc: ldr      x9, [sp, #0x150]
+   0x100303600: ldr      x8, [x9, #0x28]
+   0x100303604: str      x0, [x9, #0x28]
+   0x100303608: mov      x0, x8
+   0x10030360c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0x9e4
+   0x100303610: ldr      x0, [x20, #0x20]
+   0x100303614: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100303618: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x10030361c: mov      x1, #0
+   0x100303620: mov      x2, x23
+   0x100303624: mov      w4, #0
+>> 0x100303628: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0xa00
+   0x10030362c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100303630: add      x8, x8, #0x450  ; _kMAOptionsUseCommittedUIK+0x0
+   0x100303634: ldr      x8, [x8]  ; -> cf@"UseCommittedUIK"
+
+====================================================================================================
+0x1003037c4  in ___ucrt_oob_activity_handler_block_invoke_3 +0xb9c  (0x100302c28)
+   0x100303734: mov      x2, x25
+   0x100303738: mov      x3, x23
+   0x10030373c: bl       #0x1002f81d0  ; _performUCRTOOB+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb14
+   0x100303740: mov      x0, x25
+   0x100303744: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb1c
+   0x100303748: ldur     x0, [x27, #0x20]
+   0x10030374c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb24
+   0x100303750: b        #0x1003031c8
+   0x100303754: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb2c
+   0x100303758: mov      x29, x29
+   0x10030375c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb34
+   0x100303760: mov      x22, x0
+   0x100303764: mov      w1, #0
+   0x100303768: bl       #0x10034f10c  ; __merge_dict_cb.cold.1+0xf4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb40
+   0x10030376c: cbz      w0, #0x100303798
+   0x100303770: strh     wzr, [sp, #0x80]
+   0x100303774: adrp     x0, #0x100000000  ; page 0x100000000
+   0x100303778: add      x0, x0, #0  ; __mh_execute_header+0x0
+   0x10030377c: adrp     x3, #0x1003c7000  ; page 0x1003c7000
+   0x100303780: add      x3, x3, #0xc6d  ; c@"UCRT healing not supported."
+   0x100303784: add      x4, sp, #0x80
+   0x100303788: mov      x1, x22
+   0x10030378c: mov      w2, #0
+   0x100303790: mov      w5, #2
+   0x100303794: bl       #0x10034e86c  ; __merge_dict_cb.cold.1+0x6ac  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb6c
+   0x100303798: mov      x0, x22
+   0x10030379c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb74
+   0x1003037a0: ldr      x0, [x20, #0x20]
+   0x1003037a4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003037a8: add      x8, x8, #0x7e8  ; c@"(J?"
+   0x1003037ac: ldr      x2, [x8]  ; -> cf@"UCRTOOBForbidden"
+   0x1003037b0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003037b4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1003037b8: mov      w20, #1
+   0x1003037bc: mov      x1, #0
+   0x1003037c0: mov      w4, #1
+>> 0x1003037c4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_3+0xb9c
+   0x1003037c8: mov      x23, #0
+   0x1003037cc: mov      x24, #0
+   0x1003037d0: ldr      x8, [sp, #0x98]
+
+====================================================================================================
+0x100303e70  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0x460  (0x100303a10)
+   0x100303de0: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x3d0
+   0x100303de4: mov      x21, x0
+   0x100303de8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100303dec: add      x8, x8, #0x450  ; _kMAOptionsUseCommittedUIK+0x0
+   0x100303df0: ldr      x3, [x8]  ; -> cf@"UseCommittedUIK"
+   0x100303df4: mov      x0, x28
+   0x100303df8: mov      x2, x21
+   0x100303dfc: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x3ec
+   0x100303e00: mov      x0, x21
+   0x100303e04: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x3f4
+   0x100303e08: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100303e0c: add      x8, x8, #0x8f0  ; c@"HN?"
+   0x100303e10: ldr      x3, [x8]  ; -> cf@"ServerResponseDate"
+   0x100303e14: mov      x0, x28
+   0x100303e18: mov      x2, x26
+   0x100303e1c: bl       #0x100351ea0  ; objc_msgSend$setObject:forKeyedSubscript:  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x40c
+   0x100303e20: ldr      x0, [x19, #0x20]
+   0x100303e24: ldr      x1, [x19, #0x30]
+   0x100303e28: str      x20, [sp, #0x40]
+   0x100303e2c: add      x3, sp, #0x40
+   0x100303e30: mov      x2, x28
+   0x100303e34: bl       #0x1002d9d30  ; _storeUCRT+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x424
+   0x100303e38: mov      x21, x0
+   0x100303e3c: ldr      x0, [sp, #0x40]
+   0x100303e40: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x430
+   0x100303e44: mov      x23, x0
+   0x100303e48: mov      x0, x20
+   0x100303e4c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x43c
+   0x100303e50: tbz      w21, #0, #0x10030460c
+   0x100303e54: ldr      x0, [x19, #0x20]
+   0x100303e58: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100303e5c: add      x8, x8, #0x7e0  ; _kMAUCRTOOBLastPerformed+0x0
+   0x100303e60: ldr      x2, [x8]  ; -> cf@"UCRTOOBLastPerformed"
+   0x100303e64: mov      x1, #0
+   0x100303e68: mov      x3, x27
+   0x100303e6c: mov      w4, #1
+>> 0x100303e70: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x460
+   0x100303e74: ldr      x0, [x19, #0x20]
+   0x100303e78: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100303e7c: add      x8, x8, #0x938  ; c@"hO?"
+
+====================================================================================================
+0x10030401c  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0x60c  (0x100303a10)
+   0x100303f8c: mov      x2, x23
+   0x100303f90: bl       #0x100351240  ; objc_msgSend$localizedStringForStatusCode:  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x580
+   0x100303f94: mov      x29, x29
+   0x100303f98: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x588
+   0x100303f9c: mov      x27, x0
+   0x100303fa0: stp      x23, x0, [sp]
+   0x100303fa4: mov      x0, x25
+   0x100303fa8: mov      w1, #0x14c5
+   0x100303fac: mov      x2, x21
+   0x100303fb0: mov      x3, x24
+   0x100303fb4: mov      x4, x20
+   0x100303fb8: mov      x5, x26
+   0x100303fbc: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x5ac
+   0x100303fc0: mov      x29, x29
+   0x100303fc4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x5b4
+   0x100303fc8: mov      x23, x0
+   0x100303fcc: mov      x0, x27
+   0x100303fd0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x5c0
+   0x100303fd4: mov      x0, x20
+   0x100303fd8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x5c8
+   0x100303fdc: ldr      x8, [x19, #0x80]
+   0x100303fe0: cmp      x8, #0x1f4
+   0x100303fe4: b.eq     #0x100304370
+   0x100303fe8: cmp      x8, #0x193
+   0x100303fec: b.ne     #0x10030405c
+   0x100303ff0: ldrb     w8, [x19, #0x88]
+   0x100303ff4: tbnz     w8, #0, #0x1003043e8
+   0x100303ff8: ldrb     w8, [x19, #0x89]
+   0x100303ffc: cmp      w8, #1
+   0x100304000: b.ne     #0x1003043e8
+   0x100304004: ldr      x0, [x19, #0x20]
+   0x100304008: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x10030400c: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100304010: mov      x1, #0
+   0x100304014: mov      x2, x28
+   0x100304018: mov      w4, #1
+>> 0x10030401c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x60c
+   0x100304020: b        #0x10030405c
+   0x100304024: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100304028: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+
+====================================================================================================
+0x100304300  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0x8f0  (0x100303a10)
+   0x100304270: add      x3, x3, #0xce6
+   0x100304274: add      x4, sp, #0x30
+   0x100304278: mov      x1, x21
+   0x10030427c: mov      w2, #0
+   0x100304280: mov      w5, #8
+   0x100304284: bl       #0x10034e86c  ; __merge_dict_cb.cold.1+0x6ac  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x874
+   0x100304288: mov      x0, x21
+   0x10030428c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x87c
+   0x100304290: ldr      x21, [x19, #0x20]
+   0x100304294: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100304298: add      x8, x8, #0xc78  ; _kMAUCRTOOBActivityID+0x0
+   0x10030429c: ldr      x0, [x8]  ; -> cf@"com.apple.mobileactivationd.UCRT.OOB"
+   0x1003042a0: bl       #0x10034f5c0  ; objc_msgSend$UTF8String  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x890
+   0x1003042a4: mov      x1, x0
+   0x1003042a8: ldr      x8, [x19, #0x70]
+   0x1003042ac: ldr      x8, [x8, #8]  ; -> cf@"com.apple.mobileactivationd.DCRT.OOB"
+   0x1003042b0: ldr      w2, [x8, #0x18]  ; -> __mh_execute_header+0x24
+   0x1003042b4: adrp     x8, #0x100353000  ; page 0x100353000
+   0x1003042b8: add      x8, x8, #0x8f0  ; _XPC_AVERAGE_UCRT_REQUEST_BYTES+0x0
+   0x1003042bc: ldr      w4, [x8]  ; -> _copyRTCResetSerialQueue+0xc
+   0x1003042c0: adrp     x8, #0x100353000  ; page 0x100353000
+   0x1003042c4: add      x8, x8, #0x8f4  ; _XPC_AVERAGE_UCRT_RESPONSE_BYTES+0x0
+   0x1003042c8: ldr      w5, [x8]  ; -> c@"/System/Library/PrivateFrameworks/FindMyDevice.framework/Fin"
+   0x1003042cc: adrp     x6, #0x1003d0000  ; page 0x1003d0000
+   0x1003042d0: add      x6, x6, #0xa80  ; ___block_literal_global.501+0x0
+   0x1003042d4: mov      x0, x21
+   0x1003042d8: mov      w3, #1
+   0x1003042dc: bl       #0x1002d82d0  ; _scheduleXPCActivity+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x8cc
+   0x1003042e0: ldr      x0, [x19, #0x20]
+   0x1003042e4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003042e8: add      x8, x8, #0x8a0  ; _kMAUCRTIssuanceInFlight+0x0
+   0x1003042ec: ldr      x2, [x8]  ; -> cf@"UCRTIssuanceInFlight"
+   0x1003042f0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003042f4: ldr      x3, [x3, #0x190]  ; -> __mh_execute_header+0x199
+   0x1003042f8: mov      x1, #0
+   0x1003042fc: mov      w4, #0
+>> 0x100304300: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x8f0
+   0x100304304: ldr      x8, [x19, #0x78]
+   0x100304308: ldr      x8, [x8, #8]  ; -> cf@"InFieldCollectionInFlight"
+   0x10030430c: ldr      x0, [x8, #0x28]  ; -> __mh_execute_header+0x7c8
+
+====================================================================================================
+0x10030440c  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0x9fc  (0x100303a10)
+   0x10030437c: ldr      x0, [x19, #0x20]
+   0x100304380: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100304384: add      x8, x8, #0x938  ; c@"hO?"
+   0x100304388: ldr      x24, [x8]  ; -> cf@"UCRTOOBForbiddenCount"
+   0x10030438c: mov      x1, #0
+   0x100304390: mov      x2, x24
+   0x100304394: bl       #0x1000020e0  ; _data_ark_copy+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x984
+   0x100304398: mov      x29, x29
+   0x10030439c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x98c
+   0x1003043a0: mov      x25, x0
+   0x1003043a4: bl       #0x10000240c  ; _isNSNumber+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x994
+   0x1003043a8: mov      x29, x29
+   0x1003043ac: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x99c
+   0x1003043b0: mov      x20, x0
+   0x1003043b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x9a4
+   0x1003043b8: cbz      x20, #0x1003044f0
+   0x1003043bc: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x1003043c0: ldr      x20, [x8, #0x240]  ; -> __mh_execute_header+0x1af
+   0x1003043c4: mov      x0, x25
+   0x1003043c8: bl       #0x1003525c0  ; objc_msgSend$unsignedLongLongValue  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x9b8
+   0x1003043cc: add      x2, x0, #1
+   0x1003043d0: mov      x0, x20
+   0x1003043d4: bl       #0x100351500  ; objc_msgSend$numberWithUnsignedLongLong:  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x9c4
+   0x1003043d8: mov      x29, x29
+   0x1003043dc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x9cc
+   0x1003043e0: mov      x20, x0
+   0x1003043e4: b        #0x1003044f8
+   0x1003043e8: ldr      x0, [x19, #0x20]
+   0x1003043ec: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003043f0: add      x8, x8, #0x7e8  ; c@"(J?"
+   0x1003043f4: ldr      x2, [x8]  ; -> cf@"UCRTOOBForbidden"
+   0x1003043f8: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003043fc: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100304400: mov      w22, #1
+   0x100304404: mov      x1, #0
+   0x100304408: mov      w4, #1
+>> 0x10030440c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0x9fc
+   0x100304410: mov      x20, #0
+   0x100304414: b        #0x100304550
+   0x100304418: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+
+====================================================================================================
+0x100304518  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0xb08  (0x100303a10)
+   0x100304488: mov      x29, x29
+   0x10030448c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xa7c
+   0x100304490: mov      x23, x0
+   0x100304494: mov      x20, #0
+   0x100304498: mov      x28, #0
+   0x10030449c: mov      x26, #0
+   0x1003044a0: b        #0x100304070
+   0x1003044a4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003044a8: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x1003044ac: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x1003044b0: adrp     x0, #0x1003b9000  ; page 0x1003b9000
+   0x1003044b4: add      x0, x0, #0x3b8  ; c@"ucrt_oob_activity_handler_block_invoke_2"
+   0x1003044b8: adrp     x5, #0x1003ef000  ; page 0x1003ef000
+   0x1003044bc: add      x5, x5, #0xca8  ; cf@"Failed to convert date string."
+   0x1003044c0: mov      w1, #0x14fe
+   0x1003044c4: mov      x3, #-1
+   0x1003044c8: mov      x4, x20
+   0x1003044cc: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xabc
+   0x1003044d0: mov      x29, x29
+   0x1003044d4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xac4
+   0x1003044d8: mov      x23, x0
+   0x1003044dc: mov      x0, x20
+   0x1003044e0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xad0
+   0x1003044e4: mov      x20, #0
+   0x1003044e8: mov      x28, #0
+   0x1003044ec: b        #0x100304070
+   0x1003044f0: adrp     x20, #0x1003f9000  ; page 0x1003f9000
+   0x1003044f4: add      x20, x20, #0xdd8  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x150
+   0x1003044f8: mov      x0, x25
+   0x1003044fc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xaec
+   0x100304500: ldr      x0, [x19, #0x20]
+   0x100304504: mov      w22, #1
+   0x100304508: mov      x1, #0
+   0x10030450c: mov      x2, x24
+   0x100304510: mov      x3, x20
+   0x100304514: mov      w4, #1
+>> 0x100304518: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xb08
+   0x10030451c: mov      x0, x20
+   0x100304520: bl       #0x1003525c0  ; objc_msgSend$unsignedLongLongValue  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xb10
+   0x100304524: cmp      x0, #0xb
+
+====================================================================================================
+0x10030454c  in ___ucrt_oob_activity_handler_block_invoke_2.498 +0xb3c  (0x100303a10)
+   0x1003044bc: add      x5, x5, #0xca8
+   0x1003044c0: mov      w1, #0x14fe
+   0x1003044c4: mov      x3, #-1
+   0x1003044c8: mov      x4, x20
+   0x1003044cc: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xabc
+   0x1003044d0: mov      x29, x29
+   0x1003044d4: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xac4
+   0x1003044d8: mov      x23, x0
+   0x1003044dc: mov      x0, x20
+   0x1003044e0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xad0
+   0x1003044e4: mov      x20, #0
+   0x1003044e8: mov      x28, #0
+   0x1003044ec: b        #0x100304070
+   0x1003044f0: adrp     x20, #0x1003f9000  ; page 0x1003f9000
+   0x1003044f4: add      x20, x20, #0xdd8  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x150
+   0x1003044f8: mov      x0, x25
+   0x1003044fc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xaec
+   0x100304500: ldr      x0, [x19, #0x20]
+   0x100304504: mov      w22, #1
+   0x100304508: mov      x1, #0
+   0x10030450c: mov      x2, x24
+   0x100304510: mov      x3, x20
+   0x100304514: mov      w4, #1
+   0x100304518: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xb08
+   0x10030451c: mov      x0, x20
+   0x100304520: bl       #0x1003525c0  ; objc_msgSend$unsignedLongLongValue  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xb10
+   0x100304524: cmp      x0, #0xb
+   0x100304528: b.lo     #0x100304060
+   0x10030452c: ldr      x0, [x19, #0x20]
+   0x100304530: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100304534: add      x8, x8, #0x7e8  ; c@"(J?"
+   0x100304538: ldr      x2, [x8]  ; -> cf@"UCRTOOBForbidden"
+   0x10030453c: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100304540: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100304544: mov      x1, #0
+   0x100304548: mov      w4, #1
+>> 0x10030454c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___ucrt_oob_activity_handler_block_invoke_2.498+0xb3c
+   0x100304550: mov      x28, #0
+   0x100304554: mov      x24, #0
+   0x100304558: mov      x26, #0
+
+====================================================================================================
+0x100305c9c  in _perform_sydro_data_migration_tasks +0x1000  (0x100304c9c)
+   0x100305c0c: mov      x26, x25
+   0x100305c10: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x100305c14: ldr      x0, [x8, #0x138]  ; -> __mh_execute_header+0x18e
+   0x100305c18: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x100305c1c: add      x2, x2, #0x8c8  ; cf@"/private/var/mobile/Library/mad/data_ark.plist"
+   0x100305c20: bl       #0x100350500  ; objc_msgSend$dictionaryWithContentsOfFile:  ; _perform_sydro_data_migration_tasks+0xf84
+   0x100305c24: mov      x29, x29
+   0x100305c28: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0xf8c
+   0x100305c2c: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x100305c30: add      x2, x2, #0x8e8  ; cf@"-LastActivated"
+   0x100305c34: str      x0, [sp, #0xc0]
+   0x100305c38: bl       #0x1003515a0  ; objc_msgSend$objectForKeyedSubscript:  ; _perform_sydro_data_migration_tasks+0xf9c
+   0x100305c3c: mov      x29, x29
+   0x100305c40: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0xfa4
+   0x100305c44: mov      x22, x0
+   0x100305c48: bl       #0x100002480  ; _isNSString+0x0  ; _perform_sydro_data_migration_tasks+0xfac
+   0x100305c4c: mov      x29, x29
+   0x100305c50: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0xfb4
+   0x100305c54: cbz      x0, #0x100305ca0
+   0x100305c58: mov      x20, x0
+   0x100305c5c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100305c60: add      x8, x8, #0x670  ; _kMALastBuildActivatedKey+0x0
+   0x100305c64: ldr      x19, [x8]  ; -> cf@"LastActivated"
+   0x100305c68: ldr      x0, [sp, #0x148]
+   0x100305c6c: mov      x1, #0
+   0x100305c70: mov      x2, x19
+   0x100305c74: bl       #0x1002e20b8  ; _data_ark_exists+0x0  ; _perform_sydro_data_migration_tasks+0xfd8
+   0x100305c78: mov      x21, x0
+   0x100305c7c: mov      x0, x20
+   0x100305c80: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0xfe4
+   0x100305c84: tbnz     w21, #0, #0x100305ca0
+   0x100305c88: ldr      x0, [sp, #0x148]
+   0x100305c8c: mov      x1, #0
+   0x100305c90: mov      x2, x19
+   0x100305c94: mov      x3, x22
+   0x100305c98: mov      w4, #1
+>> 0x100305c9c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x1000
+   0x100305ca0: mov      x25, x22
+   0x100305ca4: ldr      x0, [x28, #0x220]
+   0x100305ca8: bl       #0x1003503e0  ; objc_msgSend$defaultManager  ; _perform_sydro_data_migration_tasks+0x100c
+
+====================================================================================================
+0x100306ac4  in _perform_sydro_data_migration_tasks +0x1e28  (0x100304c9c)
+   0x100306a34: mov      w1, #0x52d
+   0x100306a38: mov      x3, #-1
+   0x100306a3c: ldr      x20, [sp, #0x188]
+   0x100306a40: mov      x4, x20
+   0x100306a44: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; _perform_sydro_data_migration_tasks+0x1da8
+   0x100306a48: mov      x29, x29
+   0x100306a4c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x1db0
+   0x100306a50: mov      x25, x0
+   0x100306a54: mov      x0, x20
+   0x100306a58: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x1dbc
+   0x100306a5c: b        #0x100305088
+   0x100306a60: str      x25, [sp, #0x88]
+   0x100306a64: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100306a68: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x100306a6c: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x100306a70: adrp     x0, #0x1003b9000  ; page 0x1003b9000
+   0x100306a74: add      x0, x0, #0x4f2  ; c@"perform_sydro_data_migration_tasks"
+   0x100306a78: adrp     x5, #0x1003f0000  ; page 0x1003f0000
+   0x100306a7c: add      x5, x5, #0x968  ; cf@"Failed to store UIK."
+   0x100306a80: mov      w1, #0x4e5
+   0x100306a84: mov      x3, #-1
+   0x100306a88: mov      x4, x24
+   0x100306a8c: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; _perform_sydro_data_migration_tasks+0x1df0
+   0x100306a90: mov      x29, x29
+   0x100306a94: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x1df8
+   0x100306a98: mov      x25, x0
+   0x100306a9c: mov      x0, x24
+   0x100306aa0: b        #0x100306b94
+   0x100306aa4: mov      x22, #0
+   0x100306aa8: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100306aac: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100306ab0: ldr      x19, [sp, #0x148]
+   0x100306ab4: mov      x0, x19
+   0x100306ab8: mov      x1, #0
+   0x100306abc: mov      x2, x20
+   0x100306ac0: mov      w4, #1
+>> 0x100306ac4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x1e28
+   0x100306ac8: str      x22, [sp, #0xa8]
+   0x100306acc: b        #0x100305d9c
+   0x100306ad0: str      xzr, [sp, #0x90]
+
+====================================================================================================
+0x1003071e0  in _perform_sydro_data_migration_tasks +0x2544  (0x100304c9c)
+   0x100307150: ldr      x23, [sp, #0x70]
+   0x100307154: mov      x21, x20
+   0x100307158: mov      x20, x8
+   0x10030715c: ldr      x0, [sp, #0x188]
+   0x100307160: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x24c4
+   0x100307164: stp      x27, x20, [sp, #0x120]
+   0x100307168: str      x19, [sp, #0x158]
+   0x10030716c: cbz      x22, #0x1003071a0
+   0x100307170: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; _perform_sydro_data_migration_tasks+0x24d4
+   0x100307174: mov      x29, x29
+   0x100307178: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x24dc
+   0x10030717c: mov      x19, x0
+   0x100307180: mov      w1, #0x11
+   0x100307184: bl       #0x10034f10c  ; __merge_dict_cb.cold.1+0xf4c  ; _perform_sydro_data_migration_tasks+0x24e8
+   0x100307188: cbnz     w0, #0x100307628
+   0x10030718c: mov      x0, x19
+   0x100307190: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x24f4
+   0x100307194: mov      x0, x22
+   0x100307198: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x24fc
+   0x10030719c: b        #0x1003071b8
+   0x1003071a0: adrp     x0, #0x1003b9000  ; page 0x1003b9000
+   0x1003071a4: add      x0, x0, #0x4f2  ; c@"perform_sydro_data_migration_tasks"
+   0x1003071a8: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1003071ac: add      x2, x2, #0xbe8  ; cf@"Successfully migrated factory MFi certs/key."
+   0x1003071b0: mov      w1, #0
+   0x1003071b4: bl       #0x1002d7aec  ; _maLog+0x0  ; _perform_sydro_data_migration_tasks+0x2518
+   0x1003071b8: str      xzr, [sp, #0x188]
+   0x1003071bc: ldr      x19, [sp, #0x148]
+   0x1003071c0: mov      x22, x24
+   0x1003071c4: mov      x26, x21
+   0x1003071c8: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003071cc: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1003071d0: mov      x0, x19
+   0x1003071d4: mov      x1, #0
+   0x1003071d8: ldr      x2, [sp, #0x50]
+   0x1003071dc: mov      w4, #1
+>> 0x1003071e0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x2544
+   0x1003071e4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003071e8: add      x8, x8, #0x8d0  ; _kMAFactoryDCRTMigrationCompleted+0x0
+   0x1003071ec: ldr      x20, [x8]  ; -> cf@"FactoryDCRTMigrationCompleted"
+
+====================================================================================================
+0x1003073a0  in _perform_sydro_data_migration_tasks +0x2704  (0x100304c9c)
+   0x100307310: mov      w1, #0
+   0x100307314: bl       #0x1002d7aec  ; _maLog+0x0  ; _perform_sydro_data_migration_tasks+0x2678
+   0x100307318: ldr      x20, [sp, #0x88]
+   0x10030731c: b        #0x10030735c
+   0x100307320: ldr      x24, [sp, #0x188]
+   0x100307324: b        #0x10030735c
+   0x100307328: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; _perform_sydro_data_migration_tasks+0x268c
+   0x10030732c: mov      x29, x29
+   0x100307330: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x2694
+   0x100307334: mov      x23, x0
+   0x100307338: mov      w1, #0x11
+   0x10030733c: bl       #0x10034f10c  ; __merge_dict_cb.cold.1+0xf4c  ; _perform_sydro_data_migration_tasks+0x26a0
+   0x100307340: ldr      x20, [sp, #0x88]
+   0x100307344: cbnz     w0, #0x100307608
+   0x100307348: mov      x0, x23
+   0x10030734c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x26b0
+   0x100307350: mov      x0, x24
+   0x100307354: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x26b8
+   0x100307358: mov      x24, #0
+   0x10030735c: ldr      x0, [x28, #0x220]
+   0x100307360: bl       #0x1003503e0  ; objc_msgSend$defaultManager  ; _perform_sydro_data_migration_tasks+0x26c4
+   0x100307364: mov      x29, x29
+   0x100307368: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x26cc
+   0x10030736c: mov      x23, x0
+   0x100307370: mov      x2, x21
+   0x100307374: mov      x3, #0
+   0x100307378: bl       #0x100351880  ; objc_msgSend$removeItemAtPath:error:  ; _perform_sydro_data_migration_tasks+0x26dc
+   0x10030737c: mov      x0, x23
+   0x100307380: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x26e4
+   0x100307384: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100307388: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x10030738c: ldr      x21, [sp, #0x148]
+   0x100307390: mov      x0, x21
+   0x100307394: mov      x1, #0
+   0x100307398: mov      x2, x20
+   0x10030739c: mov      w4, #1
+>> 0x1003073a0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x2704
+   0x1003073a4: str      x24, [sp, #0x188]
+   0x1003073a8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003073ac: add      x8, x8, #0x8d8  ; _kMAFactorySDCRTMigrationCompleted+0x0
+
+====================================================================================================
+0x100307568  in _perform_sydro_data_migration_tasks +0x28cc  (0x100304c9c)
+   0x1003074d8: mov      w1, #0
+   0x1003074dc: bl       #0x1002d7aec  ; _maLog+0x0  ; _perform_sydro_data_migration_tasks+0x2840
+   0x1003074e0: ldr      x24, [sp, #0x80]
+   0x1003074e4: b        #0x100307524
+   0x1003074e8: ldr      x20, [sp, #0x188]
+   0x1003074ec: b        #0x100307524
+   0x1003074f0: bl       #0x1002d7818  ; _copyLoggingHandle+0x0  ; _perform_sydro_data_migration_tasks+0x2854
+   0x1003074f4: mov      x29, x29
+   0x1003074f8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x285c
+   0x1003074fc: mov      x23, x0
+   0x100307500: mov      w1, #0x11
+   0x100307504: bl       #0x10034f10c  ; __merge_dict_cb.cold.1+0xf4c  ; _perform_sydro_data_migration_tasks+0x2868
+   0x100307508: ldr      x24, [sp, #0x80]
+   0x10030750c: cbnz     w0, #0x100307618
+   0x100307510: mov      x0, x23
+   0x100307514: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x2878
+   0x100307518: mov      x0, x20
+   0x10030751c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x2880
+   0x100307520: mov      x20, #0
+   0x100307524: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x100307528: ldr      x0, [x8, #0x220]  ; -> c@"list"
+   0x10030752c: bl       #0x1003503e0  ; objc_msgSend$defaultManager  ; _perform_sydro_data_migration_tasks+0x2890
+   0x100307530: mov      x29, x29
+   0x100307534: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x2898
+   0x100307538: mov      x23, x0
+   0x10030753c: ldr      x2, [sp, #0x88]
+   0x100307540: mov      x3, #0
+   0x100307544: bl       #0x100351880  ; objc_msgSend$removeItemAtPath:error:  ; _perform_sydro_data_migration_tasks+0x28a8
+   0x100307548: mov      x0, x23
+   0x10030754c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _perform_sydro_data_migration_tasks+0x28b0
+   0x100307550: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x100307554: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100307558: ldr      x0, [sp, #0x148]
+   0x10030755c: mov      x1, #0
+   0x100307560: mov      x2, x24
+   0x100307564: mov      w4, #1
+>> 0x100307568: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x28cc
+   0x10030756c: str      x20, [sp, #0x188]
+   0x100307570: ldr      x0, [sp, #0x318]
+   0x100307574: ldr      x23, [sp, #0x70]
+
+====================================================================================================
+0x1003075f8  in _perform_sydro_data_migration_tasks +0x295c  (0x100304c9c)
+   0x100307568: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x28cc
+   0x10030756c: str      x20, [sp, #0x188]
+   0x100307570: ldr      x0, [sp, #0x318]
+   0x100307574: ldr      x23, [sp, #0x70]
+   0x100307578: cbnz     x0, #0x100307590
+   0x10030757c: ldr      x0, [sp, #0x148]
+   0x100307580: mov      x1, #0
+   0x100307584: bl       #0x1002db660  ; _copyUCRT+0x0  ; _perform_sydro_data_migration_tasks+0x28e8
+   0x100307588: str      x0, [sp, #0x318]
+   0x10030758c: cbz      x0, #0x100307600
+   0x100307590: adrp     x8, #0x1003d2000  ; page 0x1003d2000
+   0x100307594: add      x8, x8, #0xb0  ; _kMAOptionsBAAOIDDeviceOSInformation+0x0
+   0x100307598: ldr      x20, [x8]  ; -> cf@"1.2.840.113635.100.8.7"
+   0x10030759c: mov      x1, x20
+   0x1003075a0: mov      x2, #0
+   0x1003075a4: bl       #0x1002e6da0  ; _lockcrypto_query_certificate_properties+0x0  ; _perform_sydro_data_migration_tasks+0x2908
+   0x1003075a8: mov      x29, x29
+   0x1003075ac: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _perform_sydro_data_migration_tasks+0x2910
+   0x1003075b0: mov      x24, x0
+   0x1003075b4: cbnz     x0, #0x100304d68
+   0x1003075b8: adrp     x0, #0x1003b9000  ; page 0x1003b9000
+   0x1003075bc: add      x0, x0, #0x4f2  ; c@"perform_sydro_data_migration_tasks"
+   0x1003075c0: str      x20, [sp]
+   0x1003075c4: adrp     x2, #0x1003f0000  ; page 0x1003f0000
+   0x1003075c8: add      x2, x2, #0xc48  ; cf@"Existing UCRT does not contain the OID %@."
+   0x1003075cc: mov      w1, #0
+   0x1003075d0: bl       #0x1002d7aec  ; _maLog+0x0  ; _perform_sydro_data_migration_tasks+0x2934
+   0x1003075d4: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x1003075d8: add      x8, x8, #0x6d8  ; _kMAUCRTUpgradeRequired+0x0
+   0x1003075dc: ldr      x2, [x8]  ; -> cf@"UCRTUpgradeRequired"
+   0x1003075e0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x1003075e4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x1003075e8: mov      w20, #1
+   0x1003075ec: ldr      x0, [sp, #0x148]
+   0x1003075f0: mov      x1, #0
+   0x1003075f4: mov      w4, #1
+>> 0x1003075f8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _perform_sydro_data_migration_tasks+0x295c
+   0x1003075fc: b        #0x1003050dc
+   0x100307600: mov      x24, #0
+   0x100307604: b        #0x100304d68
+
+====================================================================================================
+0x1003107b8  in ___splunk_activity_handler_block_invoke_2.57 +0x3cc  (0x1003103ec)
+   0x100310728: cbz      x23, #0x100310794
+   0x10031072c: adrp     x25, #0x1003fb000  ; page 0x1003fb000
+   0x100310730: ldr      x23, [x25, #0x240]  ; -> __mh_execute_header+0x1af
+   0x100310734: mov      x0, x24
+   0x100310738: bl       #0x1003512c0  ; objc_msgSend$longLongValue  ; ___splunk_activity_handler_block_invoke_2.57+0x34c
+   0x10031073c: add      x2, x0, #1
+   0x100310740: mov      x0, x23
+   0x100310744: bl       #0x100351480  ; objc_msgSend$numberWithLongLong:  ; ___splunk_activity_handler_block_invoke_2.57+0x358
+   0x100310748: mov      x29, x29
+   0x10031074c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___splunk_activity_handler_block_invoke_2.57+0x360
+   0x100310750: mov      x23, x0
+   0x100310754: mov      x0, x24
+   0x100310758: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___splunk_activity_handler_block_invoke_2.57+0x36c
+   0x10031075c: mov      x0, x23
+   0x100310760: bl       #0x1003525c0  ; objc_msgSend$unsignedLongLongValue  ; ___splunk_activity_handler_block_invoke_2.57+0x374
+   0x100310764: cmp      x0, w20, uxtw
+   0x100310768: b.ls     #0x1003107a4
+   0x10031076c: ldr      x0, [x25, #0x240]  ; -> __mh_execute_header+0x1af
+   0x100310770: mov      x2, x20
+   0x100310774: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; ___splunk_activity_handler_block_invoke_2.57+0x388
+   0x100310778: mov      x29, x29
+   0x10031077c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___splunk_activity_handler_block_invoke_2.57+0x390
+   0x100310780: mov      x24, x23
+   0x100310784: mov      x23, x0
+   0x100310788: b        #0x10031079c
+   0x10031078c: mov      w20, #5
+   0x100310790: b        #0x1003107e0
+   0x100310794: adrp     x23, #0x1003f9000  ; page 0x1003f9000
+   0x100310798: add      x23, x23, #0xe50  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x1c8
+   0x10031079c: mov      x0, x24
+   0x1003107a0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___splunk_activity_handler_block_invoke_2.57+0x3b4
+   0x1003107a4: ldr      x0, [x19, #0x38]
+   0x1003107a8: mov      x1, #0
+   0x1003107ac: mov      x2, x22
+   0x1003107b0: mov      x3, x23
+   0x1003107b4: mov      w4, #1
+>> 0x1003107b8: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___splunk_activity_handler_block_invoke_2.57+0x3cc
+   0x1003107bc: mov      x0, x23
+   0x1003107c0: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___splunk_activity_handler_block_invoke_2.57+0x3d4
+   0x1003107c4: bl       #0x10034ed8c  ; __merge_dict_cb.cold.1+0xbcc  ; ___splunk_activity_handler_block_invoke_2.57+0x3d8
+
+====================================================================================================
+0x100311028  in ___rollSplunkLogUUID_block_invoke +0x60  (0x100310fc8)
+   0x100310f98: ldr      x0, [x8, #0xc68]
+   0x100310f9c: eor      x16, x30, x30, lsl #1
+   0x100310fa0: tbz      x16, #0x3e, #0x100310fa8
+   0x100310fa4: brk      #0xc471
+   0x100310fa8: b        #0x10034f03c
+   0x100310fac: pacibsp  
+   0x100310fb0: stp      x29, x30, [sp, #-0x10]!
+   0x100310fb4: mov      x29, sp
+   0x100310fb8: bl       #0x10034b830  ; _copySplunkUUIDQueue.cold.1+0x0  ; _copySplunkUUIDQueue+0x34
+   0x100310fbc: ldp      x29, x30, [sp], #0x10
+   0x100310fc0: autibsp  
+   0x100310fc4: b        #0x100310f94
+   0x100310fc8: pacibsp  
+   0x100310fcc: stp      x22, x21, [sp, #-0x30]!
+   0x100310fd0: stp      x20, x19, [sp, #0x10]
+   0x100310fd4: stp      x29, x30, [sp, #0x20]
+   0x100310fd8: add      x29, sp, #0x20
+   0x100310fdc: ldr      x19, [x0, #0x20]
+   0x100310fe0: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100310fe4: add      x8, x8, #0xd48  ; _kMASplunkUUIDString+0x0
+   0x100310fe8: ldr      x20, [x8]  ; -> cf@"uuidString"
+   0x100310fec: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x100310ff0: ldr      x0, [x8, #0x260]  ; -> c@"EXT"
+   0x100310ff4: bl       #0x10034f5e0  ; objc_msgSend$UUID  ; ___rollSplunkLogUUID_block_invoke+0x2c
+   0x100310ff8: mov      x29, x29
+   0x100310ffc: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___rollSplunkLogUUID_block_invoke+0x34
+   0x100311000: mov      x21, x0
+   0x100311004: bl       #0x10034f600  ; objc_msgSend$UUIDString  ; ___rollSplunkLogUUID_block_invoke+0x3c
+   0x100311008: mov      x29, x29
+   0x10031100c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___rollSplunkLogUUID_block_invoke+0x44
+   0x100311010: mov      x22, x0
+   0x100311014: mov      x0, x19
+   0x100311018: mov      x1, #0
+   0x10031101c: mov      x2, x20
+   0x100311020: mov      x3, x22
+   0x100311024: mov      w4, #1
+>> 0x100311028: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___rollSplunkLogUUID_block_invoke+0x60
+   0x10031102c: mov      x0, x22
+   0x100311030: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___rollSplunkLogUUID_block_invoke+0x68
+   0x100311034: mov      x0, x21
+
+====================================================================================================
+0x1003110d4  in ___copySplunkLogUUID_block_invoke +0x7c  (0x100311058)
+   0x100311044: autibsp  
+   0x100311048: eor      x16, x30, x30, lsl #1
+   0x10031104c: tbz      x16, #0x3e, #0x100311054
+   0x100311050: brk      #0xc471
+   0x100311054: b        #0x10034f00c
+   0x100311058: pacibsp  
+   0x10031105c: stp      x24, x23, [sp, #-0x40]!
+   0x100311060: stp      x22, x21, [sp, #0x10]
+   0x100311064: stp      x20, x19, [sp, #0x20]
+   0x100311068: stp      x29, x30, [sp, #0x30]
+   0x10031106c: add      x29, sp, #0x30
+   0x100311070: mov      x19, x0
+   0x100311074: ldr      x0, [x0, #0x20]
+   0x100311078: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10031107c: add      x8, x8, #0xd48  ; _kMASplunkUUIDString+0x0
+   0x100311080: ldr      x20, [x8]  ; -> cf@"uuidString"
+   0x100311084: mov      x1, #0
+   0x100311088: mov      x2, x20
+   0x10031108c: bl       #0x1002e20b8  ; _data_ark_exists+0x0  ; ___copySplunkLogUUID_block_invoke+0x34
+   0x100311090: tbnz     w0, #0, #0x1003110e8
+   0x100311094: ldr      x21, [x19, #0x20]
+   0x100311098: adrp     x8, #0x1003fb000  ; page 0x1003fb000
+   0x10031109c: ldr      x0, [x8, #0x260]  ; -> c@"EXT"
+   0x1003110a0: bl       #0x10034f5e0  ; objc_msgSend$UUID  ; ___copySplunkLogUUID_block_invoke+0x48
+   0x1003110a4: mov      x29, x29
+   0x1003110a8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___copySplunkLogUUID_block_invoke+0x50
+   0x1003110ac: mov      x22, x0
+   0x1003110b0: bl       #0x10034f600  ; objc_msgSend$UUIDString  ; ___copySplunkLogUUID_block_invoke+0x58
+   0x1003110b4: mov      x29, x29
+   0x1003110b8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___copySplunkLogUUID_block_invoke+0x60
+   0x1003110bc: mov      x23, x0
+   0x1003110c0: mov      x0, x21
+   0x1003110c4: mov      x1, #0
+   0x1003110c8: mov      x2, x20
+   0x1003110cc: mov      x3, x23
+   0x1003110d0: mov      w4, #1
+>> 0x1003110d4: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___copySplunkLogUUID_block_invoke+0x7c
+   0x1003110d8: mov      x0, x23
+   0x1003110dc: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___copySplunkLogUUID_block_invoke+0x84
+   0x1003110e0: mov      x0, x22
+
+====================================================================================================
+0x100316344  in _copyActiveEnrollments +0xa0  (0x1003162a4)
+   0x1003162b4: add      x29, sp, #0x20
+   0x1003162b8: mov      x19, x0
+   0x1003162bc: mov      x0, x1
+   0x1003162c0: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _copyActiveEnrollments+0x1c
+   0x1003162c4: mov      x20, x0
+   0x1003162c8: mov      x0, x19
+   0x1003162cc: bl       #0x10034f01c  ; __merge_dict_cb.cold.1+0xe5c  ; _copyActiveEnrollments+0x28
+   0x1003162d0: mov      x19, x0
+   0x1003162d4: adrp     x21, #0x1003f1000  ; page 0x1003f1000
+   0x1003162d8: add      x21, x21, #0xd68  ; cf@"MOBILE_ACTIVATION_CARRY"
+   0x1003162dc: mov      x2, x21
+   0x1003162e0: bl       #0x100350660  ; objc_msgSend$experimentIdentifiersWithNamespaceName:  ; _copyActiveEnrollments+0x3c
+   0x1003162e4: mov      x29, x29
+   0x1003162e8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _copyActiveEnrollments+0x44
+   0x1003162ec: mov      x22, x0
+   0x1003162f0: mov      x0, x19
+   0x1003162f4: mov      x2, x21
+   0x1003162f8: bl       #0x1003519a0  ; objc_msgSend$rolloutIdentifiersWithNamespaceName:  ; _copyActiveEnrollments+0x54
+   0x1003162fc: mov      x29, x29
+   0x100316300: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _copyActiveEnrollments+0x5c
+   0x100316304: mov      x21, x0
+   0x100316308: mov      x0, x19
+   0x10031630c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _copyActiveEnrollments+0x68
+   0x100316310: orr      x8, x22, x21
+   0x100316314: adrp     x9, #0x1003d1000  ; page 0x1003d1000
+   0x100316318: add      x9, x9, #0xe38  ; _kMASplunkStatsTrialActive+0x0
+   0x10031631c: ldr      x2, [x9]  ; -> cf@"trialActive"
+   0x100316320: adrp     x9, #0x1003fb000  ; page 0x1003fb000
+   0x100316324: ldr      x9, [x9, #0x190]  ; -> __mh_execute_header+0x199
+   0x100316328: adrp     x10, #0x1003fb000  ; page 0x1003fb000
+   0x10031632c: ldr      x10, [x10, #0x198]  ; -> __mh_execute_header+0x19a
+   0x100316330: cmp      x8, #0
+   0x100316334: csel     x3, x10, x9, ne
+   0x100316338: mov      x0, x20
+   0x10031633c: mov      x1, #0
+   0x100316340: mov      w4, #0
+>> 0x100316344: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _copyActiveEnrollments+0xa0
+   0x100316348: mov      x0, x20
+   0x10031634c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _copyActiveEnrollments+0xa8
+   0x100316350: mov      x0, x21
+
+====================================================================================================
+0x100329b44  in ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke +0xc8  (0x100329a7c)
+   0x100329ab4: ldr      x8, [x19, #0x40]
+   0x100329ab8: ldr      x9, [x8, #8]
+   0x100329abc: ldr      x8, [x9, #0x28]
+   0x100329ac0: str      x0, [x9, #0x28]
+   0x100329ac4: mov      x0, x8
+   0x100329ac8: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x4c
+   0x100329acc: ldr      x8, [x19, #0x40]
+   0x100329ad0: ldr      x8, [x8, #8]
+   0x100329ad4: ldr      x8, [x8, #0x28]
+   0x100329ad8: cbz      x8, #0x100329b88
+   0x100329adc: ldp      x0, x2, [x19, #0x20]
+   0x100329ae0: ldr      x8, [x19, #0x50]
+   0x100329ae4: ldr      x20, [x8, #8]
+   0x100329ae8: ldr      x8, [x20, #0x28]!
+   0x100329aec: str      x8, [sp, #8]
+   0x100329af0: add      x3, sp, #8
+   0x100329af4: bl       #0x100351700  ; objc_msgSend$processSUInfo:withError:  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x78
+   0x100329af8: mov      x21, x0
+   0x100329afc: ldr      x1, [sp, #8]
+   0x100329b00: mov      x0, x20
+   0x100329b04: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x88
+   0x100329b08: ldr      x0, [x19, #0x30]
+   0x100329b0c: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x90
+   0x100329b10: mov      x29, x29
+   0x100329b14: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x98
+   0x100329b18: mov      x20, x0
+   0x100329b1c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100329b20: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x100329b24: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x100329b28: tbz      w21, #0, #0x100329c04
+   0x100329b2c: ldr      x8, [x19, #0x40]
+   0x100329b30: ldr      x8, [x8, #8]  ; -> cf@"PCRTCollectionString"
+   0x100329b34: ldr      x3, [x8, #0x28]  ; -> __mh_execute_header+0x7c8
+   0x100329b38: mov      x0, x20
+   0x100329b3c: mov      x1, #0
+   0x100329b40: mov      w4, #1
+>> 0x100329b44: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xc8
+   0x100329b48: mov      x0, x20
+   0x100329b4c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xd0
+   0x100329b50: ldr      x0, [x19, #0x30]
+
+====================================================================================================
+0x100329b7c  in ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke +0x100  (0x100329a7c)
+   0x100329aec: str      x8, [sp, #8]
+   0x100329af0: add      x3, sp, #8
+   0x100329af4: bl       #0x100351700  ; objc_msgSend$processSUInfo:withError:  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x78
+   0x100329af8: mov      x21, x0
+   0x100329afc: ldr      x1, [sp, #8]
+   0x100329b00: mov      x0, x20
+   0x100329b04: bl       #0x10034f07c  ; __merge_dict_cb.cold.1+0xebc  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x88
+   0x100329b08: ldr      x0, [x19, #0x30]
+   0x100329b0c: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x90
+   0x100329b10: mov      x29, x29
+   0x100329b14: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x98
+   0x100329b18: mov      x20, x0
+   0x100329b1c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100329b20: add      x8, x8, #0x7b0  ; c@"HI?"
+   0x100329b24: ldr      x2, [x8]  ; -> cf@"PCRTToken"
+   0x100329b28: tbz      w21, #0, #0x100329c04
+   0x100329b2c: ldr      x8, [x19, #0x40]
+   0x100329b30: ldr      x8, [x8, #8]  ; -> cf@"PCRTCollectionString"
+   0x100329b34: ldr      x3, [x8, #0x28]  ; -> __mh_execute_header+0x7c8
+   0x100329b38: mov      x0, x20
+   0x100329b3c: mov      x1, #0
+   0x100329b40: mov      w4, #1
+   0x100329b44: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xc8
+   0x100329b48: mov      x0, x20
+   0x100329b4c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xd0
+   0x100329b50: ldr      x0, [x19, #0x30]
+   0x100329b54: bl       #0x1003501c0  ; objc_msgSend$dark  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xd8
+   0x100329b58: mov      x29, x29
+   0x100329b5c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0xe0
+   0x100329b60: mov      x20, x0
+   0x100329b64: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x100329b68: add      x8, x8, #0x7c8  ; _kMACollectionLastPerformed+0x0
+   0x100329b6c: ldr      x2, [x8]  ; -> cf@"CollectionLastPerformed"
+   0x100329b70: ldr      x3, [x19, #0x38]
+   0x100329b74: mov      x1, #0
+   0x100329b78: mov      w4, #1
+>> 0x100329b7c: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___58-[MobileActivationDaemon handleSessionResponse:withError:]_block_invoke+0x100
+   0x100329b80: mov      x0, x20
+   0x100329b84: b        #0x100329cac
+   0x100329b88: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+
+====================================================================================================
+0x10033ba08  in _main +0x7ec  (0x10033b21c)
+   0x10033b978: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _main+0x75c
+   0x10033b97c: mov      x0, x20
+   0x10033b980: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _main+0x764
+   0x10033b984: cbz      x21, #0x10033ba0c
+   0x10033b988: mov      x0, x27
+   0x10033b98c: mov      x2, x22
+   0x10033b990: bl       #0x100351580  ; objc_msgSend$objectForKey:  ; _main+0x774
+   0x10033b994: mov      x29, x29
+   0x10033b998: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _main+0x77c
+   0x10033b99c: mov      x20, x0
+   0x10033b9a0: bl       #0x10034fac0  ; objc_msgSend$boolValue  ; _main+0x784
+   0x10033b9a4: mov      x21, x0
+   0x10033b9a8: mov      x0, x20
+   0x10033b9ac: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _main+0x790
+   0x10033b9b0: cbz      w21, #0x10033ba0c
+   0x10033b9b4: adrp     x0, #0x1003c2000  ; page 0x1003c2000
+   0x10033b9b8: add      x0, x0, #0xf84  ; c@"perform_boot_initialization_tasks"
+   0x10033b9bc: adrp     x2, #0x1003f9000  ; page 0x1003f9000
+   0x10033b9c0: add      x2, x2, #0x8e8  ; cf@"OVERRIDE: Deleting existing UCRT (Healing)"
+   0x10033b9c4: mov      w1, #0
+   0x10033b9c8: bl       #0x1002d7aec  ; _maLog+0x0  ; _main+0x7ac
+   0x10033b9cc: mov      x0, x24
+   0x10033b9d0: mov      x1, #0
+   0x10033b9d4: bl       #0x1002d9bb8  ; _deleteUCRT+0x0  ; _main+0x7b8
+   0x10033b9d8: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10033b9dc: add      x8, x8, #0x7e8  ; c@"(J?"
+   0x10033b9e0: ldr      x2, [x8]  ; -> cf@"UCRTOOBForbidden"
+   0x10033b9e4: mov      x0, x24
+   0x10033b9e8: mov      x1, #0
+   0x10033b9ec: bl       #0x1002e1d78  ; _data_ark_remove+0x0  ; _main+0x7d0
+   0x10033b9f0: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x10033b9f4: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x10033b9f8: mov      x0, x24
+   0x10033b9fc: mov      x1, #0
+   0x10033ba00: mov      x2, x22
+   0x10033ba04: mov      w4, #1
+>> 0x10033ba08: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _main+0x7ec
+   0x10033ba0c: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10033ba10: add      x8, x8, #0x768  ; c@"(H?"
+   0x10033ba14: ldr      x25, [x8]  ; -> cf@"DeleteExistingDCRT"
+
+====================================================================================================
+0x10033c278  in _main +0x105c  (0x10033b21c)
+   0x10033c1e8: mov      x25, x0
+   0x10033c1ec: mov      x0, x20
+   0x10033c1f0: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _main+0xfd4
+   0x10033c1f4: tbnz     w22, #0, #0x10033c254
+   0x10033c1f8: cbz      x25, #0x10033c254
+   0x10033c1fc: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10033c200: add      x8, x8, #0x120  ; _MobileActivationErrorDomain+0x0
+   0x10033c204: ldr      x2, [x8]  ; -> cf@"com.apple.MobileActivation.ErrorDomain"
+   0x10033c208: adrp     x0, #0x1003c2000  ; page 0x1003c2000
+   0x10033c20c: add      x0, x0, #0xf84  ; c@"perform_boot_initialization_tasks"
+   0x10033c210: adrp     x5, #0x1003ec000  ; page 0x1003ec000
+   0x10033c214: add      x5, x5, #0x988  ; cf@"Failed to query legacy UIK support."
+   0x10033c218: mov      w1, #0xbb
+   0x10033c21c: mov      x3, #-1
+   0x10033c220: mov      x4, x25
+   0x10033c224: bl       #0x100321bf8  ; _createMobileActivationError+0x0  ; _main+0x1008
+   0x10033c228: mov      x29, x29
+   0x10033c22c: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _main+0x1010
+   0x10033c230: mov      x22, x0
+   0x10033c234: mov      x20, x25
+   0x10033c238: mov      x0, x20
+   0x10033c23c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; _main+0x1020
+   0x10033c240: mov      x0, x22
+   0x10033c244: bl       #0x10034f02c  ; __merge_dict_cb.cold.1+0xe6c  ; _main+0x1028
+   0x10033c248: mov      w26, #0
+   0x10033c24c: mov      x25, x22
+   0x10033c250: b        #0x10033c3a8
+   0x10033c254: cbz      w22, #0x10033c27c
+   0x10033c258: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10033c25c: add      x8, x8, #0x6f0  ; c@"HF?"
+   0x10033c260: ldr      x2, [x8]  ; -> cf@"UIKUpgradeRequired"
+   0x10033c264: adrp     x3, #0x1003fb000  ; page 0x1003fb000
+   0x10033c268: ldr      x3, [x3, #0x198]  ; -> __mh_execute_header+0x19a
+   0x10033c26c: mov      x0, x24
+   0x10033c270: mov      x1, #0
+   0x10033c274: mov      w4, #1
+>> 0x10033c278: bl       #0x1002e1788  ; _data_ark_set+0x0  ; _main+0x105c
+   0x10033c27c: bl       #0x100002ff4  ; _copyRTCResetSerialQueue+0x0  ; _main+0x1060
+   0x10033c280: mov      x29, x29
+   0x10033c284: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; _main+0x1068
+
+====================================================================================================
+0x10033c9d0  in ___perform_boot_initialization_tasks_block_invoke +0x18c  (0x10033c844)
+   0x10033c940: mov      x26, x0
+   0x10033c944: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x100
+   0x10033c948: cbnz     x26, #0x10033c95c
+   0x10033c94c: mov      x0, x24
+   0x10033c950: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x10c
+   0x10033c954: adrp     x24, #0x1003f9000  ; page 0x1003f9000
+   0x10033c958: add      x24, x24, #0xfd0  ; __OBJC_PROTOCOL_REFERENCE_$_MobileActivationProtocol+0x348
+   0x10033c95c: adrp     x26, #0x1003fb000  ; page 0x1003fb000
+   0x10033c960: cbnz     w23, #0x10033c98c
+   0x10033c964: fcmp     d8, #0.0
+   0x10033c968: b.ls     #0x10033c98c
+   0x10033c96c: mov      x0, x21
+   0x10033c970: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___perform_boot_initialization_tasks_block_invoke+0x12c
+   0x10033c974: fcmp     d0, #0.0
+   0x10033c978: b.le     #0x10033c9bc
+   0x10033c97c: mov      x0, x21
+   0x10033c980: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___perform_boot_initialization_tasks_block_invoke+0x13c
+   0x10033c984: fcmp     d0, d8
+   0x10033c988: b.le     #0x10033c9bc
+   0x10033c98c: ldr      x23, [x26, #0x240]  ; -> __mh_execute_header+0x1af
+   0x10033c990: mov      x0, x24
+   0x10033c994: bl       #0x100352580  ; objc_msgSend$unsignedIntValue  ; ___perform_boot_initialization_tasks_block_invoke+0x150
+   0x10033c998: add      w2, w0, #1
+   0x10033c99c: mov      x0, x23
+   0x10033c9a0: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; ___perform_boot_initialization_tasks_block_invoke+0x15c
+   0x10033c9a4: mov      x29, x29
+   0x10033c9a8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___perform_boot_initialization_tasks_block_invoke+0x164
+   0x10033c9ac: mov      x23, x0
+   0x10033c9b0: mov      x0, x24
+   0x10033c9b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x170
+   0x10033c9b8: mov      x24, x23
+   0x10033c9bc: ldr      x0, [x20, #0x20]
+   0x10033c9c0: mov      x1, #0
+   0x10033c9c4: mov      x2, x25
+   0x10033c9c8: mov      x3, x24
+   0x10033c9cc: mov      w4, #1
+>> 0x10033c9d0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x18c
+   0x10033c9d4: ldr      x23, [x20, #0x20]
+   0x10033c9d8: ldr      x0, [x26, #0x240]  ; -> __mh_execute_header+0x1af
+   0x10033c9dc: mov      v0.16b, v8.16b
+
+====================================================================================================
+0x10033ca04  in ___perform_boot_initialization_tasks_block_invoke +0x1c0  (0x10033c844)
+   0x10033c974: fcmp     d0, #0.0
+   0x10033c978: b.le     #0x10033c9bc
+   0x10033c97c: mov      x0, x21
+   0x10033c980: bl       #0x1003505a0  ; objc_msgSend$doubleValue  ; ___perform_boot_initialization_tasks_block_invoke+0x13c
+   0x10033c984: fcmp     d0, d8
+   0x10033c988: b.le     #0x10033c9bc
+   0x10033c98c: ldr      x23, [x26, #0x240]
+   0x10033c990: mov      x0, x24
+   0x10033c994: bl       #0x100352580  ; objc_msgSend$unsignedIntValue  ; ___perform_boot_initialization_tasks_block_invoke+0x150
+   0x10033c998: add      w2, w0, #1
+   0x10033c99c: mov      x0, x23
+   0x10033c9a0: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; ___perform_boot_initialization_tasks_block_invoke+0x15c
+   0x10033c9a4: mov      x29, x29
+   0x10033c9a8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___perform_boot_initialization_tasks_block_invoke+0x164
+   0x10033c9ac: mov      x23, x0
+   0x10033c9b0: mov      x0, x24
+   0x10033c9b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x170
+   0x10033c9b8: mov      x24, x23
+   0x10033c9bc: ldr      x0, [x20, #0x20]
+   0x10033c9c0: mov      x1, #0
+   0x10033c9c4: mov      x2, x25
+   0x10033c9c8: mov      x3, x24
+   0x10033c9cc: mov      w4, #1
+   0x10033c9d0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x18c
+   0x10033c9d4: ldr      x23, [x20, #0x20]
+   0x10033c9d8: ldr      x0, [x26, #0x240]
+   0x10033c9dc: mov      v0.16b, v8.16b
+   0x10033c9e0: bl       #0x100351400  ; objc_msgSend$numberWithDouble:  ; ___perform_boot_initialization_tasks_block_invoke+0x19c
+   0x10033c9e4: mov      x29, x29
+   0x10033c9e8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___perform_boot_initialization_tasks_block_invoke+0x1a4
+   0x10033c9ec: mov      x25, x0
+   0x10033c9f0: mov      x0, x23
+   0x10033c9f4: mov      x1, #0
+   0x10033c9f8: mov      x2, x22
+   0x10033c9fc: mov      x3, x25
+   0x10033ca00: mov      w4, #1
+>> 0x10033ca04: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x1c0
+   0x10033ca08: mov      x0, x25
+   0x10033ca0c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x1c8
+   0x10033ca10: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+
+====================================================================================================
+0x10033ca28  in ___perform_boot_initialization_tasks_block_invoke +0x1e4  (0x10033c844)
+   0x10033c998: add      w2, w0, #1
+   0x10033c99c: mov      x0, x23
+   0x10033c9a0: bl       #0x1003514c0  ; objc_msgSend$numberWithUnsignedInt:  ; ___perform_boot_initialization_tasks_block_invoke+0x15c
+   0x10033c9a4: mov      x29, x29
+   0x10033c9a8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___perform_boot_initialization_tasks_block_invoke+0x164
+   0x10033c9ac: mov      x23, x0
+   0x10033c9b0: mov      x0, x24
+   0x10033c9b4: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x170
+   0x10033c9b8: mov      x24, x23
+   0x10033c9bc: ldr      x0, [x20, #0x20]
+   0x10033c9c0: mov      x1, #0
+   0x10033c9c4: mov      x2, x25
+   0x10033c9c8: mov      x3, x24
+   0x10033c9cc: mov      w4, #1
+   0x10033c9d0: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x18c
+   0x10033c9d4: ldr      x23, [x20, #0x20]
+   0x10033c9d8: ldr      x0, [x26, #0x240]
+   0x10033c9dc: mov      v0.16b, v8.16b
+   0x10033c9e0: bl       #0x100351400  ; objc_msgSend$numberWithDouble:  ; ___perform_boot_initialization_tasks_block_invoke+0x19c
+   0x10033c9e4: mov      x29, x29
+   0x10033c9e8: bl       #0x10034f04c  ; __merge_dict_cb.cold.1+0xe8c  ; ___perform_boot_initialization_tasks_block_invoke+0x1a4
+   0x10033c9ec: mov      x25, x0
+   0x10033c9f0: mov      x0, x23
+   0x10033c9f4: mov      x1, #0
+   0x10033c9f8: mov      x2, x22
+   0x10033c9fc: mov      x3, x25
+   0x10033ca00: mov      w4, #1
+   0x10033ca04: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x1c0
+   0x10033ca08: mov      x0, x25
+   0x10033ca0c: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x1c8
+   0x10033ca10: adrp     x8, #0x1003d1000  ; page 0x1003d1000
+   0x10033ca14: add      x8, x8, #0x900  ; _kMABootSessionUUID+0x0
+   0x10033ca18: ldr      x2, [x8]  ; -> cf@"BootSessionUUID"
+   0x10033ca1c: ldp      x0, x3, [x20, #0x20]
+   0x10033ca20: mov      x1, #0
+   0x10033ca24: mov      w4, #1
+>> 0x10033ca28: bl       #0x1002e1788  ; _data_ark_set+0x0  ; ___perform_boot_initialization_tasks_block_invoke+0x1e4
+   0x10033ca2c: mov      x0, x24
+   0x10033ca30: bl       #0x10034f00c  ; __merge_dict_cb.cold.1+0xe4c  ; ___perform_boot_initialization_tasks_block_invoke+0x1ec
+   0x10033ca34: mov      x0, x21
+

@@ -1,0 +1,181 @@
+0x01000e03f0  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x01000e03f4  mov      x25, x0
+0x01000e03f8  cmp      x22, x0
+0x01000e03fc  b.eq     #0x1000e0428
+0x01000e0400  cbz      x22, #0x1000e0438
+0x01000e0404  mov      x0, x22
+0x01000e0408  mov      x2, x25
+0x01000e040c  bl       #0x1001baae0  ; -> [sel isEqual:]
+0x01000e0410  mov      x27, x0
+0x01000e0414  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0418  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e041c  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0420  tbz      w27, #0, #0x1000e043c
+0x01000e0424  b        #0x1000e044c
+0x01000e0428  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e042c  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0430  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0434  b        #0x1000e044c
+0x01000e0438  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e043c  mov      x0, x28
+0x01000e0440  mov      x2, x25
+0x01000e0444  bl       #0x1001bf660  ; -> [sel setDeviceIRKData:]
+0x01000e0448  orr      w26, w26, #4
+0x01000e044c  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000e0450  ldur     w8, [x29, #-0x54]
+0x01000e0454  cbz      w8, #0x1000e04b8
+0x01000e0458  adrp     x9, #0x100287000
+0x01000e045c  ldr      w9, [x9, #0x628]
+0x01000e0460  cmp      w9, #0x3c
+0x01000e0464  b.gt     #0x1000e04b8
+0x01000e0468  cmn      w9, #1
+0x01000e046c  b.eq     #0x1000e04a4
+0x01000e0470  str      x8, [sp, #0x18]
+0x01000e0474  ldr      x8, [sp, #0x50]
+0x01000e0478  stp      x20, x8, [sp, #8]
+0x01000e047c  str      x19, [sp]
+0x01000e0480  adrp     x0, #0x100287000
+0x01000e0484  add      x0, x0, #0x628
+0x01000e0488  adrp     x1, #0x10020a000
+0x01000e048c  add      x1, x1, #0x838  ; str '-[RPPeopleDaemon _updateIdentityType:idsDeviceID:appleID:contactID:sendersKnownAlias:msg:source:]'
+0x01000e0490  adrp     x3, #0x10020a000
+0x01000e0494  add      x3, x3, #0x8d0
+0x01000e0498  mov      w2, #0x3c
+0x01000e049c  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000e04a0  b        #0x1000e04b8
+0x01000e04a4  adrp     x0, #0x100287000
+0x01000e04a8  add      x0, x0, #0x628
+0x01000e04ac  mov      w1, #0x3c
+0x01000e04b0  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000e04b4  cbnz     w0, #0x1000e0b18
+0x01000e04b8  stur     wzr, [x29, #-0x54]
+0x01000e04bc  adrp     x1, #0x100260000
+0x01000e04c0  add      x1, x1, #0xba0  ; CFSTR '_edPK'
+0x01000e04c4  sub      x3, x29, #0x54
+0x01000e04c8  mov      x0, x23
+0x01000e04cc  mov      w2, #0x20
+0x01000e04d0  bl       #0x1001ad1fc  ; -> _CFDictionaryGetCFDataOfLength
+0x01000e04d4  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000e04d8  mov      x21, x0
+0x01000e04dc  cbz      x0, #0x1000e0550
+0x01000e04e0  mov      x0, x28
+0x01000e04e4  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x01000e04e8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000e04ec  bl       #0x1001ae9fc  ; -> _objc_retain
+0x01000e04f0  mov      x22, x0
+0x01000e04f4  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x01000e04f8  mov      x25, x0
+0x01000e04fc  cmp      x22, x0
+0x01000e0500  b.eq     #0x1000e052c
+0x01000e0504  cbz      x22, #0x1000e053c
+0x01000e0508  mov      x0, x22
+0x01000e050c  mov      x2, x25
+0x01000e0510  bl       #0x1001baae0  ; -> [sel isEqual:]
+0x01000e0514  mov      x27, x0
+0x01000e0518  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e051c  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0520  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0524  tbz      w27, #0, #0x1000e0540
+0x01000e0528  b        #0x1000e0550
+0x01000e052c  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0530  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0534  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0538  b        #0x1000e0550
+0x01000e053c  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0540  mov      x0, x28
+0x01000e0544  mov      x2, x25
+0x01000e0548  bl       #0x1001bf860  ; -> [sel setEdPKData:]
+0x01000e054c  orr      w26, w26, #8
+0x01000e0550  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000e0554  ldur     w8, [x29, #-0x54]
+0x01000e0558  cbz      w8, #0x1000e05bc
+0x01000e055c  adrp     x9, #0x100287000
+0x01000e0560  ldr      w9, [x9, #0x628]
+0x01000e0564  cmp      w9, #0x3c
+0x01000e0568  b.gt     #0x1000e05bc
+0x01000e056c  cmn      w9, #1
+0x01000e0570  b.eq     #0x1000e05a8
+0x01000e0574  str      x8, [sp, #0x18]
+0x01000e0578  ldr      x8, [sp, #0x50]
+0x01000e057c  stp      x20, x8, [sp, #8]
+0x01000e0580  str      x19, [sp]
+0x01000e0584  adrp     x0, #0x100287000
+0x01000e0588  add      x0, x0, #0x628
+0x01000e058c  adrp     x1, #0x10020a000
+0x01000e0590  add      x1, x1, #0x838  ; str '-[RPPeopleDaemon _updateIdentityType:idsDeviceID:appleID:contactID:sendersKnownAlias:msg:source:]'
+0x01000e0594  adrp     x3, #0x10020a000
+0x01000e0598  add      x3, x3, #0x910
+0x01000e059c  mov      w2, #0x3c
+0x01000e05a0  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000e05a4  b        #0x1000e05bc
+0x01000e05a8  adrp     x0, #0x100287000
+0x01000e05ac  add      x0, x0, #0x628
+0x01000e05b0  mov      w1, #0x3c
+0x01000e05b4  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000e05b8  cbnz     w0, #0x1000e0b20
+0x01000e05bc  stur     wzr, [x29, #-0x54]
+0x01000e05c0  adrp     x1, #0x100260000
+0x01000e05c4  add      x1, x1, #0xc00  ; CFSTR '_ff'
+0x01000e05c8  sub      x2, x29, #0x54
+0x01000e05cc  mov      x0, x23
+0x01000e05d0  bl       #0x1001ad8bc  ; -> _NSDictionaryGetNSNumber
+0x01000e05d4  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000e05d8  mov      x21, x0
+0x01000e05dc  cbz      x0, #0x1000e066c
+0x01000e05e0  adrp     x8, #0x100266000
+0x01000e05e4  ldr      x22, [x8, #0x20]
+0x01000e05e8  mov      x0, x28
+0x01000e05ec  bl       #0x1001b8c80  ; -> [sel featureFlags]
+0x01000e05f0  mov      x2, x0
+0x01000e05f4  mov      x0, x22
+0x01000e05f8  bl       #0x1001bbd80  ; -> [sel numberWithUnsignedLongLong:]
+0x01000e05fc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000e0600  bl       #0x1001ae9fc  ; -> _objc_retain
+0x01000e0604  mov      x22, x0
+0x01000e0608  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x01000e060c  mov      x25, x0
+0x01000e0610  cmp      x22, x0
+0x01000e0614  b.eq     #0x1000e0640
+0x01000e0618  cbz      x22, #0x1000e0650
+0x01000e061c  mov      x0, x22
+0x01000e0620  mov      x2, x25
+0x01000e0624  bl       #0x1001baae0  ; -> [sel isEqual:]
+0x01000e0628  mov      x27, x0
+0x01000e062c  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0630  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0634  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0638  tbz      w27, #0, #0x1000e0654
+0x01000e063c  b        #0x1000e066c
+0x01000e0640  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0644  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e0648  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x01000e064c  b        #0x1000e066c
+0x01000e0650  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000e0654  mov      x0, x25
+0x01000e0658  bl       #0x1001c31a0  ; -> [sel unsignedIntegerValue]
+0x01000e065c  mov      x2, x0
+0x01000e0660  mov      x0, x28
+0x01000e0664  bl       #0x1001bfaa0  ; -> [sel setFeatureFlags:]
+0x01000e0668  orr      w26, w26, #0x400
+0x01000e066c  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x01000e0670  ldur     w8, [x29, #-0x54]
+0x01000e0674  cbz      w8, #0x1000e06d8
+0x01000e0678  adrp     x9, #0x100287000
+0x01000e067c  ldr      w9, [x9, #0x628]
+0x01000e0680  cmp      w9, #0x3c
+0x01000e0684  b.gt     #0x1000e06d8
+0x01000e0688  cmn      w9, #1
+0x01000e068c  b.eq     #0x1000e06c4
+0x01000e0690  str      x8, [sp, #0x18]
+0x01000e0694  ldr      x8, [sp, #0x50]
+0x01000e0698  stp      x20, x8, [sp, #8]
+0x01000e069c  str      x19, [sp]
+0x01000e06a0  adrp     x0, #0x100287000
+0x01000e06a4  add      x0, x0, #0x628
+0x01000e06a8  adrp     x1, #0x10020a000
+0x01000e06ac  add      x1, x1, #0x838  ; str '-[RPPeopleDaemon _updateIdentityType:idsDeviceID:appleID:contactID:sendersKnownAlias:msg:source:]'
+0x01000e06b0  adrp     x3, #0x10020a000
+0x01000e06b4  add      x3, x3, #0x94b
+0x01000e06b8  mov      w2, #0x3c
+0x01000e06bc  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000e06c0  b        #0x1000e06d8

@@ -1,0 +1,48 @@
+0x010019e650  pacibsp  
+0x010019e654  sub      sp, sp, #0x20
+0x010019e658  stp      x29, x30, [sp, #0x10]
+0x010019e65c  add      x29, sp, #0x10
+0x010019e660  bl       #0x1001b70fc  ; -> _objc_opt_class
+0x010019e664  bl       #0x10001998c
+0x010019e668  adrp     x1, #0x1001f7000
+0x010019e66c  add      x1, x1, #0x499  ; str '-[QRServiceDiscoveryEndpointInfo initFromNetworkRepresentation:agentUUID:]'
+0x010019e670  adrp     x3, #0x1001f6000
+0x010019e674  add      x3, x3, #0xed1  ; str 'Decoded %@, expected a dictionary'
+0x010019e678  mov      w2, #0x5a
+0x010019e67c  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x010019e680  ldp      x29, x30, [sp, #0x10]
+0x010019e684  add      sp, sp, #0x20
+0x010019e688  retab    
+0x010019e68c  pacibsp  
+0x010019e690  sub      sp, sp, #0x20
+0x010019e694  stp      x29, x30, [sp, #0x10]
+0x010019e698  add      x29, sp, #0x10
+0x010019e69c  bl       #0x10001998c
+0x010019e6a0  adrp     x1, #0x1001f7000
+0x010019e6a4  add      x1, x1, #0x499  ; str '-[QRServiceDiscoveryEndpointInfo initFromNetworkRepresentation:agentUUID:]'
+0x010019e6a8  adrp     x3, #0x1001f6000
+0x010019e6ac  add      x3, x3, #0xebc  ; str 'Unable to decode: %@'
+0x010019e6b0  mov      w2, #0x5a
+0x010019e6b4  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x010019e6b8  ldp      x29, x30, [sp, #0x10]
+0x010019e6bc  add      sp, sp, #0x20
+0x010019e6c0  retab    
+0x010019e6c4  adrp     x0, #0x100292000
+0x010019e6c8  add      x0, x0, #0x470
+0x010019e6cc  adrp     x1, #0x1001f7000
+0x010019e6d0  add      x1, x1, #0x499  ; str '-[QRServiceDiscoveryEndpointInfo initFromNetworkRepresentation:agentUUID:]'
+0x010019e6d4  adrp     x3, #0x1001f7000
+0x010019e6d8  add      x3, x3, #0x4e4  ; str 'No network representation to decode'
+0x010019e6dc  b        #0x100002ee8
+0x010019e6e0  pacibsp  
+0x010019e6e4  sub      sp, sp, #0x20
+0x010019e6e8  stp      x29, x30, [sp, #0x10]
+0x010019e6ec  add      x29, sp, #0x10
+0x010019e6f0  bl       #0x10001998c
+0x010019e6f4  adrp     x1, #0x1001f7000
+0x010019e6f8  add      x1, x1, #0x52a  ; str '-[QRServiceDiscoveryEndpointInfo networkRepresentation]'
+0x010019e6fc  adrp     x3, #0x1001f6000
+0x010019e700  add      x3, x3, #0xf61  ; str 'Unable to encode: %@'
+0x010019e704  mov      w2, #0x5a
+0x010019e708  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x010019e70c  ldp      x29, x30, [sp, #0x10]

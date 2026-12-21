@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Xe0n0\Downloads\Compressed\skip reaserch\lab\tools\fastdis.py", line 73, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\Xe0n0\Downloads\Compressed\skip reaserch\lab\tools\fastdis.py", line 47, in main
+    count = int(sys.argv[3]) if len(sys.argv) > 3 else 400
+            ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '0x180'

@@ -1,0 +1,326 @@
+0x0100198de8  pacibsp  
+0x0100198dec  sub      sp, sp, #0x60
+0x0100198df0  stp      x22, x21, [sp, #0x30]
+0x0100198df4  stp      x20, x19, [sp, #0x40]
+0x0100198df8  stp      x29, x30, [sp, #0x50]
+0x0100198dfc  add      x29, sp, #0x50
+0x0100198e00  mov      x20, x0
+0x0100198e04  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x0100198e08  mov      x19, x0
+0x0100198e0c  cbz      x0, #0x100198e58
+0x0100198e10  bl       #0x10001c7ec
+0x0100198e14  adrp     x9, #0x1001ce000
+0x0100198e18  ldr      d0, [x9, #0x9b0]
+0x0100198e1c  str      d0, [sp, #8]
+0x0100198e20  add      x8, x8, #0x10
+0x0100198e24  adrp     x16, #0x1000a1000
+0x0100198e28  add      x16, x16, #0x37c
+0x0100198e2c  pacia    x16, x8
+0x0100198e30  adrp     x8, #0x100250000
+0x0100198e34  add      x8, x8, #0xc90
+0x0100198e38  stp      x16, x8, [sp, #0x10]
+0x0100198e3c  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100198e40  stp      x0, x20, [sp, #0x20]
+0x0100198e44  mov      x1, sp
+0x0100198e48  mov      x0, x21
+0x0100198e4c  bl       #0x1001adcec  ; -> _dispatch_async
+0x0100198e50  ldr      x8, [sp, #0x20]
+0x0100198e54  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100198e58  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100198e5c  ldp      x29, x30, [sp, #0x50]
+0x0100198e60  ldp      x20, x19, [sp, #0x40]
+0x0100198e64  ldp      x22, x21, [sp, #0x30]
+0x0100198e68  add      sp, sp, #0x60
+0x0100198e6c  retab    
+0x0100198e70  adrp     x0, #0x100286000
+0x0100198e74  add      x0, x0, #0x880
+0x0100198e78  adrp     x1, #0x1001f3000
+0x0100198e7c  add      x1, x1, #0x8f8  ; str '-[RPIdentityDaemon _activate]'
+0x0100198e80  adrp     x3, #0x1001d6000
+0x0100198e84  add      x3, x3, #0x89d
+0x0100198e88  b        #0x100002eb0
+0x0100198e8c  adrp     x0, #0x100286000
+0x0100198e90  add      x0, x0, #0x880
+0x0100198e94  adrp     x1, #0x1001f3000
+0x0100198e98  add      x1, x1, #0x916  ; str '-[RPIdentityDaemon _invalidate]'
+0x0100198e9c  adrp     x3, #0x1001dd000
+0x0100198ea0  add      x3, x3, #0x2a6
+0x0100198ea4  b        #0x100002eb0
+0x0100198ea8  adrp     x0, #0x100286000
+0x0100198eac  add      x0, x0, #0x880
+0x0100198eb0  adrp     x1, #0x1001f3000
+0x0100198eb4  add      x1, x1, #0x936  ; str '-[RPIdentityDaemon _invalidated]'
+0x0100198eb8  adrp     x3, #0x1001d6000
+0x0100198ebc  add      x3, x3, #0x8ee
+0x0100198ec0  b        #0x100002eb0
+0x0100198ec4  adrp     x0, #0x100286000
+0x0100198ec8  add      x0, x0, #0x880
+0x0100198ecc  adrp     x1, #0x1001f3000
+0x0100198ed0  add      x1, x1, #0x957  ; str '-[RPIdentityDaemon daemonInfoChanged:]'
+0x0100198ed4  adrp     x3, #0x1001f3000
+0x0100198ed8  add      x3, x3, #0x97e
+0x0100198edc  b        #0x100002eb0
+0x0100198ee0  adrp     x0, #0x100286000
+0x0100198ee4  add      x0, x0, #0x880
+0x0100198ee8  adrp     x1, #0x1001f3000
+0x0100198eec  add      x1, x1, #0x957  ; str '-[RPIdentityDaemon daemonInfoChanged:]'
+0x0100198ef0  adrp     x3, #0x1001f3000
+0x0100198ef4  add      x3, x3, #0x9c3
+0x0100198ef8  b        #0x100002eb0
+0x0100198efc  pacibsp  
+0x0100198f00  sub      sp, sp, #0x20
+0x0100198f04  stp      x29, x30, [sp, #0x10]
+0x0100198f08  add      x29, sp, #0x10
+0x0100198f0c  bl       #0x100002f80
+0x0100198f10  adrp     x1, #0x1001f3000
+0x0100198f14  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198f18  adrp     x3, #0x1001f3000
+0x0100198f1c  add      x3, x3, #0xb42
+0x0100198f20  mov      w2, #0x1e
+0x0100198f24  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100198f28  ldp      x29, x30, [sp, #0x10]
+0x0100198f2c  add      sp, sp, #0x20
+0x0100198f30  retab    
+0x0100198f34  adrp     x0, #0x100286000
+0x0100198f38  add      x0, x0, #0x880
+0x0100198f3c  adrp     x1, #0x1001f3000
+0x0100198f40  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198f44  adrp     x3, #0x1001f3000
+0x0100198f48  add      x3, x3, #0xaf9
+0x0100198f4c  b        #0x100002eb0
+0x0100198f50  adrp     x0, #0x100286000
+0x0100198f54  add      x0, x0, #0x880
+0x0100198f58  adrp     x1, #0x1001f3000
+0x0100198f5c  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198f60  adrp     x3, #0x1001f3000
+0x0100198f64  add      x3, x3, #0xac5
+0x0100198f68  b        #0x100002eb0
+0x0100198f6c  adrp     x0, #0x100286000
+0x0100198f70  add      x0, x0, #0x880
+0x0100198f74  adrp     x1, #0x1001f3000
+0x0100198f78  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198f7c  adrp     x3, #0x1001f3000
+0x0100198f80  add      x3, x3, #0xa5b
+0x0100198f84  b        #0x100002eb0
+0x0100198f88  adrp     x0, #0x100286000
+0x0100198f8c  add      x0, x0, #0x880
+0x0100198f90  adrp     x1, #0x1001f3000
+0x0100198f94  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198f98  adrp     x3, #0x1001f3000
+0x0100198f9c  add      x3, x3, #0xa7a
+0x0100198fa0  b        #0x100002eb0
+0x0100198fa4  adrp     x0, #0x100286000
+0x0100198fa8  add      x0, x0, #0x880
+0x0100198fac  adrp     x1, #0x1001f3000
+0x0100198fb0  add      x1, x1, #0x9f4  ; str '-[RPIdentityDaemon diagnosticCommand:params:]'
+0x0100198fb4  adrp     x3, #0x1001f3000
+0x0100198fb8  add      x3, x3, #0xa22
+0x0100198fbc  b        #0x100002eb0
+0x0100198fc0  pacibsp  
+0x0100198fc4  sub      sp, sp, #0x20
+0x0100198fc8  stp      x29, x30, [sp, #0x10]
+0x0100198fcc  add      x29, sp, #0x10
+0x0100198fd0  bl       #0x100002ec0
+0x0100198fd4  csel     x8, x8, x9, ne
+0x0100198fd8  bl       #0x100002824
+0x0100198fdc  adrp     x3, #0x1001f3000
+0x0100198fe0  add      x3, x3, #0xbb5
+0x0100198fe4  mov      w2, #0x28
+0x0100198fe8  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100198fec  ldp      x29, x30, [sp, #0x10]
+0x0100198ff0  add      sp, sp, #0x20
+0x0100198ff4  retab    
+0x0100198ff8  pacibsp  
+0x0100198ffc  sub      sp, sp, #0x20
+0x0100199000  stp      x29, x30, [sp, #0x10]
+0x0100199004  add      x29, sp, #0x10
+0x0100199008  bl       #0x100002ec0
+0x010019900c  csel     x8, x8, x9, ne
+0x0100199010  bl       #0x100002824
+0x0100199014  adrp     x3, #0x1001f3000
+0x0100199018  add      x3, x3, #0xbcf
+0x010019901c  mov      w2, #0x28
+0x0100199020  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100199024  ldp      x29, x30, [sp, #0x10]
+0x0100199028  add      sp, sp, #0x20
+0x010019902c  retab    
+0x0100199030  pacibsp  
+0x0100199034  sub      sp, sp, #0x20
+0x0100199038  stp      x29, x30, [sp, #0x10]
+0x010019903c  add      x29, sp, #0x10
+0x0100199040  bl       #0x100002ec0
+0x0100199044  csel     x8, x8, x9, ne
+0x0100199048  bl       #0x100002824
+0x010019904c  adrp     x3, #0x1001f3000
+0x0100199050  add      x3, x3, #0xbe9
+0x0100199054  mov      w2, #0x28
+0x0100199058  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x010019905c  ldp      x29, x30, [sp, #0x10]
+0x0100199060  add      sp, sp, #0x20
+0x0100199064  retab    
+0x0100199068  pacibsp  
+0x010019906c  sub      sp, sp, #0x20
+0x0100199070  stp      x29, x30, [sp, #0x10]
+0x0100199074  add      x29, sp, #0x10
+0x0100199078  bl       #0x100002ec0
+0x010019907c  csel     x8, x8, x9, ne
+0x0100199080  bl       #0x100002824
+0x0100199084  adrp     x3, #0x1001f3000
+0x0100199088  add      x3, x3, #0xc02
+0x010019908c  mov      w2, #0x28
+0x0100199090  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100199094  ldp      x29, x30, [sp, #0x10]
+0x0100199098  add      sp, sp, #0x20
+0x010019909c  retab    
+0x01001990a0  pacibsp  
+0x01001990a4  sub      sp, sp, #0x20
+0x01001990a8  stp      x29, x30, [sp, #0x10]
+0x01001990ac  add      x29, sp, #0x10
+0x01001990b0  bl       #0x100002ec0
+0x01001990b4  csel     x8, x8, x9, ne
+0x01001990b8  bl       #0x100002824
+0x01001990bc  adrp     x3, #0x1001f3000
+0x01001990c0  add      x3, x3, #0xc1c
+0x01001990c4  mov      w2, #0x28
+0x01001990c8  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01001990cc  ldp      x29, x30, [sp, #0x10]
+0x01001990d0  add      sp, sp, #0x20
+0x01001990d4  retab    
+0x01001990d8  pacibsp  
+0x01001990dc  sub      sp, sp, #0x20
+0x01001990e0  stp      x29, x30, [sp, #0x10]
+0x01001990e4  add      x29, sp, #0x10
+0x01001990e8  bl       #0x100002ec0
+0x01001990ec  csel     x8, x8, x9, ne
+0x01001990f0  bl       #0x100002824
+0x01001990f4  adrp     x3, #0x1001f3000
+0x01001990f8  add      x3, x3, #0xc3a
+0x01001990fc  mov      w2, #0x28
+0x0100199100  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100199104  ldp      x29, x30, [sp, #0x10]
+0x0100199108  add      sp, sp, #0x20
+0x010019910c  retab    
+0x0100199110  pacibsp  
+0x0100199114  sub      sp, sp, #0x20
+0x0100199118  stp      x29, x30, [sp, #0x10]
+0x010019911c  add      x29, sp, #0x10
+0x0100199120  bl       #0x100002f80
+0x0100199124  adrp     x1, #0x1001f3000
+0x0100199128  add      x1, x1, #0xc67  ; str '-[RPIdentityDaemon regenerateSelfIdentity:]'
+0x010019912c  adrp     x3, #0x1001f3000
+0x0100199130  add      x3, x3, #0xc93
+0x0100199134  mov      w2, #0x1e
+0x0100199138  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x010019913c  ldp      x29, x30, [sp, #0x10]
+0x0100199140  add      sp, sp, #0x20
+0x0100199144  retab    
+0x0100199148  pacibsp  
+0x010019914c  sub      sp, sp, #0x20
+0x0100199150  stp      x29, x30, [sp, #0x10]
+0x0100199154  add      x29, sp, #0x10
+0x0100199158  bl       #0x100002f80
+0x010019915c  adrp     x1, #0x1001f3000
+0x0100199160  add      x1, x1, #0xce8  ; str '-[RPIdentityDaemon resolvableAccessoriesUpdated:]'
+0x0100199164  adrp     x3, #0x1001f3000
+0x0100199168  add      x3, x3, #0xd1a
+0x010019916c  mov      w2, #0x1e
+0x0100199170  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100199174  ldp      x29, x30, [sp, #0x10]
+0x0100199178  add      sp, sp, #0x20
+0x010019917c  retab    
+0x0100199180  pacibsp  
+0x0100199184  sub      sp, sp, #0x20
+0x0100199188  stp      x29, x30, [sp, #0x10]
+0x010019918c  add      x29, sp, #0x10
+0x0100199190  bl       #0x100002f80
+0x0100199194  adrp     x1, #0x1001f3000
+0x0100199198  add      x1, x1, #0xce8  ; str '-[RPIdentityDaemon resolvableAccessoriesUpdated:]'
+0x010019919c  adrp     x3, #0x1001f3000
+0x01001991a0  add      x3, x3, #0xd39
+0x01001991a4  mov      w2, #0x1e
+0x01001991a8  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01001991ac  ldp      x29, x30, [sp, #0x10]
+0x01001991b0  add      sp, sp, #0x20
+0x01001991b4  retab    
+0x01001991b8  pacibsp  
+0x01001991bc  sub      sp, sp, #0x20
+0x01001991c0  stp      x29, x30, [sp, #0x10]
+0x01001991c4  add      x29, sp, #0x10
+0x01001991c8  bl       #0x1001b75e0  ; -> [sel count]
+0x01001991cc  bl       #0x100002f80
+0x01001991d0  adrp     x1, #0x1001f3000
+0x01001991d4  add      x1, x1, #0xce8  ; str '-[RPIdentityDaemon resolvableAccessoriesUpdated:]'
+0x01001991d8  adrp     x3, #0x1001f3000
+0x01001991dc  add      x3, x3, #0xd5e
+0x01001991e0  mov      w2, #0x1e
+0x01001991e4  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01001991e8  ldp      x29, x30, [sp, #0x10]
+0x01001991ec  add      sp, sp, #0x20
+0x01001991f0  retab    
+0x01001991f4  pacibsp  
+0x01001991f8  mov      x2, x30
+0x01001991fc  bl       #0x100004aac
+0x0100199200  mov      x30, x2
+0x0100199204  autibsp  
+0x0100199208  adrp     x3, #0x1001f3000
+0x010019920c  add      x3, x3, #0xdc3
+0x0100199210  b        #0x100002eb0
+0x0100199214  pacibsp  
+0x0100199218  sub      sp, sp, #0x30
+0x010019921c  stp      x20, x19, [sp, #0x10]
+0x0100199220  stp      x29, x30, [sp, #0x20]
+0x0100199224  add      x29, sp, #0x20
+0x0100199228  bl       #0x100005018
+0x010019922c  bl       #0x1001ad3dc  ; -> _CUDescriptionWithLevel
+0x0100199230  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100199234  mov      x20, x0
+0x0100199238  ldr      w8, [x19]
+0x010019923c  stp      x0, x8, [sp]
+0x0100199240  bl       #0x100004aac
+0x0100199244  adrp     x3, #0x1001f3000
+0x0100199248  add      x3, x3, #0xdf0
+0x010019924c  mov      w2, #0xa
+0x0100199250  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100199254  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100199258  ldp      x29, x30, [sp, #0x20]
+0x010019925c  ldp      x20, x19, [sp, #0x10]
+0x0100199260  add      sp, sp, #0x30
+0x0100199264  retab    
+0x0100199268  pacibsp  
+0x010019926c  sub      sp, sp, #0x30
+0x0100199270  stp      x20, x19, [sp, #0x10]
+0x0100199274  stp      x29, x30, [sp, #0x20]
+0x0100199278  add      x29, sp, #0x20
+0x010019927c  bl       #0x100005018
+0x0100199280  bl       #0x1001ad3dc  ; -> _CUDescriptionWithLevel
+0x0100199284  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100199288  mov      x20, x0
+0x010019928c  ldr      w8, [x19]
+0x0100199290  stp      x0, x8, [sp]
+0x0100199294  bl       #0x100004aac
+0x0100199298  adrp     x3, #0x1001f3000
+0x010019929c  add      x3, x3, #0xe1e
+0x01001992a0  mov      w2, #0x14
+0x01001992a4  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01001992a8  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x01001992ac  ldp      x29, x30, [sp, #0x20]
+0x01001992b0  ldp      x20, x19, [sp, #0x10]
+0x01001992b4  add      sp, sp, #0x30
+0x01001992b8  retab    
+0x01001992bc  pacibsp  
+0x01001992c0  sub      sp, sp, #0x30
+0x01001992c4  stp      x20, x19, [sp, #0x10]
+0x01001992c8  stp      x29, x30, [sp, #0x20]
+0x01001992cc  add      x29, sp, #0x20
+0x01001992d0  bl       #0x100005018
+0x01001992d4  bl       #0x1001ad3dc  ; -> _CUDescriptionWithLevel
+0x01001992d8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01001992dc  bl       #0x100019a04
+0x01001992e0  adrp     x3, #0x1001f3000
+0x01001992e4  add      x3, x3, #0xe4e
+0x01001992e8  mov      w2, #0x14
+0x01001992ec  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01001992f0  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x01001992f4  ldp      x29, x30, [sp, #0x20]
+0x01001992f8  ldp      x20, x19, [sp, #0x10]
+0x01001992fc  add      sp, sp, #0x30

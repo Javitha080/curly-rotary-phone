@@ -1,0 +1,19 @@
+0x1002e56f8  0x1003d1830  HostProcessName
+0x1002e5748  0x1003d1640  Error
+0x1002e5760  0x1003d1120  com.apple.MobileActivation.ErrorDomain
+0x1002e5900  0x1003d1550  Command
+0x1002e5944  0x1003d1428  Options
+0x1002e598c  0x1003d1438  FactoryActivation
+0x1002e5aec  0x1003d1558  CreateActivationInfoRequest
+0x1002e5b04  0x1003d1570  CreateTunnel1ActivationInfoRequest
+0x1002e5bc0  0x1003d1648  Value
+0x1002e5d10  0x1003d1568  HandleActivationInfoWithSessionRequest
+0x1002e5d94  0x1003d1618  ActivationRecord
+0x1002e5e64  0x1003d1560  HandleActivationInfoRequest
+0x1002e5f90  0x1003d1580  DeactivateRequest
+0x1002e6098  0x1003d1578  CreateTunnel1SessionInfoRequest
+0x1002e617c  0x1003d1430  ActivationResponseHeaders
+0x1002e61c4  0x1003d1b58  ARS
+0x1002e6300  0x1003d1588  GetActivationStateRequest
+
+[*] unique cfstrings: 17

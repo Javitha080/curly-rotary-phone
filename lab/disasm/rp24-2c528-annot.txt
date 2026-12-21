@@ -1,0 +1,55 @@
+0x010002c528  add      x1, x1, #0x140
+0x010002c52c  mov      x3, #0
+0x010002c530  bl       #0x1001ad26c  ; -> _CFDictionaryGetTypedValue
+0x010002c534  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c538  mov      x24, x0
+0x010002c53c  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x010002c540  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x010002c544  cbz      x24, #0x10002c7b0
+0x010002c548  ldr      x0, [x23, #0x3c8]
+0x010002c54c  bl       #0x1001b67a0  ; -> [sel bluetoothAddressData]
+0x010002c550  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c554  mov      x22, x0
+0x010002c558  mov      x0, x19
+0x010002c55c  mov      x2, x22
+0x010002c560  mov      w3, #2
+0x010002c564  mov      x4, #0
+0x010002c568  bl       #0x1001b64c0  ; -> [sel authTagForData:type:error:]
+0x010002c56c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c570  mov      x25, x0
+0x010002c574  adrp     x8, #0x100285000
+0x010002c578  ldr      w8, [x8, #0x7a8]
+0x010002c57c  cmp      w8, #0x1e
+0x010002c580  b.gt     #0x10002c5a0
+0x010002c584  cmn      w8, #1
+0x010002c588  b.ne     #0x10002c718
+0x010002c58c  adrp     x0, #0x100285000
+0x010002c590  add      x0, x0, #0x7a8
+0x010002c594  mov      w1, #0x1e
+0x010002c598  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x010002c59c  cbnz     w0, #0x10002c718
+0x010002c5a0  str      x22, [sp, #0x38]
+0x010002c5a4  mov      x0, x25
+0x010002c5a8  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x010002c5ac  mov      x21, x25
+0x010002c5b0  bl       #0x1001b6a60  ; -> [sel bytes]
+0x010002c5b4  mov      x22, x0
+0x010002c5b8  mov      x0, x24
+0x010002c5bc  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x010002c5c0  bl       #0x1001b6a60  ; -> [sel bytes]
+0x010002c5c4  mov      x25, x0
+0x010002c5c8  mov      x0, x24
+0x010002c5cc  bl       #0x1001baf80  ; -> [sel length]
+0x010002c5d0  mov      x2, x0
+0x010002c5d4  mov      x0, x22
+0x010002c5d8  mov      x1, x25
+0x010002c5dc  bl       #0x1001adedc  ; -> _memcmp
+0x010002c5e0  cbz      w0, #0x10002c800
+0x010002c5e4  ldr      x0, [x23, #0x3d0]
+0x010002c5e8  bl       #0x1001b5d60  ; -> [sel advertisingAddressDataNonConnectable]
+0x010002c5ec  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010002c5f0  mov      x25, x0
+0x010002c5f4  cbz      x0, #0x10002c6f4
+0x010002c5f8  mov      x0, x20
+0x010002c5fc  bl       #0x1001b8200  ; -> [sel deviceIRKData]
+0x010002c600  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue

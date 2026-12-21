@@ -1,0 +1,199 @@
+0x0100160c00  orr      x8, x10, x8, lsl #4
+0x0100160c04  add      x10, x9, x8
+0x0100160c08  ldp      x21, x22, [x10]
+0x0100160c0c  adrp     x8, #0x100283000
+0x0100160c10  add      x0, x8, #0x988
+0x0100160c14  bl       #0x1001ae8ec  ; -> _objc_opt_self
+0x0100160c18  mov      x20, x0
+0x0100160c1c  mov      x0, x22
+0x0100160c20  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160c24  sub      x8, x29, #0x10
+0x0100160c28  stur     x21, [x8, #-0x100]
+0x0100160c2c  mov      x0, x21
+0x0100160c30  mov      x1, x22
+0x0100160c34  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x0100160c38  mov      x24, x0
+0x0100160c3c  mov      x0, x20
+0x0100160c40  mov      x2, x24
+0x0100160c44  bl       #0x1001b6580  ; [sel baseClientName:]
+0x0100160c48  mov      x29, x29
+0x0100160c4c  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100160c50  mov      x21, x0
+0x0100160c54  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100160c58  cbnz     x21, #0x100160c78
+0x0100160c5c  mov      x0, #0
+0x0100160c60  bl       #0x1001ac7ac  ; -> _$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x0100160c64  mov      x24, x1
+0x0100160c68  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x0100160c6c  mov      x21, x0
+0x0100160c70  mov      x0, x24
+0x0100160c74  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100160c78  sub      x8, x23, #1
+0x0100160c7c  and      x23, x8, x23
+0x0100160c80  bl       #0x10001e75c  ; -> _CFArrayGetValueAtIndex
+0x0100160c84  ldp      x24, x25, [x0]
+0x0100160c88  mov      x0, x25
+0x0100160c8c  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160c90  mov      x0, x24
+0x0100160c94  mov      x1, x25
+0x0100160c98  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x0100160c9c  mov      x24, x0
+0x0100160ca0  mov      x0, x25
+0x0100160ca4  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100160ca8  stur     xzr, [x29, #-0xd8]
+0x0100160cac  sub      x4, x29, #0xd8
+0x0100160cb0  mov      x0, x20
+0x0100160cb4  mov      x2, x21
+0x0100160cb8  mov      x3, x24
+0x0100160cbc  bl       #0x1001c3160  ; [sel unregisterClient:forService:error:]
+0x0100160cc0  mov      x25, x0
+0x0100160cc4  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100160cc8  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100160ccc  ldur     x20, [x29, #-0xd8]
+0x0100160cd0  cbz      w25, #0x100160e8c
+0x0100160cd4  sub      x8, x29, #0x30
+0x0100160cd8  stur     x27, [x8, #-0x100]
+0x0100160cdc  sub      x1, x29, #0xd8
+0x0100160ce0  ldur     x21, [x29, #-0xf8]
+0x0100160ce4  mov      x0, x21
+0x0100160ce8  mov      w2, #0x21
+0x0100160cec  mov      x3, #0
+0x0100160cf0  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x0100160cf4  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100160cf8  sub      x8, x29, #0x10
+0x0100160cfc  ldur     x24, [x8, #-0x100]
+0x0100160d00  mov      x0, x24
+0x0100160d04  mov      x1, x22
+0x0100160d08  mov      x20, x21
+0x0100160d0c  bl       #0x100156068
+0x0100160d10  mov      x20, x1
+0x0100160d14  sub      x0, x29, #0xd8
+0x0100160d18  bl       #0x1001aef9c  ; -> _swift_endAccess
+0x0100160d1c  mov      x0, x20
+0x0100160d20  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100160d24  sub      x1, x29, #0xd8
+0x0100160d28  sub      x8, x29, #0x28
+0x0100160d2c  ldur     x20, [x8, #-0x100]
+0x0100160d30  mov      x0, x20
+0x0100160d34  mov      w2, #0x21
+0x0100160d38  mov      x3, #0
+0x0100160d3c  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x0100160d40  mov      x0, x24
+0x0100160d44  mov      x1, x22
+0x0100160d48  bl       #0x100164548
+0x0100160d4c  sub      x0, x29, #0xd8
+0x0100160d50  bl       #0x1001aef9c  ; -> _swift_endAccess
+0x0100160d54  adrp     x8, #0x10028c000
+0x0100160d58  ldr      x8, [x8, #0x300]
+0x0100160d5c  cmn      x8, #1
+0x0100160d60  b.ne     #0x1001610b4
+0x0100160d64  mov      x0, x28
+0x0100160d68  adrp     x1, #0x10028c000
+0x0100160d6c  add      x1, x1, #0x308
+0x0100160d70  bl       #0x10001acb4
+0x0100160d74  mov      x1, x0
+0x0100160d78  ldur     x9, [x29, #-0x100]
+0x0100160d7c  ldr      x8, [x9]
+0x0100160d80  sub      x10, x29, #0x40
+0x0100160d84  ldur     x20, [x10, #-0x100]
+0x0100160d88  mov      x0, x20
+0x0100160d8c  mov      x2, x28
+0x0100160d90  mov      x17, x9
+0x0100160d94  movk     x17, #0xe3ba, lsl #48
+0x0100160d98  blraa    x8, x17
+0x0100160d9c  mov      x0, x22
+0x0100160da0  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160da4  bl       #0x1001ac04c  ; -> _$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
+0x0100160da8  mov      x27, x0
+0x0100160dac  bl       #0x1001acbcc  ; -> _$sSo13os_log_type_ta0A0E7defaultABvgZ
+0x0100160db0  mov      x21, x0
+0x0100160db4  and      w1, w0, #0xff
+0x0100160db8  mov      x0, x27
+0x0100160dbc  bl       #0x1001aec0c  ; -> _os_log_type_enabled
+0x0100160dc0  cbz      w0, #0x100161078
+0x0100160dc4  mov      w0, #0xc
+0x0100160dc8  mov      x1, #-1
+0x0100160dcc  bl       #0x1001af2dc  ; -> _swift_slowAlloc
+0x0100160dd0  mov      x24, x0
+0x0100160dd4  mov      w0, #0x20
+0x0100160dd8  mov      x1, #-1
+0x0100160ddc  bl       #0x1001af2dc  ; -> _swift_slowAlloc
+0x0100160de0  mov      x25, x0
+0x0100160de4  stur     x0, [x29, #-0xd8]
+0x0100160de8  sub      x8, x29, #0x60
+0x0100160dec  ldur     q0, [x8, #-0x100]
+0x0100160df0  str      s0, [x24]
+0x0100160df4  sub      x2, x29, #0xd8
+0x0100160df8  sub      x8, x29, #0x10
+0x0100160dfc  ldur     x0, [x8, #-0x100]
+0x0100160e00  mov      x1, x22
+0x0100160e04  bl       #0x10001e528
+0x0100160e08  stur     x0, [x24, #4]
+0x0100160e0c  mov      x0, x22
+0x0100160e10  mov      w1, #2
+0x0100160e14  bl       #0x1001aee4c  ; -> _swift_bridgeObjectRelease_n
+0x0100160e18  and      w2, w21, #0xff
+0x0100160e1c  adrp     x0, #0x100000000
+0x0100160e20  add      x0, x0, #0
+0x0100160e24  mov      x1, x27
+0x0100160e28  adrp     x3, #0x10023c000
+0x0100160e2c  add      x3, x3, #0xe70
+0x0100160e30  mov      x4, x24
+0x0100160e34  mov      w5, #0xc
+0x0100160e38  bl       #0x1001adbdc  ; -> __os_log_impl
+0x0100160e3c  mov      x0, x25
+0x0100160e40  bl       #0x100019f10
+0x0100160e44  mov      x0, x25
+0x0100160e48  mov      x1, #-1
+0x0100160e4c  mov      x2, #-1
+0x0100160e50  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100160e54  mov      x0, x24
+0x0100160e58  mov      x1, #-1
+0x0100160e5c  mov      x2, #-1
+0x0100160e60  bl       #0x1001af2ec  ; -> _swift_slowDealloc
+0x0100160e64  bl       #0x1001ae9bc  ; -> _objc_release_x27
+0x0100160e68  sub      x8, x29, #8
+0x0100160e6c  ldur     x9, [x8, #-0x100]
+0x0100160e70  ldr      x8, [x9]
+0x0100160e74  mov      x0, x20
+0x0100160e78  mov      x1, x28
+0x0100160e7c  mov      x17, x9
+0x0100160e80  movk     x17, #0x4f8, lsl #48
+0x0100160e84  blraa    x8, x17
+0x0100160e88  b        #0x1001610a8
+0x0100160e8c  mov      x25, x28
+0x0100160e90  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100160e94  mov      x21, x0
+0x0100160e98  mov      x0, x20
+0x0100160e9c  bl       #0x1001abc8c  ; -> _$s10Foundation22_convertNSErrorToErrorys0E0_pSo0C0CSgF
+0x0100160ea0  mov      x28, x0
+0x0100160ea4  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100160ea8  mov      x21, x28
+0x0100160eac  bl       #0x1001af40c  ; -> _swift_willThrow
+0x0100160eb0  adrp     x8, #0x10028c000
+0x0100160eb4  ldr      x8, [x8, #0x300]
+0x0100160eb8  cmn      x8, #1
+0x0100160ebc  b.ne     #0x1001610d4
+0x0100160ec0  mov      x0, x25
+0x0100160ec4  adrp     x1, #0x10028c000
+0x0100160ec8  add      x1, x1, #0x308
+0x0100160ecc  bl       #0x10001acb4
+0x0100160ed0  mov      x1, x0
+0x0100160ed4  ldur     x9, [x29, #-0x100]
+0x0100160ed8  ldr      x8, [x9]
+0x0100160edc  sub      x10, x29, #0x38
+0x0100160ee0  ldur     x21, [x10, #-0x100]
+0x0100160ee4  mov      x0, x21
+0x0100160ee8  mov      x2, x25
+0x0100160eec  mov      x17, x9
+0x0100160ef0  movk     x17, #0xe3ba, lsl #48
+0x0100160ef4  blraa    x8, x17
+0x0100160ef8  mov      x0, x22
+0x0100160efc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100160f00  mov      x0, x28
+0x0100160f04  bl       #0x1001aefbc  ; -> _swift_errorRetain
+0x0100160f08  bl       #0x100105eb4
+0x0100160f0c  mov      x0, x1
+0x0100160f10  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100160f14  mov      x20, x21
+0x0100160f18  bl       #0x1001ac04c  ; -> _$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg

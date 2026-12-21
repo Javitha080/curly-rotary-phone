@@ -1,0 +1,36 @@
+0x0100081a70  stp      x22, x21, [sp, #-0x30]!
+0x0100081a74  stp      x20, x19, [sp, #0x10]
+0x0100081a78  stp      x29, x30, [sp, #0x20]
+0x0100081a7c  add      x29, sp, #0x20
+0x0100081a80  adrp     x8, #0x100265000
+0x0100081a84  ldr      x0, [x8, #0xa30]
+0x0100081a88  bl       #0x1001c1e20  ; -> [sel sharedIdentityDaemon]
+0x0100081a8c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081a90  mov      x20, x0
+0x0100081a94  mov      x2, #0
+0x0100081a98  bl       #0x1001b99a0  ; -> [sel identityOfSelfAndReturnError:]
+0x0100081a9c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081aa0  mov      x19, x0
+0x0100081aa4  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100081aa8  adrp     x8, #0x100265000
+0x0100081aac  ldr      x0, [x8, #0xd88]
+0x0100081ab0  bl       #0x1001ae8cc  ; -> _objc_opt_new
+0x0100081ab4  mov      x20, x0
+0x0100081ab8  mov      x0, x19
+0x0100081abc  bl       #0x1001b87a0  ; -> [sel edPKData]
+0x0100081ac0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081ac4  mov      x21, x0
+0x0100081ac8  mov      x0, x20
+0x0100081acc  mov      x2, x21
+0x0100081ad0  bl       #0x1001bf860  ; -> [sel setEdPKData:]
+0x0100081ad4  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081ad8  mov      x0, x19
+0x0100081adc  bl       #0x1001b87c0  ; -> [sel edSKData]
+0x0100081ae0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100081ae4  mov      x21, x0
+0x0100081ae8  mov      x0, x20
+0x0100081aec  mov      x2, x21
+0x0100081af0  bl       #0x1001bf880  ; -> [sel setEdSKData:]
+0x0100081af4  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100081af8  mov      x0, x19
+0x0100081afc  bl       #0x1001b8200  ; -> [sel deviceIRKData]

@@ -1,0 +1,103 @@
+0x01000fdd54  bl       #0x1001b96a0  ; [sel hasWiFiP2PSupport]
+0x01000fdd58  cbz      w0, #0x1000fde34
+0x01000fdd5c  adrp     x8, #0x100287000
+0x01000fdd60  ldr      x21, [x8, #0xc80]
+0x01000fdd64  ldrb     w8, [x24, x21]
+0x01000fdd68  cmp      w8, #1
+0x01000fdd6c  b.ne     #0x1000fddc8
+0x01000fdd70  bl       #0x10001e768  ; -> _CFArrayGetValueAtIndex
+0x01000fdd74  mov      x22, x25
+0x01000fdd78  ldp      x20, x25, [x0]
+0x01000fdd7c  mov      x0, x25
+0x01000fdd80  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01000fdd84  bl       #0x10001e75c  ; -> _CFArrayGetValueAtIndex
+0x01000fdd88  ldp      x26, x27, [x0]
+0x01000fdd8c  mov      x0, x27
+0x01000fdd90  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01000fdd94  mov      x0, x20
+0x01000fdd98  mov      x1, x25
+0x01000fdd9c  mov      x2, x26
+0x01000fdda0  mov      x3, x27
+0x01000fdda4  bl       #0x10011aff0
+0x01000fdda8  mov      x20, x0
+0x01000fddac  mov      x0, x25
+0x01000fddb0  mov      x25, x22
+0x01000fddb4  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01000fddb8  mov      x0, x27
+0x01000fddbc  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01000fddc0  tbz      w20, #0, #0x1000fddc8
+0x01000fddc4  strb     wzr, [x24, x21]
+0x01000fddc8  adrp     x8, #0x100287000
+0x01000fddcc  ldr      x21, [x8, #0xc88]
+0x01000fddd0  ldrb     w8, [x24, x21]
+0x01000fddd4  cmp      w8, #1
+0x01000fddd8  b.ne     #0x1000fde34
+0x01000fdddc  bl       #0x100181d5c  ; -> _CFDataGetTypeID
+0x01000fdde0  mov      x22, x25
+0x01000fdde4  ldp      x20, x25, [x0]
+0x01000fdde8  mov      x0, x25
+0x01000fddec  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01000fddf0  bl       #0x100181d50
+0x01000fddf4  ldp      x26, x27, [x0]
+0x01000fddf8  mov      x0, x27
+0x01000fddfc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01000fde00  mov      x0, x20
+0x01000fde04  mov      x1, x25
+0x01000fde08  mov      x2, x26
+0x01000fde0c  mov      x3, x27
+0x01000fde10  bl       #0x10011aff0
+0x01000fde14  mov      x20, x0
+0x01000fde18  mov      x0, x25
+0x01000fde1c  mov      x25, x22
+0x01000fde20  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01000fde24  mov      x0, x27
+0x01000fde28  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01000fde2c  tbz      w20, #0, #0x1000fde34
+0x01000fde30  strb     wzr, [x24, x21]
+0x01000fde34  stur     x23, [x29, #-0x98]
+0x01000fde38  mov      x22, #0x1f
+0x01000fde3c  movk     x22, #0xd000, lsl #48
+0x01000fde40  adrp     x8, #0x100287000
+0x01000fde44  ldr      x8, [x8, #0xc38]
+0x01000fde48  add      x20, x24, x8
+0x01000fde4c  sub      x1, x29, #0x70
+0x01000fde50  mov      x0, x20
+0x01000fde54  mov      w2, #1
+0x01000fde58  mov      x3, #0
+0x01000fde5c  bl       #0x1001aee2c  ; -> _swift_beginAccess
+0x01000fde60  ldp      x0, x1, [x20]
+0x01000fde64  stp      xzr, xzr, [x20]
+0x01000fde68  bl       #0x10004554c
+0x01000fde6c  adrp     x8, #0x100287000
+0x01000fde70  ldr      x8, [x8, #0xca0]
+0x01000fde74  add      x21, x24, x8
+0x01000fde78  ldp      x0, x1, [x21]
+0x01000fde7c  adrp     x8, #0x100211000
+0x01000fde80  add      x8, x8, #0xe40  ; str 'com.apple.FaceTimePinPairingSvc'
+0x01000fde84  sub      x8, x8, #0x20
+0x01000fde88  orr      x3, x8, #0x8000000000000000
+0x01000fde8c  cmp      x0, x22
+0x01000fde90  b.ne     #0x1000fde9c
+0x01000fde94  cmp      x3, x1
+0x01000fde98  b.eq     #0x1000fdf00
+0x01000fde9c  mov      x2, #0x1f
+0x01000fdea0  movk     x2, #0xd000, lsl #48
+0x01000fdea4  mov      w4, #0
+0x01000fdea8  bl       #0x1001acfdc  ; -> _$ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+0x01000fdeac  tbnz     w0, #0, #0x1000fdf00
+0x01000fdeb0  adrp     x8, #0x100287000
+0x01000fdeb4  ldr      x8, [x8, #0xc90]
+0x01000fdeb8  ldr      w8, [x24, x8]
+0x01000fdebc  cbnz     w8, #0x1000fdf00
+0x01000fdec0  bl       #0x10015c018
+0x01000fdec4  ldr      x8, [x0]
+0x01000fdec8  mov      x22, x25
+0x01000fdecc  ldp      x20, x25, [x21]
+0x01000fded0  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000fded4  mov      x26, x0
+0x01000fded8  mov      x0, x25
+0x01000fdedc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01000fdee0  mov      x0, x20
+0x01000fdee4  mov      x1, x25
+0x01000fdee8  mov      x20, x26
+0x01000fdeec  bl       #0x10015e41c

@@ -1,0 +1,56 @@
+0x01001a6c80  mov      w2, #0x5a
+0x01001a6c84  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01001a6c88  bl       #0x1001b717c  ; -> _objc_release_x19
+0x01001a6c8c  ldp      x29, x30, [sp, #0x20]
+0x01001a6c90  ldp      x20, x19, [sp, #0x10]
+0x01001a6c94  add      sp, sp, #0x30
+0x01001a6c98  retab    
+0x01001a6c9c  b        #0x1000028c4
+0x01001a6ca0  adrp     x0, #0x100295000
+0x01001a6ca4  add      x0, x0, #0xcb0
+0x01001a6ca8  adrp     x1, #0x10025f000
+0x01001a6cac  add      x1, x1, #0xa80
+0x01001a6cb0  b        #0x1001b658c  ; -> _dispatch_once
+0x01001a6cb4  pacibsp  
+0x01001a6cb8  sub      sp, sp, #0x20
+0x01001a6cbc  stp      x29, x30, [sp, #0x10]
+0x01001a6cc0  add      x29, sp, #0x10
+0x01001a6cc4  bl       #0x1001b70fc  ; -> _objc_opt_class
+0x01001a6cc8  bl       #0x1000060dc
+0x01001a6ccc  adrp     x1, #0x100205000
+0x01001a6cd0  add      x1, x1, #0x9e9  ; str '-[RPServiceDiscoveryEndpointInfo initFromNetworkRepresentation:]'
+0x01001a6cd4  adrp     x3, #0x1001f6000
+0x01001a6cd8  add      x3, x3, #0xed1  ; str 'Decoded %@, expected a dictionary'
+0x01001a6cdc  mov      w2, #0x5a
+0x01001a6ce0  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01001a6ce4  ldp      x29, x30, [sp, #0x10]
+0x01001a6ce8  add      sp, sp, #0x20
+0x01001a6cec  retab    
+0x01001a6cf0  pacibsp  
+0x01001a6cf4  sub      sp, sp, #0x20
+0x01001a6cf8  stp      x29, x30, [sp, #0x10]
+0x01001a6cfc  add      x29, sp, #0x10
+0x01001a6d00  bl       #0x1000060dc
+0x01001a6d04  adrp     x1, #0x100205000
+0x01001a6d08  add      x1, x1, #0x9e9  ; str '-[RPServiceDiscoveryEndpointInfo initFromNetworkRepresentation:]'
+0x01001a6d0c  adrp     x3, #0x1001f6000
+0x01001a6d10  add      x3, x3, #0xebc  ; str 'Unable to decode: %@'
+0x01001a6d14  mov      w2, #0x5a
+0x01001a6d18  bl       #0x1001b5f3c  ; -> _LogPrintF
+0x01001a6d1c  ldp      x29, x30, [sp, #0x10]
+0x01001a6d20  add      sp, sp, #0x20
+0x01001a6d24  retab    
+0x01001a6d28  adrp     x0, #0x100293000
+0x01001a6d2c  add      x0, x0, #0x308
+0x01001a6d30  adrp     x1, #0x100205000
+0x01001a6d34  add      x1, x1, #0x9e9  ; str '-[RPServiceDiscoveryEndpointInfo initFromNetworkRepresentation:]'
+0x01001a6d38  adrp     x3, #0x1001f7000
+0x01001a6d3c  add      x3, x3, #0x4e4  ; str 'No network representation to decode'
+0x01001a6d40  mov      w2, #0x5a
+0x01001a6d44  b        #0x1001b5f3c  ; -> _LogPrintF
+0x01001a6d48  pacibsp  
+0x01001a6d4c  sub      sp, sp, #0x20
+0x01001a6d50  stp      x29, x30, [sp, #0x10]
+0x01001a6d54  add      x29, sp, #0x10
+0x01001a6d58  bl       #0x1000060dc
+0x01001a6d5c  adrp     x1, #0x100205000

@@ -1,0 +1,31 @@
+total imports: 519
+
+-- matches variant/internal/gestalt/variant --
+   _os_variant_allows_internal_security_policies
+   _os_variant_has_internal_diagnostics
+   _os_variant_is_darwinos
+
+-- matches log/syslog --
+   _MOLogClose
+   _MOLogEnableDiskLogging
+   _MOLogGetLogLevel
+   _MOLogOpen
+   _MOLogWrite
+   _DiagnosticLogSubmissionEnabled
+   _RPSetLogLevel
+   __os_log_debug_impl
+   __os_log_fault_impl
+   __os_log_impl
+   _os_log_create
+   _os_log_type_enabled
+   _syslog
+   __os_log_default
+
+-- matches device/tree/io registry --
+   _IOServiceGetMatchingServices
+   _IOServiceOpen
+   _IOServiceMatching
+   _IORegistryEntryCreateCFProperty
+   _IORegistryEntryFromPath
+   _IOServiceClose
+   _IOServiceGetMatchingService

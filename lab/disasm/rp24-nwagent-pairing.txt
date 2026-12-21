@@ -1,0 +1,912 @@
+0x0100046bc0  bl       #0x10018bb50
+0x0100046bc4  b        #0x100046b90
+0x0100046bc8  pacibsp  
+0x0100046bcc  sub      sp, sp, #0x60
+0x0100046bd0  stp      x26, x25, [sp, #0x10]
+0x0100046bd4  stp      x24, x23, [sp, #0x20]
+0x0100046bd8  stp      x22, x21, [sp, #0x30]
+0x0100046bdc  stp      x20, x19, [sp, #0x40]
+0x0100046be0  stp      x29, x30, [sp, #0x50]
+0x0100046be4  add      x29, sp, #0x50
+0x0100046be8  mov      x24, x7
+0x0100046bec  mov      x23, x6
+0x0100046bf0  mov      x21, x5
+0x0100046bf4  mov      x20, x4
+0x0100046bf8  mov      x19, x3
+0x0100046bfc  mov      x22, x0
+0x0100046c00  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x0100046c04  str      x0, [sp, #8]
+0x0100046c08  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100046c0c  mov      x19, x0
+0x0100046c10  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100046c14  mov      x20, x0
+0x0100046c18  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x0100046c1c  mov      x21, x0
+0x0100046c20  bl       #0x1001aeabc  ; -> _objc_retain_x23
+0x0100046c24  mov      x23, x0
+0x0100046c28  bl       #0x1001aeacc  ; -> _objc_retain_x24
+0x0100046c2c  mov      x24, x0
+0x0100046c30  mov      x0, x22
+0x0100046c34  bl       #0x1001b86a0  ; [sel dispatchQueue]
+0x0100046c38  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100046c3c  mov      x25, x0
+0x0100046c40  bl       #0x1001adcdc  ; -> _dispatch_assert_queue$V2
+0x0100046c44  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x0100046c48  cbz      x21, #0x100046cb8
+0x0100046c4c  adrp     x8, #0x100284000
+0x0100046c50  add      x0, x8, #0xda0
+0x0100046c54  ldr      x2, [sp, #8]
+0x0100046c58  bl       #0x1001b8920  ; [sel endpointGetPINFor:]
+0x0100046c5c  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100046c60  mov      x25, x0
+0x0100046c64  adrp     x8, #0x100285000
+0x0100046c68  ldr      w8, [x8, #0x4d0]
+0x0100046c6c  cmp      w8, #0x28
+0x0100046c70  b.gt     #0x100046c90
+0x0100046c74  cmn      w8, #1
+0x0100046c78  b.ne     #0x100046d40
+0x0100046c7c  adrp     x0, #0x100285000
+0x0100046c80  add      x0, x0, #0x4d0
+0x0100046c84  mov      w1, #0x28
+0x0100046c88  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100046c8c  cbnz     w0, #0x100046d40
+0x0100046c90  mov      x0, x22
+0x0100046c94  mov      x2, x19
+0x0100046c98  mov      x3, x20
+0x0100046c9c  mov      x4, x21
+0x0100046ca0  mov      x5, x25
+0x0100046ca4  mov      x6, x23
+0x0100046ca8  mov      x7, x24
+0x0100046cac  bl       #0x1001bd900  ; [sel resolvePairingConnectionRequest:existingEndpoint:clientPublicKey:pin:client:token:]
+0x0100046cb0  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x0100046cb4  b        #0x100046cfc
+0x0100046cb8  adrp     x8, #0x100285000
+0x0100046cbc  ldr      w8, [x8, #0x4d0]
+0x0100046cc0  cmp      w8, #0x28
+0x0100046cc4  b.gt     #0x100046ce4
+0x0100046cc8  cmn      w8, #1
+0x0100046ccc  b.ne     #0x100046d4c
+0x0100046cd0  adrp     x0, #0x100285000
+0x0100046cd4  add      x0, x0, #0x4d0
+0x0100046cd8  mov      w1, #0x28
+0x0100046cdc  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100046ce0  cbnz     w0, #0x100046d4c
+0x0100046ce4  mov      x0, x22
+0x0100046ce8  mov      x2, x19
+0x0100046cec  mov      x3, x20
+0x0100046cf0  mov      x4, x23
+0x0100046cf4  mov      x5, x24
+0x0100046cf8  bl       #0x1001bd920  ; [sel resolvePairingRequest:existingEndpoint:client:token:]
+0x0100046cfc  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100046d00  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100046d04  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100046d08  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100046d0c  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100046d10  ldr      x0, [sp, #8]
+0x0100046d14  ldp      x29, x30, [sp, #0x50]
+0x0100046d18  ldp      x20, x19, [sp, #0x40]
+0x0100046d1c  ldp      x22, x21, [sp, #0x30]
+0x0100046d20  ldp      x24, x23, [sp, #0x20]
+0x0100046d24  ldp      x26, x25, [sp, #0x10]
+0x0100046d28  add      sp, sp, #0x60
+0x0100046d2c  autibsp  
+0x0100046d30  eor      x16, x30, x30, lsl #1
+0x0100046d34  tbz      x16, #0x3e, #0x100046d3c
+0x0100046d38  brk      #0xc471
+0x0100046d3c  b        #0x1001ae8fc  ; -> _objc_release
+0x0100046d40  mov      x0, x24
+0x0100046d44  bl       #0x10018bbac
+0x0100046d48  b        #0x100046c90
+0x0100046d4c  mov      x0, x24
+0x0100046d50  bl       #0x10018bbe4
+0x0100046d54  b        #0x100046ce4
+0x0100046d58  pacibsp  
+0x0100046d5c  sub      sp, sp, #0xd0
+0x0100046d60  stp      x28, x27, [sp, #0x70]
+0x0100046d64  stp      x26, x25, [sp, #0x80]
+0x0100046d68  stp      x24, x23, [sp, #0x90]
+0x0100046d6c  stp      x22, x21, [sp, #0xa0]
+0x0100046d70  stp      x20, x19, [sp, #0xb0]
+0x0100046d74  stp      x29, x30, [sp, #0xc0]
+0x0100046d78  add      x29, sp, #0xc0
+0x0100046d7c  mov      x24, x7
+0x0100046d80  mov      x23, x6
+0x0100046d84  mov      x22, x5
+0x0100046d88  mov      x21, x4
+0x0100046d8c  mov      x20, x3
+0x0100046d90  mov      x25, x0
+0x0100046d94  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x0100046d98  mov      x19, x0
+0x0100046d9c  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100046da0  mov      x20, x0
+0x0100046da4  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x0100046da8  mov      x21, x0
+0x0100046dac  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x0100046db0  mov      x22, x0
+0x0100046db4  bl       #0x1001aeabc  ; -> _objc_retain_x23
+0x0100046db8  mov      x23, x0
+0x0100046dbc  bl       #0x1001aeacc  ; -> _objc_retain_x24
+0x0100046dc0  mov      x24, x0
+0x0100046dc4  mov      x0, x25
+0x0100046dc8  bl       #0x1001b86a0  ; [sel dispatchQueue]
+0x0100046dcc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100046dd0  mov      x26, x0
+0x0100046dd4  bl       #0x1001adcdc  ; -> _dispatch_assert_queue$V2
+0x0100046dd8  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x0100046ddc  adrp     x28, #0x100285000
+0x0100046de0  ldr      w8, [x28, #0x4d0]
+0x0100046de4  cmp      w8, #0x28
+0x0100046de8  b.gt     #0x100046e4c
+0x0100046dec  cmn      w8, #1
+0x0100046df0  b.eq     #0x100046e38
+0x0100046df4  adrp     x8, #0x1001d5000
+0x0100046df8  add      x8, x8, #0x68b  ; str 'yes'
+0x0100046dfc  adrp     x9, #0x1001d5000
+0x0100046e00  add      x9, x9, #0x68f  ; str 'no'
+0x0100046e04  cmp      x22, #0
+0x0100046e08  csel     x8, x9, x8, eq
+0x0100046e0c  stp      x24, x19, [sp]
+0x0100046e10  str      x8, [sp, #0x10]
+0x0100046e14  adrp     x0, #0x100285000
+0x0100046e18  add      x0, x0, #0x4d0
+0x0100046e1c  adrp     x1, #0x1001d5000
+0x0100046e20  add      x1, x1, #0xb85  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingConnectionRequest:existingEndpoint:clientPublicKey:pin:client:token:]'
+0x0100046e24  adrp     x3, #0x1001d5000
+0x0100046e28  add      x3, x3, #0xbf5
+0x0100046e2c  mov      w2, #0x28
+0x0100046e30  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100046e34  b        #0x100046e4c
+0x0100046e38  adrp     x0, #0x100285000
+0x0100046e3c  add      x0, x0, #0x4d0
+0x0100046e40  mov      w1, #0x28
+0x0100046e44  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100046e48  cbnz     w0, #0x100046df4
+0x0100046e4c  adrp     x8, #0x100284000
+0x0100046e50  add      x0, x8, #0xda0
+0x0100046e54  bl       #0x1001bc080  ; [sel pairingEndpoints]
+0x0100046e58  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100046e5c  mov      x27, x0
+0x0100046e60  mov      x2, x19
+0x0100046e64  bl       #0x1001bbe20  ; [sel objectForKeyedSubscript:]
+0x0100046e68  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100046e6c  mov      x26, x0
+0x0100046e70  bl       #0x1001ae9bc  ; -> _objc_release_x27
+0x0100046e74  cbz      x26, #0x100046f30
+0x0100046e78  add      x8, sp, #0x20
+0x0100046e7c  adrp     x16, #0x100266000
+0x0100046e80  ldr      x16, [x16, #0x90]
+0x0100046e84  mov      x17, x8
+0x0100046e88  movk     x17, #0x6ae1, lsl #48
+0x0100046e8c  pacda    x16, x17
+0x0100046e90  str      x16, [sp, #0x20]
+0x0100046e94  adrp     x9, #0x1001ce000
+0x0100046e98  ldr      d0, [x9, #0x9b0]
+0x0100046e9c  str      d0, [sp, #0x28]
+0x0100046ea0  add      x8, x8, #0x10
+0x0100046ea4  adrp     x16, #0x100047000
+0x0100046ea8  add      x16, x16, #0x2c
+0x0100046eac  pacia    x16, x8
+0x0100046eb0  adrp     x8, #0x100250000
+0x0100046eb4  add      x8, x8, #0x170
+0x0100046eb8  stp      x16, x8, [sp, #0x30]
+0x0100046ebc  str      x25, [sp, #0x40]
+0x0100046ec0  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x0100046ec4  mov      x25, x0
+0x0100046ec8  str      x0, [sp, #0x48]
+0x0100046ecc  bl       #0x1001aeacc  ; -> _objc_retain_x24
+0x0100046ed0  str      x0, [sp, #0x50]
+0x0100046ed4  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100046ed8  str      x0, [sp, #0x58]
+0x0100046edc  bl       #0x1001aeabc  ; -> _objc_retain_x23
+0x0100046ee0  str      x0, [sp, #0x60]
+0x0100046ee4  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100046ee8  mov      x2, x0
+0x0100046eec  str      x0, [sp, #0x68]
+0x0100046ef0  add      x5, sp, #0x20
+0x0100046ef4  mov      x0, x26
+0x0100046ef8  mov      x3, x25
+0x0100046efc  mov      x4, x21
+0x0100046f00  bl       #0x1001bc0c0  ; [sel pairingResolveBonjourFor:withPIN:clientPublicKey:completionHandler:]
+0x0100046f04  ldr      x8, [sp, #0x68]
+0x0100046f08  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100046f0c  ldr      x8, [sp, #0x60]
+0x0100046f10  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100046f14  ldr      x8, [sp, #0x58]
+0x0100046f18  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100046f1c  ldr      x8, [sp, #0x50]
+0x0100046f20  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100046f24  ldr      x8, [sp, #0x48]
+0x0100046f28  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100046f2c  b        #0x100046ff0
+0x0100046f30  ldr      w8, [x28, #0x4d0]
+0x0100046f34  cmp      w8, #0x5a
+0x0100046f38  b.gt     #0x100046f80
+0x0100046f3c  cmn      w8, #1
+0x0100046f40  b.eq     #0x100046f6c
+0x0100046f44  stp      x24, x19, [sp]
+0x0100046f48  adrp     x0, #0x100285000
+0x0100046f4c  add      x0, x0, #0x4d0
+0x0100046f50  adrp     x1, #0x1001d5000
+0x0100046f54  add      x1, x1, #0xb85  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingConnectionRequest:existingEndpoint:clientPublicKey:pin:client:token:]'
+0x0100046f58  adrp     x3, #0x1001d5000
+0x0100046f5c  add      x3, x3, #0xc47
+0x0100046f60  mov      w2, #0x5a
+0x0100046f64  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100046f68  b        #0x100046f80
+0x0100046f6c  adrp     x0, #0x100285000
+0x0100046f70  add      x0, x0, #0x4d0
+0x0100046f74  mov      w1, #0x5a
+0x0100046f78  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100046f7c  cbnz     w0, #0x100046f44
+0x0100046f80  mov      w0, #0xffee
+0x0100046f84  movk     w0, #0xfffe, lsl #16
+0x0100046f88  bl       #0x1001ae43c  ; -> _nw_error_create_error_with_inferred_domain
+0x0100046f8c  mov      x27, x0
+0x0100046f90  adrp     x8, #0x100282000
+0x0100046f94  add      x8, x8, #0x5c
+0x0100046f98  ldrsw    x8, [x8]
+0x0100046f9c  add      x8, x25, x8
+0x0100046fa0  ldr      x0, [x8]
+0x0100046fa4  mov      x1, x23
+0x0100046fa8  mov      x2, x27
+0x0100046fac  bl       #0x1001ae14c  ; -> _nw_agent_send_error_response
+0x0100046fb0  adrp     x8, #0x100282000
+0x0100046fb4  add      x8, x8, #0x60
+0x0100046fb8  ldrsw    x8, [x8]
+0x0100046fbc  add      x8, x25, x8
+0x0100046fc0  ldr      x0, [x8]
+0x0100046fc4  mov      x2, #0
+0x0100046fc8  mov      x3, x19
+0x0100046fcc  bl       #0x1001c08a0  ; [sel setObject:forKeyedSubscript:]
+0x0100046fd0  adrp     x8, #0x100282000
+0x0100046fd4  add      x8, x8, #0x64
+0x0100046fd8  ldrsw    x8, [x8]
+0x0100046fdc  add      x8, x25, x8
+0x0100046fe0  ldr      x0, [x8]
+0x0100046fe4  mov      x2, x19
+0x0100046fe8  bl       #0x1001bd4e0  ; [sel removeObject:]
+0x0100046fec  bl       #0x1001ae9bc  ; -> _objc_release_x27
+0x0100046ff0  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x0100046ff4  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100046ff8  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100046ffc  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100047000  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100047004  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100047008  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x010004700c  ldp      x29, x30, [sp, #0xc0]
+0x0100047010  ldp      x20, x19, [sp, #0xb0]
+0x0100047014  ldp      x22, x21, [sp, #0xa0]
+0x0100047018  ldp      x24, x23, [sp, #0x90]
+0x010004701c  ldp      x26, x25, [sp, #0x80]
+0x0100047020  ldp      x28, x27, [sp, #0x70]
+0x0100047024  add      sp, sp, #0xd0
+0x0100047028  retab    
+0x010004702c  pacibsp  
+0x0100047030  sub      sp, sp, #0xb0
+0x0100047034  stp      x24, x23, [sp, #0x70]
+0x0100047038  stp      x22, x21, [sp, #0x80]
+0x010004703c  stp      x20, x19, [sp, #0x90]
+0x0100047040  stp      x29, x30, [sp, #0xa0]
+0x0100047044  add      x29, sp, #0xa0
+0x0100047048  mov      x20, x4
+0x010004704c  mov      x22, x3
+0x0100047050  mov      x19, x2
+0x0100047054  mov      x23, x0
+0x0100047058  bl       #0x1001aea4c  ; -> _objc_retain_x1
+0x010004705c  mov      x21, x0
+0x0100047060  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100047064  mov      x19, x0
+0x0100047068  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x010004706c  mov      x24, x0
+0x0100047070  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100047074  mov      x22, x0
+0x0100047078  ldr      x0, [x23, #0x20]
+0x010004707c  bl       #0x1001b86a0  ; [sel dispatchQueue]
+0x0100047080  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100047084  mov      x20, x0
+0x0100047088  mov      x8, sp
+0x010004708c  adrp     x16, #0x100266000
+0x0100047090  ldr      x16, [x16, #0x90]
+0x0100047094  mov      x17, x8
+0x0100047098  movk     x17, #0x6ae1, lsl #48
+0x010004709c  pacda    x16, x17
+0x01000470a0  str      x16, [sp]
+0x01000470a4  adrp     x9, #0x1001ce000
+0x01000470a8  ldr      d0, [x9, #0x9b0]
+0x01000470ac  str      d0, [sp, #8]
+0x01000470b0  add      x8, x8, #0x10
+0x01000470b4  adrp     x16, #0x100047000
+0x01000470b8  add      x16, x16, #0x1b4
+0x01000470bc  pacia    x16, x8
+0x01000470c0  adrp     x8, #0x100250000
+0x01000470c4  add      x8, x8, #0x148
+0x01000470c8  stp      x16, x8, [sp, #0x10]
+0x01000470cc  stp      x22, x19, [sp, #0x20]
+0x01000470d0  ldr      x8, [x23, #0x28]
+0x01000470d4  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000470d8  stp      x0, x24, [sp, #0x30]
+0x01000470dc  str      x21, [sp, #0x40]
+0x01000470e0  ldr      x8, [x23, #0x30]
+0x01000470e4  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000470e8  ldr      x8, [x23, #0x20]
+0x01000470ec  stp      x0, x8, [sp, #0x48]
+0x01000470f0  ldr      x8, [x23, #0x38]
+0x01000470f4  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x01000470f8  str      x0, [sp, #0x58]
+0x01000470fc  ldr      x8, [x23, #0x40]
+0x0100047100  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x0100047104  str      x0, [sp, #0x60]
+0x0100047108  ldr      x8, [x23, #0x48]
+0x010004710c  bl       #0x1001aeb6c  ; -> _objc_retain_x8
+0x0100047110  str      x0, [sp, #0x68]
+0x0100047114  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x0100047118  mov      x21, x0
+0x010004711c  bl       #0x1001aeacc  ; -> _objc_retain_x24
+0x0100047120  mov      x23, x0
+0x0100047124  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x0100047128  mov      x19, x0
+0x010004712c  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x0100047130  mov      x22, x0
+0x0100047134  mov      x1, sp
+0x0100047138  mov      x0, x20
+0x010004713c  bl       #0x1001adcec  ; -> _dispatch_async
+0x0100047140  bl       #0x1001ae94c  ; -> _objc_release_x20
+0x0100047144  ldr      x8, [sp, #0x68]
+0x0100047148  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004714c  ldr      x8, [sp, #0x60]
+0x0100047150  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047154  ldr      x8, [sp, #0x58]
+0x0100047158  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004715c  ldr      x8, [sp, #0x48]
+0x0100047160  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047164  ldr      x8, [sp, #0x40]
+0x0100047168  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004716c  ldr      x8, [sp, #0x38]
+0x0100047170  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047174  ldr      x8, [sp, #0x30]
+0x0100047178  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004717c  ldr      x8, [sp, #0x28]
+0x0100047180  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047184  ldr      x8, [sp, #0x20]
+0x0100047188  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004718c  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100047190  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100047194  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100047198  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x010004719c  ldp      x29, x30, [sp, #0xa0]
+0x01000471a0  ldp      x20, x19, [sp, #0x90]
+0x01000471a4  ldp      x22, x21, [sp, #0x80]
+0x01000471a8  ldp      x24, x23, [sp, #0x70]
+0x01000471ac  add      sp, sp, #0xb0
+0x01000471b0  retab    
+0x01000471b4  pacibsp  
+0x01000471b8  stp      x28, x27, [sp, #-0x60]!
+0x01000471bc  stp      x26, x25, [sp, #0x10]
+0x01000471c0  stp      x24, x23, [sp, #0x20]
+0x01000471c4  stp      x22, x21, [sp, #0x30]
+0x01000471c8  stp      x20, x19, [sp, #0x40]
+0x01000471cc  stp      x29, x30, [sp, #0x50]
+0x01000471d0  add      x29, sp, #0x50
+0x01000471d4  sub      sp, sp, #0x1b0
+0x01000471d8  mov      x20, x0
+0x01000471dc  adrp     x8, #0x100266000
+0x01000471e0  ldr      x8, [x8, #0x98]
+0x01000471e4  ldr      x8, [x8]
+0x01000471e8  stur     x8, [x29, #-0x60]
+0x01000471ec  bl       #0x1001ae1cc  ; -> _nw_array_create
+0x01000471f0  mov      x19, x0
+0x01000471f4  ldr      x8, [x20, #0x20]
+0x01000471f8  cbz      x8, #0x100047240
+0x01000471fc  adrp     x27, #0x100285000
+0x0100047200  ldr      w9, [x27, #0x4d0]
+0x0100047204  cmp      w9, #0x5a
+0x0100047208  b.gt     #0x1000474a0
+0x010004720c  cmn      w9, #1
+0x0100047210  b.eq     #0x10004748c
+0x0100047214  ldr      x9, [x20, #0x48]
+0x0100047218  stp      x9, x8, [sp]
+0x010004721c  adrp     x0, #0x100285000
+0x0100047220  add      x0, x0, #0x4d0
+0x0100047224  adrp     x1, #0x1001d5000
+0x0100047228  add      x1, x1, #0xcc6  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingConnectionRequest:existingEndpoint:clientPublicKey:pin:client:token:]_block_invoke_2'
+0x010004722c  adrp     x3, #0x1001d5000
+0x0100047230  add      x3, x3, #0xd88
+0x0100047234  mov      w2, #0x5a
+0x0100047238  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x010004723c  b        #0x1000474a0
+0x0100047240  ldr      x0, [x20, #0x28]
+0x0100047244  bl       #0x1001af6e0  ; [sel UUIDString]
+0x0100047248  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010004724c  mov      x21, x0
+0x0100047250  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x0100047254  mov      w2, #4
+0x0100047258  bl       #0x1001b6a80  ; [sel cStringUsingEncoding:]
+0x010004725c  mov      x22, x0
+0x0100047260  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100047264  adrp     x1, #0x1001d5000
+0x0100047268  add      x1, x1, #0x7ef  ; str '_asquic._udp'
+0x010004726c  adrp     x2, #0x1001d5000
+0x0100047270  add      x2, x2, #0x7fc  ; str 'local'
+0x0100047274  mov      x0, x22
+0x0100047278  bl       #0x1001ae2bc  ; -> _nw_endpoint_create_bonjour_service
+0x010004727c  mov      x21, x0
+0x0100047280  ldr      x8, [x20, #0x30]
+0x0100047284  cbz      x8, #0x100047368
+0x0100047288  mov      x0, x21
+0x010004728c  bl       #0x1001ae28c  ; -> _nw_endpoint_copy_txt_record
+0x0100047290  mov      x22, x0
+0x0100047294  cbnz     x0, #0x1000472a0
+0x0100047298  bl       #0x1001ae78c  ; -> _nw_txt_record_create_dictionary
+0x010004729c  mov      x22, x0
+0x01000472a0  adrp     x1, #0x1001d5000
+0x01000472a4  add      x1, x1, #0xc9b  ; str 'AppSvcPairingResult'
+0x01000472a8  adrp     x2, #0x1001d5000
+0x01000472ac  add      x2, x2, #0xc93  ; str 'success'
+0x01000472b0  mov      x0, x22
+0x01000472b4  mov      w3, #7
+0x01000472b8  bl       #0x1001ae7ac  ; -> _nw_txt_record_set_key
+0x01000472bc  adrp     x8, #0x100284000
+0x01000472c0  add      x0, x8, #0xda0
+0x01000472c4  bl       #0x1001b9960  ; [sel identityFeatureFlags]
+0x01000472c8  mov      x2, x0
+0x01000472cc  adrp     x8, #0x100266000
+0x01000472d0  ldr      x0, [x8, #0x20]
+0x01000472d4  bl       #0x1001bbd80  ; [sel numberWithUnsignedLongLong:]
+0x01000472d8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000472dc  mov      x23, x0
+0x01000472e0  bl       #0x1001c2920  ; [sel stringValue]
+0x01000472e4  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000472e8  mov      x24, x0
+0x01000472ec  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x01000472f0  mov      w2, #4
+0x01000472f4  bl       #0x1001b6a80  ; [sel cStringUsingEncoding:]
+0x01000472f8  mov      x25, x0
+0x01000472fc  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100047300  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100047304  mov      x0, x25
+0x0100047308  bl       #0x1001aed9c  ; -> _strlen
+0x010004730c  mov      x3, x0
+0x0100047310  adrp     x1, #0x1001d5000
+0x0100047314  add      x1, x1, #0xcaf  ; str 'FeatureFlags'
+0x0100047318  mov      x0, x22
+0x010004731c  mov      x2, x25
+0x0100047320  bl       #0x1001ae7ac  ; -> _nw_txt_record_set_key
+0x0100047324  ldr      x0, [x20, #0x38]
+0x0100047328  cbz      x0, #0x100047358
+0x010004732c  bl       #0x1001aea0c  ; -> _objc_retainAutorelease
+0x0100047330  mov      w2, #4
+0x0100047334  bl       #0x1001b6a80  ; [sel cStringUsingEncoding:]
+0x0100047338  mov      x23, x0
+0x010004733c  bl       #0x1001aed9c  ; -> _strlen
+0x0100047340  mov      x3, x0
+0x0100047344  adrp     x1, #0x1001d5000
+0x0100047348  add      x1, x1, #0xcbc  ; str 'ContactID'
+0x010004734c  mov      x0, x22
+0x0100047350  mov      x2, x23
+0x0100047354  bl       #0x1001ae7ac  ; -> _nw_txt_record_set_key
+0x0100047358  mov      x0, x21
+0x010004735c  mov      x1, x22
+0x0100047360  bl       #0x1001ae42c  ; -> _nw_endpoint_set_txt_record
+0x0100047364  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100047368  ldr      x8, [x20, #0x40]
+0x010004736c  stur     x8, [x29, #-0x68]
+0x0100047370  adrp     x8, #0x100265000
+0x0100047374  ldr      x0, [x8, #0xb40]
+0x0100047378  sub      x2, x29, #0x68
+0x010004737c  mov      w3, #1
+0x0100047380  bl       #0x1001b63a0  ; [sel arrayWithObjects:count:]
+0x0100047384  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100047388  mov      x22, x0
+0x010004738c  mov      x0, x21
+0x0100047390  mov      x1, x22
+0x0100047394  bl       #0x1001ae40c  ; -> _nw_endpoint_set_public_keys
+0x0100047398  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x010004739c  adrp     x8, #0x100285000
+0x01000473a0  ldr      w8, [x8, #0x4d0]
+0x01000473a4  cmp      w8, #0x28
+0x01000473a8  b.gt     #0x1000473c8
+0x01000473ac  cmn      w8, #1
+0x01000473b0  b.ne     #0x1000476c8
+0x01000473b4  adrp     x0, #0x100285000
+0x01000473b8  add      x0, x0, #0x4d0
+0x01000473bc  mov      w1, #0x28
+0x01000473c0  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x01000473c4  cbnz     w0, #0x1000476c8
+0x01000473c8  mov      x0, x19
+0x01000473cc  mov      x1, x21
+0x01000473d0  bl       #0x1001ae1bc  ; -> _nw_array_append
+0x01000473d4  movi     v0.2d, #0000000000000000
+0x01000473d8  stp      q0, q0, [sp, #0x70]
+0x01000473dc  adrp     x8, #0x100282000
+0x01000473e0  add      x8, x8, #0x60
+0x01000473e4  stp      q0, q0, [sp, #0x50]
+0x01000473e8  ldrsw    x24, [x8]
+0x01000473ec  ldp      x8, x2, [x20, #0x50]
+0x01000473f0  add      x8, x8, x24
+0x01000473f4  ldr      x0, [x8]
+0x01000473f8  bl       #0x1001bbe20  ; [sel objectForKeyedSubscript:]
+0x01000473fc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100047400  mov      x22, x0
+0x0100047404  add      x2, sp, #0x50
+0x0100047408  sub      x3, x29, #0xe8
+0x010004740c  mov      w4, #0x10
+0x0100047410  bl       #0x1001b7600  ; [sel countByEnumeratingWithState:objects:count:]
+0x0100047414  cbz      x0, #0x100047480
+0x0100047418  mov      x23, x0
+0x010004741c  ldr      x8, [sp, #0x60]
+0x0100047420  ldr      x25, [x8]
+0x0100047424  mov      x26, #0
+0x0100047428  ldr      x8, [sp, #0x60]
+0x010004742c  ldr      x8, [x8]
+0x0100047430  cmp      x8, x25
+0x0100047434  b.eq     #0x100047440
+0x0100047438  mov      x0, x22
+0x010004743c  bl       #0x1001ae85c  ; -> _objc_enumerationMutation
+0x0100047440  ldr      x8, [sp, #0x58]
+0x0100047444  ldr      x0, [x8, x26, lsl #3]
+0x0100047448  mov      x8, x0
+0x010004744c  ldr      x9, [x8, #0x10]!
+0x0100047450  mov      x1, x19
+0x0100047454  blraa    x9, x8
+0x0100047458  add      x26, x26, #1
+0x010004745c  subs     x23, x23, #1
+0x0100047460  b.ne     #0x100047428
+0x0100047464  add      x2, sp, #0x50
+0x0100047468  sub      x3, x29, #0xe8
+0x010004746c  mov      x0, x22
+0x0100047470  mov      w4, #0x10
+0x0100047474  bl       #0x1001b7600  ; [sel countByEnumeratingWithState:objects:count:]
+0x0100047478  mov      x23, x0
+0x010004747c  cbnz     x0, #0x100047424
+0x0100047480  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100047484  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x0100047488  b        #0x100047650
+0x010004748c  adrp     x0, #0x100285000
+0x0100047490  add      x0, x0, #0x4d0
+0x0100047494  mov      w1, #0x5a
+0x0100047498  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x010004749c  cbnz     w0, #0x1000476d4
+0x01000474a0  mov      w0, #0xffef
+0x01000474a4  movk     w0, #0xfffe, lsl #16
+0x01000474a8  bl       #0x1001ae43c  ; -> _nw_error_create_error_with_inferred_domain
+0x01000474ac  mov      x21, x0
+0x01000474b0  ldr      x8, [x20, #0x50]
+0x01000474b4  adrp     x9, #0x100282000
+0x01000474b8  add      x9, x9, #0x5c
+0x01000474bc  ldrsw    x9, [x9]
+0x01000474c0  add      x8, x8, x9
+0x01000474c4  ldr      x0, [x8]
+0x01000474c8  ldr      x1, [x20, #0x60]
+0x01000474cc  mov      x2, x21
+0x01000474d0  bl       #0x1001ae14c  ; -> _nw_agent_send_error_response
+0x01000474d4  ldr      x8, [x20, #0x30]
+0x01000474d8  adrp     x26, #0x100282000
+0x01000474dc  add      x26, x26, #0x60
+0x01000474e0  cbz      x8, #0x100047648
+0x01000474e4  adrp     x8, #0x100265000
+0x01000474e8  ldr      x22, [x8, #0xa70]
+0x01000474ec  mov      x24, x20
+0x01000474f0  ldr      x23, [x24, #0x68]!
+0x01000474f4  mov      x0, x23
+0x01000474f8  bl       #0x1001b6280  ; [sel applicationService]
+0x01000474fc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100047500  mov      x25, x0
+0x0100047504  mov      x0, x22
+0x0100047508  mov      x2, x23
+0x010004750c  mov      x3, #0
+0x0100047510  mov      x4, x25
+0x0100047514  bl       #0x1001b7780  ; [sel createNWEndpointForEndpoint:agentID:applicationService:]
+0x0100047518  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x010004751c  mov      x22, x0
+0x0100047520  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x0100047524  mov      x0, x22
+0x0100047528  bl       #0x1001ae28c  ; -> _nw_endpoint_copy_txt_record
+0x010004752c  mov      x23, x0
+0x0100047530  cbnz     x0, #0x10004753c
+0x0100047534  bl       #0x1001ae78c  ; -> _nw_txt_record_create_dictionary
+0x0100047538  mov      x23, x0
+0x010004753c  adrp     x1, #0x1001d5000
+0x0100047540  add      x1, x1, #0xc9b  ; str 'AppSvcPairingResult'
+0x0100047544  adrp     x2, #0x1001d5000
+0x0100047548  add      x2, x2, #0xddb  ; str 'fail'
+0x010004754c  mov      x0, x23
+0x0100047550  mov      w3, #4
+0x0100047554  bl       #0x1001ae7ac  ; -> _nw_txt_record_set_key
+0x0100047558  mov      x0, x22
+0x010004755c  mov      x1, x23
+0x0100047560  bl       #0x1001ae42c  ; -> _nw_endpoint_set_txt_record
+0x0100047564  mov      x0, x19
+0x0100047568  mov      x1, x22
+0x010004756c  bl       #0x1001ae1bc  ; -> _nw_array_append
+0x0100047570  ldr      w8, [x27, #0x4d0]
+0x0100047574  cmp      w8, #0x5a
+0x0100047578  b.gt     #0x100047598
+0x010004757c  cmn      w8, #1
+0x0100047580  b.ne     #0x1000476b8
+0x0100047584  adrp     x0, #0x100285000
+0x0100047588  add      x0, x0, #0x4d0
+0x010004758c  mov      w1, #0x5a
+0x0100047590  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100047594  cbnz     w0, #0x1000476b8
+0x0100047598  movi     v0.2d, #0000000000000000
+0x010004759c  stp      q0, q0, [sp, #0x30]
+0x01000475a0  stp      q0, q0, [sp, #0x10]
+0x01000475a4  ldrsw    x8, [x26]
+0x01000475a8  ldp      x9, x2, [x20, #0x50]
+0x01000475ac  add      x8, x9, x8
+0x01000475b0  ldr      x0, [x8]
+0x01000475b4  bl       #0x1001bbe20  ; [sel objectForKeyedSubscript:]
+0x01000475b8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000475bc  mov      x24, x0
+0x01000475c0  add      x2, sp, #0x10
+0x01000475c4  add      x3, sp, #0x98
+0x01000475c8  mov      w4, #0x10
+0x01000475cc  bl       #0x1001b7600  ; [sel countByEnumeratingWithState:objects:count:]
+0x01000475d0  cbz      x0, #0x10004763c
+0x01000475d4  mov      x25, x0
+0x01000475d8  ldr      x8, [sp, #0x20]
+0x01000475dc  ldr      x27, [x8]
+0x01000475e0  mov      x28, #0
+0x01000475e4  ldr      x8, [sp, #0x20]
+0x01000475e8  ldr      x8, [x8]
+0x01000475ec  cmp      x8, x27
+0x01000475f0  b.eq     #0x1000475fc
+0x01000475f4  mov      x0, x24
+0x01000475f8  bl       #0x1001ae85c  ; -> _objc_enumerationMutation
+0x01000475fc  ldr      x8, [sp, #0x18]
+0x0100047600  ldr      x0, [x8, x28, lsl #3]
+0x0100047604  mov      x8, x0
+0x0100047608  ldr      x9, [x8, #0x10]!
+0x010004760c  mov      x1, x19
+0x0100047610  blraa    x9, x8
+0x0100047614  add      x28, x28, #1
+0x0100047618  subs     x25, x25, #1
+0x010004761c  b.ne     #0x1000475e4
+0x0100047620  add      x2, sp, #0x10
+0x0100047624  add      x3, sp, #0x98
+0x0100047628  mov      x0, x24
+0x010004762c  mov      w4, #0x10
+0x0100047630  bl       #0x1001b7600  ; [sel countByEnumeratingWithState:objects:count:]
+0x0100047634  mov      x25, x0
+0x0100047638  cbnz     x0, #0x1000475e0
+0x010004763c  bl       #0x1001ae98c  ; -> _objc_release_x24
+0x0100047640  bl       #0x1001ae97c  ; -> _objc_release_x23
+0x0100047644  bl       #0x1001ae96c  ; -> _objc_release_x22
+0x0100047648  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x010004764c  ldrsw    x24, [x26]
+0x0100047650  ldp      x8, x3, [x20, #0x50]
+0x0100047654  ldr      x0, [x8, x24]
+0x0100047658  mov      x2, #0
+0x010004765c  bl       #0x1001c08a0  ; [sel setObject:forKeyedSubscript:]
+0x0100047660  adrp     x8, #0x100282000
+0x0100047664  add      x8, x8, #0x64
+0x0100047668  ldrsw    x8, [x8]
+0x010004766c  ldp      x9, x2, [x20, #0x50]
+0x0100047670  add      x8, x9, x8
+0x0100047674  ldr      x0, [x8]
+0x0100047678  bl       #0x1001bd4e0  ; [sel removeObject:]
+0x010004767c  bl       #0x1001ae92c  ; -> _objc_release_x19
+0x0100047680  ldur     x8, [x29, #-0x60]
+0x0100047684  adrp     x9, #0x100266000
+0x0100047688  ldr      x9, [x9, #0x98]
+0x010004768c  ldr      x9, [x9]
+0x0100047690  cmp      x9, x8
+0x0100047694  b.ne     #0x1000476dc
+0x0100047698  add      sp, sp, #0x1b0
+0x010004769c  ldp      x29, x30, [sp, #0x50]
+0x01000476a0  ldp      x20, x19, [sp, #0x40]
+0x01000476a4  ldp      x22, x21, [sp, #0x30]
+0x01000476a8  ldp      x24, x23, [sp, #0x20]
+0x01000476ac  ldp      x26, x25, [sp, #0x10]
+0x01000476b0  ldp      x28, x27, [sp], #0x60
+0x01000476b4  retab    
+0x01000476b8  mov      x0, x20
+0x01000476bc  mov      x1, x24
+0x01000476c0  bl       #0x10018bc1c
+0x01000476c4  b        #0x100047598
+0x01000476c8  mov      x0, x20
+0x01000476cc  bl       #0x10018bc60
+0x01000476d0  b        #0x1000473c8
+0x01000476d4  ldr      x8, [x20, #0x20]
+0x01000476d8  b        #0x100047214
+0x01000476dc  bl       #0x1001adb8c  ; -> ___stack_chk_fail
+0x01000476e0  pacibsp  
+0x01000476e4  sub      sp, sp, #0xc0
+0x01000476e8  stp      x28, x27, [sp, #0x60]
+0x01000476ec  stp      x26, x25, [sp, #0x70]
+0x01000476f0  stp      x24, x23, [sp, #0x80]
+0x01000476f4  stp      x22, x21, [sp, #0x90]
+0x01000476f8  stp      x20, x19, [sp, #0xa0]
+0x01000476fc  stp      x29, x30, [sp, #0xb0]
+0x0100047700  add      x29, sp, #0xb0
+0x0100047704  mov      x22, x5
+0x0100047708  mov      x21, x4
+0x010004770c  mov      x20, x3
+0x0100047710  mov      x24, x0
+0x0100047714  bl       #0x1001aea7c  ; -> _objc_retain_x2
+0x0100047718  mov      x19, x0
+0x010004771c  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100047720  mov      x20, x0
+0x0100047724  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x0100047728  mov      x21, x0
+0x010004772c  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x0100047730  mov      x22, x0
+0x0100047734  adrp     x27, #0x100285000
+0x0100047738  ldr      w8, [x27, #0x4d0]
+0x010004773c  cmp      w8, #0x28
+0x0100047740  b.gt     #0x100047788
+0x0100047744  cmn      w8, #1
+0x0100047748  b.eq     #0x100047774
+0x010004774c  stp      x22, x19, [sp]
+0x0100047750  adrp     x0, #0x100285000
+0x0100047754  add      x0, x0, #0x4d0
+0x0100047758  adrp     x1, #0x1001d5000
+0x010004775c  add      x1, x1, #0xe58  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingRequest:existingEndpoint:client:token:]'
+0x0100047760  adrp     x3, #0x1001d5000
+0x0100047764  add      x3, x3, #0xeaa
+0x0100047768  mov      w2, #0x28
+0x010004776c  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x0100047770  b        #0x100047788
+0x0100047774  adrp     x0, #0x100285000
+0x0100047778  add      x0, x0, #0x4d0
+0x010004777c  mov      w1, #0x28
+0x0100047780  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100047784  cbnz     w0, #0x10004774c
+0x0100047788  adrp     x8, #0x100284000
+0x010004778c  add      x0, x8, #0xda0
+0x0100047790  bl       #0x1001bc080  ; [sel pairingEndpoints]
+0x0100047794  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x0100047798  mov      x25, x0
+0x010004779c  mov      x2, x19
+0x01000477a0  bl       #0x1001bbe20  ; [sel objectForKeyedSubscript:]
+0x01000477a4  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000477a8  mov      x23, x0
+0x01000477ac  bl       #0x1001ae99c  ; -> _objc_release_x25
+0x01000477b0  cbz      x23, #0x100047888
+0x01000477b4  mov      x0, x20
+0x01000477b8  bl       #0x1001b8000  ; [sel destination]
+0x01000477bc  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000477c0  mov      x26, x0
+0x01000477c4  bl       #0x1001bc5c0  ; [sel preferredDevice]
+0x01000477c8  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000477cc  mov      x25, x0
+0x01000477d0  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x01000477d4  cbz      x25, #0x1000478c4
+0x01000477d8  mov      x0, x25
+0x01000477dc  bl       #0x1001b9900  ; [sel identifier]
+0x01000477e0  bl       #0x1001ae82c  ; -> _objc_claimAutoreleasedReturnValue
+0x01000477e4  mov      x26, x0
+0x01000477e8  add      x8, sp, #0x18
+0x01000477ec  adrp     x16, #0x100266000
+0x01000477f0  ldr      x16, [x16, #0x90]
+0x01000477f4  mov      x17, x8
+0x01000477f8  movk     x17, #0x6ae1, lsl #48
+0x01000477fc  pacda    x16, x17
+0x0100047800  str      x16, [sp, #0x18]
+0x0100047804  adrp     x9, #0x1001ce000
+0x0100047808  ldr      d0, [x9, #0x9b0]
+0x010004780c  str      d0, [sp, #0x20]
+0x0100047810  add      x8, x8, #0x10
+0x0100047814  adrp     x16, #0x100047000
+0x0100047818  add      x16, x16, #0xa40
+0x010004781c  pacia    x16, x8
+0x0100047820  adrp     x8, #0x100250000
+0x0100047824  add      x8, x8, #0x1c0
+0x0100047828  stp      x16, x8, [sp, #0x28]
+0x010004782c  str      x24, [sp, #0x38]
+0x0100047830  bl       #0x1001aeaac  ; -> _objc_retain_x22
+0x0100047834  str      x0, [sp, #0x40]
+0x0100047838  bl       #0x1001aea6c  ; -> _objc_retain_x19
+0x010004783c  str      x0, [sp, #0x48]
+0x0100047840  bl       #0x1001aea8c  ; -> _objc_retain_x20
+0x0100047844  str      x0, [sp, #0x50]
+0x0100047848  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x010004784c  str      x0, [sp, #0x58]
+0x0100047850  add      x3, sp, #0x18
+0x0100047854  mov      x0, x23
+0x0100047858  mov      x2, x26
+0x010004785c  bl       #0x1001be140  ; [sel sendPAKEClientIdentityFor:completionHandler:]
+0x0100047860  bl       #0x1001ae9ac  ; -> _objc_release_x26
+0x0100047864  ldr      x8, [sp, #0x58]
+0x0100047868  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004786c  ldr      x8, [sp, #0x50]
+0x0100047870  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047874  ldr      x8, [sp, #0x48]
+0x0100047878  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x010004787c  ldr      x8, [sp, #0x40]
+0x0100047880  bl       #0x1001ae9dc  ; -> _objc_release_x8
+0x0100047884  b        #0x100047a08
+0x0100047888  ldr      w8, [x27, #0x4d0]
+0x010004788c  cmp      w8, #0x5a
+0x0100047890  b.gt     #0x100047914
+0x0100047894  cmn      w8, #1
+0x0100047898  b.eq     #0x100047900
+0x010004789c  stp      x22, x19, [sp]
+0x01000478a0  adrp     x0, #0x100285000
+0x01000478a4  add      x0, x0, #0x4d0
+0x01000478a8  adrp     x1, #0x1001d5000
+0x01000478ac  add      x1, x1, #0xe58  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingRequest:existingEndpoint:client:token:]'
+0x01000478b0  adrp     x3, #0x1001d5000
+0x01000478b4  add      x3, x3, #0xee7
+0x01000478b8  mov      w2, #0x5a
+0x01000478bc  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000478c0  b        #0x100047914
+0x01000478c4  ldr      w8, [x27, #0x4d0]
+0x01000478c8  cmp      w8, #0x5a
+0x01000478cc  b.gt     #0x100047998
+0x01000478d0  cmn      w8, #1
+0x01000478d4  b.eq     #0x100047984
+0x01000478d8  stp      x22, x19, [sp]
+0x01000478dc  adrp     x0, #0x100285000
+0x01000478e0  add      x0, x0, #0x4d0
+0x01000478e4  adrp     x1, #0x1001d5000
+0x01000478e8  add      x1, x1, #0xe58  ; str '-[RPNWNetworkAgent(Pairing) resolvePairingRequest:existingEndpoint:client:token:]'
+0x01000478ec  adrp     x3, #0x1001d5000
+0x01000478f0  add      x3, x3, #0xf28
+0x01000478f4  mov      w2, #0x5a
+0x01000478f8  bl       #0x1001ad6ec  ; -> _LogPrintF
+0x01000478fc  b        #0x100047998
+0x0100047900  adrp     x0, #0x100285000
+0x0100047904  add      x0, x0, #0x4d0
+0x0100047908  mov      w1, #0x5a
+0x010004790c  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100047910  cbnz     w0, #0x10004789c
+0x0100047914  mov      w0, #0xffee
+0x0100047918  movk     w0, #0xfffe, lsl #16
+0x010004791c  bl       #0x1001ae43c  ; -> _nw_error_create_error_with_inferred_domain
+0x0100047920  mov      x25, x0
+0x0100047924  adrp     x8, #0x100282000
+0x0100047928  add      x8, x8, #0x5c
+0x010004792c  ldrsw    x8, [x8]
+0x0100047930  add      x8, x24, x8
+0x0100047934  ldr      x0, [x8]
+0x0100047938  mov      x1, x21
+0x010004793c  mov      x2, x25
+0x0100047940  bl       #0x1001ae14c  ; -> _nw_agent_send_error_response
+0x0100047944  adrp     x8, #0x100282000
+0x0100047948  add      x8, x8, #0x60
+0x010004794c  ldrsw    x8, [x8]
+0x0100047950  add      x8, x24, x8
+0x0100047954  ldr      x0, [x8]
+0x0100047958  mov      x2, #0
+0x010004795c  mov      x3, x19
+0x0100047960  bl       #0x1001c08a0  ; [sel setObject:forKeyedSubscript:]
+0x0100047964  adrp     x8, #0x100282000
+0x0100047968  add      x8, x8, #0x64
+0x010004796c  ldrsw    x8, [x8]
+0x0100047970  add      x8, x24, x8
+0x0100047974  ldr      x0, [x8]
+0x0100047978  mov      x2, x19
+0x010004797c  bl       #0x1001bd4e0  ; [sel removeObject:]
+0x0100047980  b        #0x100047a08
+0x0100047984  adrp     x0, #0x100285000
+0x0100047988  add      x0, x0, #0x4d0
+0x010004798c  mov      w1, #0x5a
+0x0100047990  bl       #0x1001adb3c  ; -> __LogCategory_Initialize
+0x0100047994  cbnz     w0, #0x1000478d8
+0x0100047998  mov      w0, #0xffee
+0x010004799c  movk     w0, #0xfffe, lsl #16
+0x01000479a0  bl       #0x1001ae43c  ; -> _nw_error_create_error_with_inferred_domain
+0x01000479a4  mov      x26, x0
+0x01000479a8  adrp     x8, #0x100282000
+0x01000479ac  add      x8, x8, #0x5c
+0x01000479b0  ldrsw    x8, [x8]
+0x01000479b4  add      x8, x24, x8
+0x01000479b8  ldr      x0, [x8]
+0x01000479bc  mov      x1, x21
+0x01000479c0  mov      x2, x26
+0x01000479c4  bl       #0x1001ae14c  ; -> _nw_agent_send_error_response
+0x01000479c8  adrp     x8, #0x100282000
+0x01000479cc  add      x8, x8, #0x60
+0x01000479d0  ldrsw    x8, [x8]
+0x01000479d4  add      x8, x24, x8
+0x01000479d8  ldr      x0, [x8]
+0x01000479dc  mov      x2, #0
+0x01000479e0  mov      x3, x19
+0x01000479e4  bl       #0x1001c08a0  ; [sel setObject:forKeyedSubscript:]
+0x01000479e8  adrp     x8, #0x100282000
+0x01000479ec  add      x8, x8, #0x64
+0x01000479f0  ldrsw    x8, [x8]
+0x01000479f4  add      x8, x24, x8
+0x01000479f8  ldr      x0, [x8]
+0x01000479fc  mov      x2, x19

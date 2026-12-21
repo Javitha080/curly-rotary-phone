@@ -1,0 +1,39 @@
+0x0100173be4  pacibsp  
+0x0100173be8  stp      x29, x30, [sp, #-0x10]!
+0x0100173bec  mov      x29, sp
+0x0100173bf0  adrp     x0, #0x100284000
+0x0100173bf4  add      x0, x0, #0xda0
+0x0100173bf8  bl       #0x1001ae8ec  ; -> _objc_opt_self
+0x0100173bfc  mov      x1, #0
+0x0100173c00  ldp      x29, x30, [sp], #0x10
+0x0100173c04  retab    
+0x0100173c08  pacibsp  
+0x0100173c0c  orr      x29, x29, #0x1000000000000000
+0x0100173c10  sub      sp, sp, #0x30
+0x0100173c14  stp      x21, x19, [sp, #8]
+0x0100173c18  stp      x29, x30, [sp, #0x20]
+0x0100173c1c  add      x16, sp, #0x18
+0x0100173c20  movk     x16, #0xc31a, lsl #48
+0x0100173c24  mov      x17, x22
+0x0100173c28  pacdb    x17, x16
+0x0100173c2c  str      x17, [sp, #0x18]
+0x0100173c30  add      x29, sp, #0x20
+0x0100173c34  ldp      x19, x20, [x20, #0x10]
+0x0100173c38  adrp     x21, #0x1001d3000
+0x0100173c3c  add      x21, x21, #0xeb8
+0x0100173c40  ldr      w0, [x21, #4]
+0x0100173c44  bl       #0x1001af30c  ; -> _swift_task_alloc
+0x0100173c48  mov      x17, x22
+0x0100173c4c  str      x0, [x22, #0x10]
+0x0100173c50  mov      x16, x0
+0x0100173c54  movk     x16, #0xbda2, lsl #48
+0x0100173c58  pacda    x17, x16
+0x0100173c5c  str      x17, [x0]
+0x0100173c60  add      x8, x0, #8
+0x0100173c64  adrp     x16, #0x10003f000
+0x0100173c68  add      x16, x16, #0x9d0
+0x0100173c6c  mov      x17, x8
+0x0100173c70  movk     x17, #0xd707, lsl #48
+0x0100173c74  pacia    x16, x17
+0x0100173c78  str      x16, [x0, #8]
+0x0100173c7c  ldrsw    x8, [x21]

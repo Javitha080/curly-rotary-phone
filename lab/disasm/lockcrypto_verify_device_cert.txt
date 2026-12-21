@@ -1,0 +1,217 @@
+# _lockcrypto_verify_device_cert  0x1002e9d28..0x1002e9fec  (0x2c4 bytes, 177 insns)
+0x1002e9d28: pacibsp  
+0x1002e9d2c: sub      sp, sp, #0xa0
+0x1002e9d30: stp      x26, x25, [sp, #0x50]
+0x1002e9d34: stp      x24, x23, [sp, #0x60]
+0x1002e9d38: stp      x22, x21, [sp, #0x70]
+0x1002e9d3c: stp      x20, x19, [sp, #0x80]
+0x1002e9d40: stp      x29, x30, [sp, #0x90]
+0x1002e9d44: add      x29, sp, #0x90
+0x1002e9d48: mov      x19, x3
+0x1002e9d4c: adrp     x8, #0x1003fb000
+0x1002e9d50: ldr      x8, [x8, #0x4a8]
+0x1002e9d54: ldr      x8, [x8]
+0x1002e9d58: str      x8, [sp, #0x48]
+0x1002e9d5c: str      xzr, [sp, #0x18]
+0x1002e9d60: str      wzr, [sp, #0x14]
+0x1002e9d64: cbz      x0, #0x1002e9e2c
+0x1002e9d68: mov      x21, x1
+0x1002e9d6c: cbz      x1, #0x1002e9e2c
+0x1002e9d70: cbz      x2, #0x1002e9e88
+0x1002e9d74: stp      x0, x21, [sp, #0x30]
+0x1002e9d78: str      x2, [sp, #0x40]
+0x1002e9d7c: adrp     x8, #0x1003fb000
+0x1002e9d80: ldr      x0, [x8, #0x118]
+0x1002e9d84: add      x2, sp, #0x30
+0x1002e9d88: mov      w3, #3
+0x1002e9d8c: bl       #0x10034f9c0  ; -> _objc_msgSend$arrayWithObjects:count:
+0x1002e9d90: mov      x29, x29
+0x1002e9d94: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9d98: mov      x20, x0
+0x1002e9d9c: bl       #0x10034e69c  ; -> IMPORT _SecPolicyCreateiPhoneDeviceCertificate
+0x1002e9da0: mov      x22, x0
+0x1002e9da4: add      x2, sp, #0x18
+0x1002e9da8: mov      x0, x20
+0x1002e9dac: mov      x1, x22
+0x1002e9db0: bl       #0x10034e6ec  ; -> IMPORT _SecTrustCreateWithCertificates
+0x1002e9db4: mov      x21, #0
+0x1002e9db8: cbnz     w0, #0x1002e9ee8
+0x1002e9dbc: ldr      x0, [sp, #0x18]
+0x1002e9dc0: add      x1, sp, #0x14
+0x1002e9dc4: bl       #0x10034e6fc  ; -> IMPORT _SecTrustEvaluate
+0x1002e9dc8: ldr      w25, [sp, #0x14]
+0x1002e9dcc: cbz      w0, #0x1002e9fcc
+0x1002e9dd0: adrp     x8, #0x1003d1000
+0x1002e9dd4: add      x8, x8, #0x120
+0x1002e9dd8: ldr      x23, [x8]
+0x1002e9ddc: ldr      x0, [sp, #0x18]
+0x1002e9de0: bl       #0x10034e6cc  ; -> IMPORT _SecTrustCopyFailureDescription
+0x1002e9de4: mov      x24, x0
+0x1002e9de8: stp      x25, x0, [sp]
+0x1002e9dec: adrp     x0, #0x1003b6000
+0x1002e9df0: add      x0, x0, #0xb9a
+0x1002e9df4: adrp     x5, #0x1003ee000
+0x1002e9df8: add      x5, x5, #0x648  ; STR 'Failed to evaluate trust: %d (%@)'
+0x1002e9dfc: mov      w1, #0x4ce
+0x1002e9e00: mov      x2, x23
+0x1002e9e04: mov      x3, #-1
+0x1002e9e08: mov      x4, #0
+0x1002e9e0c: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e9e10: mov      x29, x29
+0x1002e9e14: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9e18: mov      x23, x0
+0x1002e9e1c: mov      x0, x24
+0x1002e9e20: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e9e24: cbnz     x19, #0x1002e9e74
+0x1002e9e28: b        #0x1002e9f24  ; -> _lockcrypto_verify_device_cert+0x1fc
+0x1002e9e2c: adrp     x8, #0x1003d1000
+0x1002e9e30: add      x8, x8, #0x120
+0x1002e9e34: ldr      x2, [x8]
+0x1002e9e38: adrp     x0, #0x1003b6000
+0x1002e9e3c: add      x0, x0, #0xb9a
+0x1002e9e40: adrp     x5, #0x1003ec000
+0x1002e9e44: add      x5, x5, #0xea8  ; STR 'Invalid input(s).'
+0x1002e9e48: mov      w1, #0x4b3
+0x1002e9e4c: mov      x3, #-1
+0x1002e9e50: mov      x4, #0
+0x1002e9e54: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e9e58: mov      x29, x29
+0x1002e9e5c: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9e60: mov      x23, x0
+0x1002e9e64: mov      x20, #0
+0x1002e9e68: mov      x22, #0
+0x1002e9e6c: mov      x21, #0
+0x1002e9e70: cbz      x19, #0x1002e9f24
+0x1002e9e74: mov      x0, x23
+0x1002e9e78: bl       #0x10034f02c  ; -> IMPORT _objc_retainAutorelease
+0x1002e9e7c: mov      w24, #0
+0x1002e9e80: str      x23, [x19]
+0x1002e9e84: b        #0x1002e9f28  ; -> _lockcrypto_verify_device_cert+0x200
+0x1002e9e88: str      x0, [sp, #0x28]
+0x1002e9e8c: adrp     x22, #0x1003fb000
+0x1002e9e90: ldr      x0, [x22, #0x118]
+0x1002e9e94: add      x2, sp, #0x28
+0x1002e9e98: mov      w3, #1
+0x1002e9e9c: bl       #0x10034f9c0  ; -> _objc_msgSend$arrayWithObjects:count:
+0x1002e9ea0: mov      x29, x29
+0x1002e9ea4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9ea8: mov      x20, x0
+0x1002e9eac: str      x21, [sp, #0x20]
+0x1002e9eb0: ldr      x0, [x22, #0x118]
+0x1002e9eb4: add      x2, sp, #0x20
+0x1002e9eb8: mov      w3, #1
+0x1002e9ebc: bl       #0x10034f9c0  ; -> _objc_msgSend$arrayWithObjects:count:
+0x1002e9ec0: mov      x29, x29
+0x1002e9ec4: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9ec8: mov      x21, x0
+0x1002e9ecc: bl       #0x10034e67c  ; -> IMPORT _SecPolicyCreateFactoryDeviceCertificate
+0x1002e9ed0: mov      x22, x0
+0x1002e9ed4: add      x2, sp, #0x18
+0x1002e9ed8: mov      x0, x20
+0x1002e9edc: mov      x1, x22
+0x1002e9ee0: bl       #0x10034e6ec  ; -> IMPORT _SecTrustCreateWithCertificates
+0x1002e9ee4: cbz      w0, #0x1002e9f94
+0x1002e9ee8: adrp     x8, #0x1003d1000
+0x1002e9eec: add      x8, x8, #0x120
+0x1002e9ef0: ldr      x2, [x8]
+0x1002e9ef4: adrp     x0, #0x1003b6000
+0x1002e9ef8: add      x0, x0, #0xb9a
+0x1002e9efc: adrp     x5, #0x1003ee000
+0x1002e9f00: add      x5, x5, #0x788  ; STR 'Failed to trust.'
+0x1002e9f04: mov      w1, #0x4c1
+0x1002e9f08: mov      x3, #-1
+0x1002e9f0c: mov      x4, #0
+0x1002e9f10: bl       #0x100321bf8  ; -> _createMobileActivationError
+0x1002e9f14: mov      x29, x29
+0x1002e9f18: bl       #0x10034f04c  ; -> IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9f1c: mov      x23, x0
+0x1002e9f20: cbnz     x19, #0x1002e9e74
+0x1002e9f24: mov      w24, #0
+0x1002e9f28: cbz      x22, #0x1002e9f34
+0x1002e9f2c: mov      x0, x22
+0x1002e9f30: bl       #0x10034e29c  ; -> IMPORT _CFRelease
+0x1002e9f34: ldr      x0, [sp, #0x18]
+0x1002e9f38: cbz      x0, #0x1002e9f40
+0x1002e9f3c: bl       #0x10034e29c  ; -> IMPORT _CFRelease
+0x1002e9f40: str      xzr, [sp, #0x18]
+0x1002e9f44: mov      x0, x23
+0x1002e9f48: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e9f4c: mov      x0, x21
+0x1002e9f50: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e9f54: mov      x0, x20
+0x1002e9f58: bl       #0x10034f00c  ; -> IMPORT _objc_release
+0x1002e9f5c: ldr      x8, [sp, #0x48]
+0x1002e9f60: adrp     x9, #0x1003fb000
+0x1002e9f64: ldr      x9, [x9, #0x4a8]
+0x1002e9f68: ldr      x9, [x9]
+0x1002e9f6c: cmp      x9, x8
+0x1002e9f70: b.ne     #0x1002e9fe8
+0x1002e9f74: mov      x0, x24
+0x1002e9f78: ldp      x29, x30, [sp, #0x90]
+0x1002e9f7c: ldp      x20, x19, [sp, #0x80]
+0x1002e9f80: ldp      x22, x21, [sp, #0x70]
+0x1002e9f84: ldp      x24, x23, [sp, #0x60]
+0x1002e9f88: ldp      x26, x25, [sp, #0x50]
+0x1002e9f8c: add      sp, sp, #0xa0
+0x1002e9f90: retab    
+0x1002e9f94: cbz      x21, #0x1002e9dbc
+0x1002e9f98: ldr      x0, [sp, #0x18]
+0x1002e9f9c: mov      x1, x21
+0x1002e9fa0: bl       #0x10034e70c  ; -> IMPORT _SecTrustSetAnchorCertificates
+0x1002e9fa4: cbz      w0, #0x1002e9dbc
+0x1002e9fa8: adrp     x8, #0x1003d1000
+0x1002e9fac: add      x8, x8, #0x120
+0x1002e9fb0: ldr      x2, [x8]
+0x1002e9fb4: adrp     x0, #0x1003b6000
+0x1002e9fb8: add      x0, x0, #0xb9a
+0x1002e9fbc: adrp     x5, #0x1003ee000
+0x1002e9fc0: add      x5, x5, #0x7a8  ; STR 'Failed to set anchor certs.'
+0x1002e9fc4: mov      w1, #0x4c6
+0x1002e9fc8: b        #0x1002e9f08  ; -> _lockcrypto_verify_device_cert+0x1e0
+0x1002e9fcc: mov      x23, #0
+0x1002e9fd0: mov      w24, #1
+0x1002e9fd4: cmp      w25, #1
+0x1002e9fd8: b.eq     #0x1002e9f28
+0x1002e9fdc: cmp      w25, #4
+0x1002e9fe0: b.ne     #0x1002e9dd0
+0x1002e9fe4: b        #0x1002e9f28  ; -> _lockcrypto_verify_device_cert+0x200
+0x1002e9fe8: bl       #0x10034e80c  ; -> IMPORT ___stack_chk_fail
+
+# --- string refs ---
+0x1002e9df8 STR 'Failed to evaluate trust: %d (%@)'
+0x1002e9e44 STR 'Invalid input(s).'
+0x1002e9f00 STR 'Failed to trust.'
+0x1002e9fc0 STR 'Failed to set anchor certs.'
+
+# --- calls ---
+0x1002e9d8c bl _objc_msgSend$arrayWithObjects:count:
+0x1002e9d94 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9d9c bl IMPORT _SecPolicyCreateiPhoneDeviceCertificate
+0x1002e9db0 bl IMPORT _SecTrustCreateWithCertificates
+0x1002e9dc4 bl IMPORT _SecTrustEvaluate
+0x1002e9de0 bl IMPORT _SecTrustCopyFailureDescription
+0x1002e9e0c bl _createMobileActivationError
+0x1002e9e14 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9e20 bl IMPORT _objc_release
+0x1002e9e28 b _lockcrypto_verify_device_cert+0x1fc
+0x1002e9e54 bl _createMobileActivationError
+0x1002e9e5c bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9e78 bl IMPORT _objc_retainAutorelease
+0x1002e9e84 b _lockcrypto_verify_device_cert+0x200
+0x1002e9e9c bl _objc_msgSend$arrayWithObjects:count:
+0x1002e9ea4 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9ebc bl _objc_msgSend$arrayWithObjects:count:
+0x1002e9ec4 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9ecc bl IMPORT _SecPolicyCreateFactoryDeviceCertificate
+0x1002e9ee0 bl IMPORT _SecTrustCreateWithCertificates
+0x1002e9f10 bl _createMobileActivationError
+0x1002e9f18 bl IMPORT _objc_retainAutoreleasedReturnValue
+0x1002e9f30 bl IMPORT _CFRelease
+0x1002e9f3c bl IMPORT _CFRelease
+0x1002e9f48 bl IMPORT _objc_release
+0x1002e9f50 bl IMPORT _objc_release
+0x1002e9f58 bl IMPORT _objc_release
+0x1002e9fa0 bl IMPORT _SecTrustSetAnchorCertificates
+0x1002e9fc8 b _lockcrypto_verify_device_cert+0x1e0
+0x1002e9fe4 b _lockcrypto_verify_device_cert+0x200
+0x1002e9fe8 bl IMPORT ___stack_chk_fail

@@ -1,0 +1,169 @@
+0x0100186550  pacibsp  
+0x0100186554  sub      sp, sp, #0x60
+0x0100186558  stp      x25, x24, [sp, #0x20]
+0x010018655c  stp      x23, x22, [sp, #0x30]
+0x0100186560  stp      x20, x19, [sp, #0x40]
+0x0100186564  stp      x29, x30, [sp, #0x50]
+0x0100186568  add      x29, sp, #0x50
+0x010018656c  mov      x19, x21
+0x0100186570  mov      x23, x1
+0x0100186574  mov      x22, x0
+0x0100186578  mov      x24, #0x16
+0x010018657c  movk     x24, #0xd000, lsl #48
+0x0100186580  lsr      x25, x1, #0x3e
+0x0100186584  cmp      w25, #1
+0x0100186588  b.gt     #0x1001865ac
+0x010018658c  ubfx     x8, x23, #0x30, #8
+0x0100186590  sub      x9, x22, x22, lsl #32
+0x0100186594  asr      x9, x9, #0x20
+0x0100186598  cmp      w25, #0
+0x010018659c  csel     x8, x8, x9, eq
+0x01001865a0  cmp      x8, #0x10
+0x01001865a4  b.eq     #0x1001865c4
+0x01001865a8  b        #0x1001865f0
+0x01001865ac  cmp      w25, #2
+0x01001865b0  b.ne     #0x1001865f0
+0x01001865b4  ldp      x9, x8, [x22, #0x10]
+0x01001865b8  sub      x8, x8, x9
+0x01001865bc  cmp      x8, #0x10
+0x01001865c0  b.ne     #0x1001865f0
+0x01001865c4  lsr      x22, x3, #0x3e
+0x01001865c8  cmp      w22, #1
+0x01001865cc  b.gt     #0x10018664c
+0x01001865d0  ubfx     x8, x3, #0x30, #8
+0x01001865d4  sub      x9, x2, x2, lsl #32
+0x01001865d8  asr      x9, x9, #0x20
+0x01001865dc  cmp      w22, #0
+0x01001865e0  csel     x8, x8, x9, eq
+0x01001865e4  cmp      x8, #0x20
+0x01001865e8  b.ne     #0x100186664
+0x01001865ec  b        #0x1001867d8
+0x01001865f0  mov      x8, #-0x2000000000000000
+0x01001865f4  stp      xzr, x8, [sp, #0x10]
+0x01001865f8  add      x20, sp, #0x10
+0x01001865fc  mov      w0, #0x1f
+0x0100186600  bl       #0x1001b55ec  ; -> _$ss11_StringGutsV4growyySiF
+0x0100186604  ldr      x0, [sp, #0x18]
+0x0100186608  bl       #0x1001b768c  ; -> _swift_bridgeObjectRelease
+0x010018660c  adrp     x8, #0x10021c000
+0x0100186610  add      x8, x8, #0xbb0  ; str 'Bad DeviceIRK length ('
+0x0100186614  sub      x8, x8, #0x20
+0x0100186618  orr      x8, x8, #0x8000000000000000
+0x010018661c  stp      x24, x8, [sp, #0x10]
+0x0100186620  cmp      w25, #1
+0x0100186624  b.gt     #0x100186634
+0x0100186628  cbnz     w25, #0x1001866b4
+0x010018662c  ubfx     x8, x23, #0x30, #8
+0x0100186630  b        #0x1001866bc
+0x0100186634  mov      x8, #0
+0x0100186638  cmp      w25, #2
+0x010018663c  b.ne     #0x1001866bc
+0x0100186640  ldp      x9, x8, [x22, #0x10]
+0x0100186644  sub      x8, x8, x9
+0x0100186648  b        #0x1001866bc
+0x010018664c  cmp      w22, #2
+0x0100186650  b.ne     #0x100186664
+0x0100186654  ldp      x9, x8, [x2, #0x10]
+0x0100186658  sub      x8, x8, x9
+0x010018665c  cmp      x8, #0x20
+0x0100186660  b.eq     #0x1001867d8
+0x0100186664  mov      x23, x3
+0x0100186668  mov      x19, x2
+0x010018666c  mov      x8, #-0x2000000000000000
+0x0100186670  stp      xzr, x8, [sp, #0x10]
+0x0100186674  add      x20, sp, #0x10
+0x0100186678  mov      w0, #0x27
+0x010018667c  bl       #0x1001b55ec  ; -> _$ss11_StringGutsV4growyySiF
+0x0100186680  ldr      x0, [sp, #0x18]
+0x0100186684  bl       #0x1001b768c  ; -> _swift_bridgeObjectRelease
+0x0100186688  adrp     x8, #0x10021c000
+0x010018668c  add      x8, x8, #0xbd0  ; str 'Bad device public key length ('
+0x0100186690  sub      x8, x8, #0x20
+0x0100186694  orr      x8, x8, #0x8000000000000000
+0x0100186698  add      x9, x24, #8
+0x010018669c  stp      x9, x8, [sp, #0x10]
+0x01001866a0  cmp      w22, #1
+0x01001866a4  b.gt     #0x100186714
+0x01001866a8  cbnz     w22, #0x10018672c
+0x01001866ac  ubfx     x8, x23, #0x30, #8
+0x01001866b0  b        #0x100186734
+0x01001866b4  sub      x8, x22, x22, lsl #32
+0x01001866b8  asr      x8, x8, #0x20
+0x01001866bc  str      x8, [sp, #8]
+0x01001866c0  adrp     x0, #0x100272000
+0x01001866c4  ldr      x0, [x0, #0x6f8]
+0x01001866c8  adrp     x1, #0x100272000
+0x01001866cc  ldr      x1, [x1, #0x700]
+0x01001866d0  add      x20, sp, #8
+0x01001866d4  bl       #0x1001b580c  ; -> _$ss23CustomStringConvertibleP11descriptionSSvgTj
+0x01001866d8  mov      x19, x1
+0x01001866dc  add      x20, sp, #0x10
+0x01001866e0  bl       #0x1001b50cc  ; -> _$sSS6appendyySSF
+0x01001866e4  mov      x0, x19
+0x01001866e8  bl       #0x1001b768c  ; -> _swift_bridgeObjectRelease
+0x01001866ec  mov      x0, #0x6220
+0x01001866f0  movk     x0, #0x7479, lsl #16
+0x01001866f4  movk     x0, #0x7365, lsl #32
+0x01001866f8  movk     x0, #0x29, lsl #48
+0x01001866fc  add      x20, sp, #0x10
+0x0100186700  mov      x1, #-0x1900000000000000
+0x0100186704  bl       #0x1001b50cc  ; -> _$sSS6appendyySSF
+0x0100186708  ldp      x20, x22, [sp, #0x10]
+0x010018670c  mov      w23, #0x38
+0x0100186710  b        #0x100186788
+0x0100186714  mov      x8, #0
+0x0100186718  cmp      w22, #2
+0x010018671c  b.ne     #0x100186734
+0x0100186720  ldp      x9, x8, [x19, #0x10]
+0x0100186724  sub      x8, x8, x9
+0x0100186728  b        #0x100186734
+0x010018672c  sub      x8, x19, x19, lsl #32
+0x0100186730  asr      x8, x8, #0x20
+0x0100186734  str      x8, [sp, #8]
+0x0100186738  adrp     x0, #0x100272000
+0x010018673c  ldr      x0, [x0, #0x6f8]
+0x0100186740  adrp     x1, #0x100272000
+0x0100186744  ldr      x1, [x1, #0x700]
+0x0100186748  add      x20, sp, #8
+0x010018674c  bl       #0x1001b580c  ; -> _$ss23CustomStringConvertibleP11descriptionSSvgTj
+0x0100186750  mov      x19, x1
+0x0100186754  add      x20, sp, #0x10
+0x0100186758  bl       #0x1001b50cc  ; -> _$sSS6appendyySSF
+0x010018675c  mov      x0, x19
+0x0100186760  bl       #0x1001b768c  ; -> _swift_bridgeObjectRelease
+0x0100186764  mov      x0, #0x6220
+0x0100186768  movk     x0, #0x7479, lsl #16
+0x010018676c  movk     x0, #0x7365, lsl #32
+0x0100186770  movk     x0, #0x29, lsl #48
+0x0100186774  add      x20, sp, #0x10
+0x0100186778  mov      x1, #-0x1900000000000000
+0x010018677c  bl       #0x1001b50cc  ; -> _$sSS6appendyySSF
+0x0100186780  ldp      x20, x22, [sp, #0x10]
+0x0100186784  mov      w23, #0x3b
+0x0100186788  adrp     x8, #0x10021c000
+0x010018678c  add      x8, x8, #0x960  ; str '/Library/Caches/com.apple.xbs/86E20AFA-E9D6-489C-8D55-4CA188F826E5/TemporaryDirectory.2wyYAz/Sources/Rapport_executables/Rapport/Pairing/RPPairingHelpers.swift'
+0x0100186790  sub      x8, x8, #0x20
+0x0100186794  orr      x25, x8, #0x8000000000000000
+0x0100186798  bl       #0x10011cc20
+0x010018679c  mov      x1, x0
+0x01001867a0  adrp     x0, #0x100263000
+0x01001867a4  add      x0, x0, #0x478
+0x01001867a8  mov      x2, #0
+0x01001867ac  mov      w3, #0
+0x01001867b0  bl       #0x1001b760c  ; -> _swift_allocError
+0x01001867b4  mov      x19, x0
+0x01001867b8  stp      x20, x22, [x1]
+0x01001867bc  add      x8, x24, #0x89
+0x01001867c0  stp      x8, x25, [x1, #0x10]
+0x01001867c4  str      x23, [x1, #0x20]
+0x01001867c8  mov      w8, #1
+0x01001867cc  strb     w8, [x1, #0x28]
+0x01001867d0  mov      x21, x0
+0x01001867d4  bl       #0x1001b7c5c  ; -> _swift_willThrow
+0x01001867d8  mov      x21, x19
+0x01001867dc  ldp      x29, x30, [sp, #0x50]
+0x01001867e0  ldp      x20, x19, [sp, #0x40]
+0x01001867e4  ldp      x23, x22, [sp, #0x30]
+0x01001867e8  ldp      x25, x24, [sp, #0x20]
+0x01001867ec  add      sp, sp, #0x60
+0x01001867f0  retab    

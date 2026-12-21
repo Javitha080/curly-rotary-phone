@@ -1,0 +1,252 @@
+
+=== Options reader 1 (dispatcher) 0x1002e58a0-0x1002e59e0 ===
+  0x1002e58a0  ldur	x8, [x29, #-0x60]
+  0x1002e58a4  adrp	x9, #0x1003fb000
+  0x1002e58a8  ldr	x9, [x9, #0x4a8]
+  0x1002e58ac  ldr	x9, [x9]
+  0x1002e58b0  cmp	x9, x8
+  0x1002e58b4  b.ne	#0x1002e6508
+  0x1002e58b8  add	sp, sp, #0x2e0
+  0x1002e58bc  ldp	x29, x30, [sp, #0x50]
+  0x1002e58c0  ldp	x20, x19, [sp, #0x40]
+  0x1002e58c4  ldp	x22, x21, [sp, #0x30]
+  0x1002e58c8  ldp	x24, x23, [sp, #0x20]
+  0x1002e58cc  ldp	x26, x25, [sp, #0x10]
+  0x1002e58d0  ldp	x28, x27, [sp], #0x60
+  0x1002e58d4  retab	
+  0x1002e58d8  ldur	x0, [x29, #-0x88]
+  0x1002e58dc  str	x0, [sp, #0x20]
+  0x1002e58e0  bl	#0x10033a108  ; _isNSDictionary
+  0x1002e58e4  mov	x29, x29
+  0x1002e58e8  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e58ec  cmp	x0, #0
+  0x1002e58f0  cset	w21, eq
+  0x1002e58f4  bl	#0x10034f00c  ; _objc_release
+  0x1002e58f8  cbnz	w21, #0x1002e59f8
+  0x1002e58fc  adrp	x8, #0x1003d1000
+  0x1002e5900  add	x8, x8, #0x550  ; cfstr 'Command'
+  0x1002e5904  ldr	x21, [x8]  ; cfstr 'Command'
+  0x1002e5908  ldr	x0, [sp, #0x20]
+  0x1002e590c  mov	x2, x21
+  0x1002e5910  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002e5914  mov	x29, x29
+  0x1002e5918  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e591c  str	x0, [sp, #0x28]
+  0x1002e5920  ldr	x0, [sp, #0x28]
+  0x1002e5924  bl	#0x100002480  ; _isNSString
+  0x1002e5928  mov	x29, x29
+  0x1002e592c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5930  cmp	x0, #0
+  0x1002e5934  cset	w22, eq
+  0x1002e5938  bl	#0x10034f00c  ; _objc_release
+  0x1002e593c  cbnz	w22, #0x1002e5a5c
+  0x1002e5940  adrp	x8, #0x1003d1000
+  0x1002e5944  add	x8, x8, #0x428  ; cfstr 'Options'
+  0x1002e5948  ldr	x21, [x8]  ; cfstr 'Options'
+  0x1002e594c  ldr	x0, [sp, #0x20]
+  0x1002e5950  mov	x2, x21
+  0x1002e5954  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002e5958  mov	x29, x29
+  0x1002e595c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5960  str	x0, [sp, #0x18]
+  0x1002e5964  ldr	x0, [sp, #0x18]
+  0x1002e5968  cbz	x0, #0x1002e5ac4
+  0x1002e596c  bl	#0x10033a108  ; _isNSDictionary
+  0x1002e5970  mov	x29, x29
+  0x1002e5974  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5978  cmp	x0, #0
+  0x1002e597c  cset	w22, eq
+  0x1002e5980  bl	#0x10034f00c  ; _objc_release
+  0x1002e5984  tbnz	w22, #0, #0x1002e5c98
+  0x1002e5988  adrp	x8, #0x1003d1000
+  0x1002e598c  add	x8, x8, #0x438  ; cfstr 'FactoryActivation'
+  0x1002e5990  ldr	x21, [x8]  ; cfstr 'FactoryActivation'
+  0x1002e5994  ldr	x0, [sp, #0x18]
+  0x1002e5998  mov	x2, x21
+  0x1002e599c  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002e59a0  mov	x29, x29
+  0x1002e59a4  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e59a8  mov	x22, x0
+  0x1002e59ac  bl	#0x10000240c  ; _isNSNumber
+  0x1002e59b0  mov	x29, x29
+  0x1002e59b4  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e59b8  mov	x23, x0
+  0x1002e59bc  bl	#0x10034f00c  ; _objc_release
+  0x1002e59c0  mov	x0, x22
+  0x1002e59c4  bl	#0x10034f00c  ; _objc_release
+  0x1002e59c8  cbz	x23, #0x1002e5ac4
+  0x1002e59cc  ldr	x0, [sp, #0x18]
+  0x1002e59d0  mov	x2, x21
+  0x1002e59d4  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002e59d8  mov	x29, x29
+  0x1002e59dc  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+
+=== Options reader 2 0x1002ed5a0-0x1002ed680 ===
+  0x1002ed5a0  bl	#0x1002e1788  ; _data_ark_set
+  0x1002ed5a4  mov	x0, x21
+  0x1002ed5a8  bl	#0x10034f00c  ; _objc_release
+  0x1002ed5ac  adrp	x8, #0x1003d1000
+  0x1002ed5b0  add	x8, x8, #0x550  ; cfstr 'Command'
+  0x1002ed5b4  ldr	x20, [x8]  ; cfstr 'Command'
+  0x1002ed5b8  mov	x0, x23
+  0x1002ed5bc  mov	x2, x20
+  0x1002ed5c0  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002ed5c4  mov	x29, x29
+  0x1002ed5c8  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002ed5cc  mov	x27, x0
+  0x1002ed5d0  bl	#0x100002480  ; _isNSString
+  0x1002ed5d4  mov	x29, x29
+  0x1002ed5d8  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002ed5dc  mov	x21, x0
+  0x1002ed5e0  bl	#0x10034f00c  ; _objc_release
+  0x1002ed5e4  stp	x27, x26, [sp, #0x18]
+  0x1002ed5e8  cbz	x21, #0x1002ed82c
+  0x1002ed5ec  adrp	x8, #0x1003d1000
+  0x1002ed5f0  add	x8, x8, #0x428  ; cfstr 'Options'
+  0x1002ed5f4  ldr	x20, [x8]  ; cfstr 'Options'
+  0x1002ed5f8  mov	x0, x23
+  0x1002ed5fc  mov	x2, x20
+  0x1002ed600  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002ed604  mov	x29, x29
+  0x1002ed608  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002ed60c  str	x0, [sp, #0x10]
+  0x1002ed610  cbz	x0, #0x1002ed62c
+  0x1002ed614  bl	#0x10033a108  ; _isNSDictionary
+  0x1002ed618  mov	x29, x29
+  0x1002ed61c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002ed620  mov	x21, x0
+  0x1002ed624  bl	#0x10034f00c  ; _objc_release
+  0x1002ed628  cbz	x21, #0x1002ed884
+  0x1002ed62c  adrp	x20, #0x1003b7000
+  0x1002ed630  add	x20, x20, #0x448  ; str 'bridge_init_server_block_invoke_2'
+  0x1002ed634  stp	x26, x27, [sp]
+  0x1002ed638  adrp	x2, #0x1003ee000
+  0x1002ed63c  add	x2, x2, #0x188
+  0x1002ed640  mov	x0, x20
+  0x1002ed644  mov	w1, #0
+  0x1002ed648  bl	#0x1002d7aec  ; _maLog
+  0x1002ed64c  adrp	x8, #0x1003d1000
+  0x1002ed650  add	x8, x8, #0x640  ; cfstr 'Error'
+  0x1002ed654  ldr	x0, [x8]  ; cfstr 'Error'
+  0x1002ed658  bl	#0x10034f01c  ; _objc_retain
+  0x1002ed65c  mov	x26, x0
+  0x1002ed660  adrp	x8, #0x1003d1000
+  0x1002ed664  add	x8, x8, #0x120  ; cfstr 'com.apple.MobileActivation.ErrorDomain'
+  0x1002ed668  ldr	x2, [x8]  ; cfstr 'com.apple.MobileActivation.ErrorDomain'
+  0x1002ed66c  str	x27, [sp]
+  0x1002ed670  adrp	x5, #0x1003ee000
+  0x1002ed674  add	x5, x5, #0x2a8
+  0x1002ed678  mov	x0, x20
+  0x1002ed67c  mov	w1, #0x1b0
+
+=== Options reader 3 0x10031c6f0-0x10031c7c0 ===
+  0x10031c6f0  mov	x19, x0
+  0x10031c6f4  cbz	x24, #0x10031c9cc
+  0x10031c6f8  adrp	x8, #0x1003d1000
+  0x10031c6fc  add	x8, x8, #0x798  ; cfstr 'BIKData'
+  0x10031c700  ldr	x3, [x8]  ; cfstr 'BIKData'
+  0x10031c704  mov	x0, x22
+  0x10031c708  mov	x2, x24
+  0x10031c70c  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10031c710  adrp	x8, #0x1003d1000
+  0x10031c714  add	x8, x8, #0x600  ; cfstr 'CreateVMHostKeyAttestationRequest'
+  0x10031c718  ldr	x2, [x8]  ; cfstr 'CreateVMHostKeyAttestationRequest'
+  0x10031c71c  adrp	x8, #0x1003d1000
+  0x10031c720  add	x8, x8, #0x550  ; cfstr 'Command'
+  0x10031c724  ldr	x3, [x8]  ; cfstr 'Command'
+  0x10031c728  mov	x0, x23
+  0x10031c72c  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10031c730  adrp	x8, #0x1003d1000
+  0x10031c734  add	x8, x8, #0x648  ; cfstr 'Value'
+  0x10031c738  ldr	x20, [x8]  ; cfstr 'Value'
+  0x10031c73c  mov	x0, x23
+  0x10031c740  mov	x2, x21
+  0x10031c744  mov	x3, x20
+  0x10031c748  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10031c74c  adrp	x8, #0x1003d1000
+  0x10031c750  add	x8, x8, #0x428  ; cfstr 'Options'
+  0x10031c754  ldr	x3, [x8]  ; cfstr 'Options'
+  0x10031c758  mov	x0, x23
+  0x10031c75c  mov	x2, x22
+  0x10031c760  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10031c764  str	x19, [sp, #0x30]
+  0x10031c768  add	x1, sp, #0x30
+  0x10031c76c  mov	x0, x23
+  0x10031c770  bl	#0x1003273b8  ; _libavp_send_host_message
+  0x10031c774  mov	x29, x29
+  0x10031c778  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10031c77c  mov	x26, x0
+  0x10031c780  ldr	x0, [sp, #0x30]
+  0x10031c784  bl	#0x10034f01c  ; _objc_retain
+  0x10031c788  mov	x25, x0
+  0x10031c78c  mov	x0, x19
+  0x10031c790  bl	#0x10034f00c  ; _objc_release
+  0x10031c794  mov	x0, x26
+  0x10031c798  bl	#0x10033a108  ; _isNSDictionary
+  0x10031c79c  mov	x29, x29
+  0x10031c7a0  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10031c7a4  mov	x19, x0
+  0x10031c7a8  bl	#0x10034f00c  ; _objc_release
+  0x10031c7ac  cbz	x19, #0x10031ca14
+  0x10031c7b0  adrp	x8, #0x1003d1000
+  0x10031c7b4  add	x8, x8, #0x640  ; cfstr 'Error'
+  0x10031c7b8  ldr	x2, [x8]  ; cfstr 'Error'
+  0x10031c7bc  mov	x0, x26
+
+=== _handle_activate option reads 0x1002fd0f0-0x1002fd1d0 ===
+  0x1002fd0f0  b	#0x1002fd160
+  0x1002fd0f4  mov	w20, #0
+  0x1002fd0f8  adrp	x8, #0x1003d1000
+  0x1002fd0fc  add	x8, x8, #0x840  ; cfstr 'DSPExpirationDate'
+  0x1002fd100  ldr	x21, [x8]  ; cfstr 'DSPExpirationDate'
+  0x1002fd104  mov	x0, x19
+  0x1002fd108  mov	x2, x21
+  0x1002fd10c  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002fd110  mov	x29, x29
+  0x1002fd114  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd118  mov	x22, x0
+  0x1002fd11c  bl	#0x100002480  ; _isNSString
+  0x1002fd120  mov	x29, x29
+  0x1002fd124  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd128  mov	x23, x0
+  0x1002fd12c  bl	#0x10034f00c  ; _objc_release
+  0x1002fd130  mov	x0, x22
+  0x1002fd134  bl	#0x10034f00c  ; _objc_release
+  0x1002fd138  str	x19, [sp, #0x68]
+  0x1002fd13c  cbz	x23, #0x1002fd15c
+  0x1002fd140  mov	x0, x19
+  0x1002fd144  mov	x2, x21
+  0x1002fd148  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002fd14c  mov	x29, x29
+  0x1002fd150  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd154  str	x0, [sp, #0x98]
+  0x1002fd158  b	#0x1002fd160
+  0x1002fd15c  str	xzr, [sp, #0x98]
+  0x1002fd160  adrp	x8, #0x1003d1000
+  0x1002fd164  add	x8, x8, #0x6a0  ; cfstr 'UseFactoryCertificates'
+  0x1002fd168  ldr	x21, [x8]  ; cfstr 'UseFactoryCertificates'
+  0x1002fd16c  mov	x0, x27
+  0x1002fd170  mov	x2, x21
+  0x1002fd174  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002fd178  mov	x29, x29
+  0x1002fd17c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd180  mov	x22, x0
+  0x1002fd184  bl	#0x10000240c  ; _isNSNumber
+  0x1002fd188  mov	x29, x29
+  0x1002fd18c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd190  adrp	x28, #0x1003d1000
+  0x1002fd194  add	x28, x28, #0x6a8  ; cfstr 'UseEnhancedValidation'
+  0x1002fd198  adrp	x19, #0x1003d1000
+  0x1002fd19c  add	x19, x19, #0x6c0  ; cfstr 'UseEnhancedValidationWithVersionCheck'
+  0x1002fd1a0  cbz	x0, #0x1002fd348
+  0x1002fd1a4  mov	x23, x0
+  0x1002fd1a8  mov	x0, x27
+  0x1002fd1ac  mov	x2, x21
+  0x1002fd1b0  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002fd1b4  mov	x29, x29
+  0x1002fd1b8  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002fd1bc  mov	x24, x0
+  0x1002fd1c0  bl	#0x10034fac0  ; _objc_msgSend$boolValue
+  0x1002fd1c4  mov	x25, x0
+  0x1002fd1c8  mov	x0, x24
+  0x1002fd1cc  bl	#0x10034f00c  ; _objc_release

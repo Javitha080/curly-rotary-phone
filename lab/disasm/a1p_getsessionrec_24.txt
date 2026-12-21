@@ -1,0 +1,118 @@
+0x01003213fc  7f2303d5   pacibsp  
+0x0100321400  ff8301d1   sub      sp, sp, #0x60
+0x0100321404  fa6701a9   stp      x26, x25, [sp, #0x10]
+0x0100321408  f85f02a9   stp      x24, x23, [sp, #0x20]
+0x010032140c  f65703a9   stp      x22, x21, [sp, #0x30]
+0x0100321410  f44f04a9   stp      x20, x19, [sp, #0x40]
+0x0100321414  fd7b05a9   stp      x29, x30, [sp, #0x50]
+0x0100321418  fd430191   add      x29, sp, #0x50
+0x010032141c  f40301aa   mov      x20, x1
+0x0100321420  ffb60094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100321424  f30300aa   mov      x19, x0
+0x0100321428  400500b4   cbz      x0, #0x1003214d0
+0x010032142c  c80600d0   adrp     x8, #0x1003fb000
+0x0100321430  002541f9   ldr      x0, [x8, #0x248]
+0x0100321434  ff0700f9   str      xzr, [sp, #8]
+0x0100321438  e5230091   add      x5, sp, #8
+0x010032143c  e20313aa   mov      x2, x19
+0x0100321440  030080d2   mov      x3, #0
+0x0100321444  040080d2   mov      x4, #0
+0x0100321448  bec00094   bl       #0x100351740  ; -> _objc_msgSend$propertyListWithData:options:format:error:
+0x010032144c  fd031daa   mov      x29, x29
+0x0100321450  ffb60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321454  f60300aa   mov      x22, x0
+0x0100321458  e00740f9   ldr      x0, [sp, #8]
+0x010032145c  f0b60094   bl       #0x10034f01c  ; -> _objc_retain
+0x0100321460  f50300aa   mov      x21, x0
+0x0100321464  e00316aa   mov      x0, x22
+0x0100321468  28630094   bl       #0x10033a108
+0x010032146c  fd031daa   mov      x29, x29
+0x0100321470  f7b60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321474  f70300aa   mov      x23, x0
+0x0100321478  e5b60094   bl       #0x10034f00c  ; -> _objc_release
+0x010032147c  170500b4   cbz      x23, #0x10032151c
+0x0100321480  88050090   adrp     x8, #0x1003d1000
+0x0100321484  08611891   add      x8, x8, #0x618
+0x0100321488  020140f9   ldr      x2, [x8]
+0x010032148c  e00316aa   mov      x0, x22
+0x0100321490  44c00094   bl       #0x1003515a0  ; -> _objc_msgSend$objectForKeyedSubscript:
+0x0100321494  fd031daa   mov      x29, x29
+0x0100321498  edb60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010032149c  f70300aa   mov      x23, x0
+0x01003214a0  1a630094   bl       #0x10033a108
+0x01003214a4  fd031daa   mov      x29, x29
+0x01003214a8  e9b60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x01003214ac  f80300aa   mov      x24, x0
+0x01003214b0  d7b60094   bl       #0x10034f00c  ; -> _objc_release
+0x01003214b4  b80300b4   cbz      x24, #0x100321528
+0x01003214b8  e00317aa   mov      x0, x23
+0x01003214bc  d8b60094   bl       #0x10034f01c  ; -> _objc_retain
+0x01003214c0  f80300aa   mov      x24, x0
+0x01003214c4  f70300aa   mov      x23, x0
+0x01003214c8  540500b5   cbnz     x20, #0x100321570
+0x01003214cc  2d000014   b        #0x100321580
+0x01003214d0  88050090   adrp     x8, #0x1003d1000
+0x01003214d4  08810491   add      x8, x8, #0x120
+0x01003214d8  020140f9   ldr      x2, [x8]
+0x01003214dc  c00400f0   adrp     x0, #0x1003bc000
+0x01003214e0  004c1191   add      x0, x0, #0x453  ; cstr 'getSessionActivationRecordFromData'
+0x01003214e4  450600f0   adrp     x5, #0x1003ec000
+0x01003214e8  a5201891   add      x5, x5, #0x608  ; CFSTR 'Invalid input.'
+0x01003214ec  c10e8052   mov      w1, #0x76
+0x01003214f0  23008092   mov      x3, #-2
+0x01003214f4  040080d2   mov      x4, #0
+0x01003214f8  c0010094   bl       #0x100321bf8
+0x01003214fc  fd031daa   mov      x29, x29
+0x0100321500  d3b60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100321504  f50300aa   mov      x21, x0
+0x0100321508  180080d2   mov      x24, #0
+0x010032150c  160080d2   mov      x22, #0
+0x0100321510  170080d2   mov      x23, #0
+0x0100321514  f40200b5   cbnz     x20, #0x100321570
+0x0100321518  1a000014   b        #0x100321580
+0x010032151c  180080d2   mov      x24, #0
+0x0100321520  940200b5   cbnz     x20, #0x100321570
+0x0100321524  17000014   b        #0x100321580
+0x0100321528  88050090   adrp     x8, #0x1003d1000
+0x010032152c  08810491   add      x8, x8, #0x120
+0x0100321530  020140f9   ldr      x2, [x8]
+0x0100321534  c00400f0   adrp     x0, #0x1003bc000
+0x0100321538  004c1191   add      x0, x0, #0x453  ; cstr 'getSessionActivationRecordFromData'
+0x010032153c  850600b0   adrp     x5, #0x1003f2000
+0x0100321540  a5a03591   add      x5, x5, #0xd68  ; CFSTR 'Input data is missing activation record.'
+0x0100321544  21108052   mov      w1, #0x81
+0x0100321548  03008092   mov      x3, #-1
+0x010032154c  040080d2   mov      x4, #0
+0x0100321550  aa010094   bl       #0x100321bf8
+0x0100321554  fd031daa   mov      x29, x29
+0x0100321558  bdb60094   bl       #0x10034f04c  ; -> _objc_retainAutoreleasedReturnValue
+0x010032155c  f90300aa   mov      x25, x0
+0x0100321560  e00315aa   mov      x0, x21
+0x0100321564  aab60094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321568  f50319aa   mov      x21, x25
+0x010032156c  b40000b4   cbz      x20, #0x100321580
+0x0100321570  980000b5   cbnz     x24, #0x100321580
+0x0100321574  e00315aa   mov      x0, x21
+0x0100321578  adb60094   bl       #0x10034f02c  ; -> _objc_retainAutorelease
+0x010032157c  950200f9   str      x21, [x20]
+0x0100321580  e00318aa   mov      x0, x24
+0x0100321584  aeb60094   bl       #0x10034f03c  ; -> _objc_retainAutoreleaseReturnValue
+0x0100321588  e00317aa   mov      x0, x23
+0x010032158c  a0b60094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321590  e00316aa   mov      x0, x22
+0x0100321594  9eb60094   bl       #0x10034f00c  ; -> _objc_release
+0x0100321598  e00318aa   mov      x0, x24
+0x010032159c  9cb60094   bl       #0x10034f00c  ; -> _objc_release
+0x01003215a0  e00315aa   mov      x0, x21
+0x01003215a4  9ab60094   bl       #0x10034f00c  ; -> _objc_release
+0x01003215a8  e00313aa   mov      x0, x19
+0x01003215ac  98b60094   bl       #0x10034f00c  ; -> _objc_release
+0x01003215b0  e00318aa   mov      x0, x24
+0x01003215b4  fd7b45a9   ldp      x29, x30, [sp, #0x50]
+0x01003215b8  f44f44a9   ldp      x20, x19, [sp, #0x40]
+0x01003215bc  f65743a9   ldp      x22, x21, [sp, #0x30]
+0x01003215c0  f85f42a9   ldp      x24, x23, [sp, #0x20]
+0x01003215c4  fa6741a9   ldp      x26, x25, [sp, #0x10]
+0x01003215c8  ff830191   add      sp, sp, #0x60
+0x01003215cc  ff0f5fd6   retab    
+

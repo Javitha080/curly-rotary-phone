@@ -1,0 +1,62 @@
+; section=__TEXT,__text
+0x0100192e00  a00700f0   adrp     x0, #0x100289000
+0x0100192e04  00600f91   add      x0, x0, #0x3d8
+0x0100192e08  e10500f0   adrp     x1, #0x100251000
+0x0100192e0c  21202a91   add      x1, x1, #0xa88
+0x0100192e10  cb6b0014   b        #0x1001add3c   ; -> _dispatch_once
+0x0100192e14  a00700f0   adrp     x0, #0x100289000
+0x0100192e18  00a00f91   add      x0, x0, #0x3e8
+0x0100192e1c  e10500f0   adrp     x1, #0x100251000
+0x0100192e20  21a02a91   add      x1, x1, #0xaa8
+0x0100192e24  c66b0014   b        #0x1001add3c   ; -> _dispatch_once
+0x0100192e28  e9d9f917   b        #0x1000095cc
+0x0100192e2c  a00700f0   adrp     x0, #0x100289000
+0x0100192e30  00001091   add      x0, x0, #0x400
+0x0100192e34  e10500f0   adrp     x1, #0x100251000
+0x0100192e38  21a02b91   add      x1, x1, #0xae8
+0x0100192e3c  c06b0014   b        #0x1001add3c   ; -> _dispatch_once
+0x0100192e40  a00700f0   adrp     x0, #0x100289000
+0x0100192e44  00201091   add      x0, x0, #0x408
+0x0100192e48  e10500f0   adrp     x1, #0x100251000
+0x0100192e4c  21202c91   add      x1, x1, #0xb08
+0x0100192e50  bb6b0014   b        #0x1001add3c   ; -> _dispatch_once
+0x0100192e54  a00700f0   adrp     x0, #0x100289000
+0x0100192e58  00c01091   add      x0, x0, #0x430
+0x0100192e5c  e10500f0   adrp     x1, #0x100251000
+0x0100192e60  21a02c91   add      x1, x1, #0xb28
+0x0100192e64  b66b0014   b        #0x1001add3c   ; -> _dispatch_once
+0x0100192e68  7f2303d5   pacibsp  
+0x0100192e6c  ff4301d1   sub      sp, sp, #0x50
+0x0100192e70  f65702a9   stp      x22, x21, [sp, #0x20]
+0x0100192e74  f44f03a9   stp      x20, x19, [sp, #0x30]
+0x0100192e78  fd7b04a9   stp      x29, x30, [sp, #0x40]
+0x0100192e7c  fd030191   add      x29, sp, #0x40
+0x0100192e80  f30302aa   mov      x19, x2
+0x0100192e84  280600d0   adrp     x8, #0x100258000
+0x0100192e88  08012d91   add      x8, x8, #0xb40
+0x0100192e8c  1f0000f1   cmp      x0, #0
+0x0100192e90  1501809a   csel     x21, x8, x0, eq
+0x0100192e94  880600f0   adrp     x8, #0x100265000
+0x0100192e98  003145f9   ldr      x0, [x8, #0xa60]
+0x0100192e9c  e20301aa   mov      x2, x1
+0x0100192ea0  80910094   bl       #0x1001b74a0
+0x0100192ea4  f40300aa   mov      x20, x0
+0x0100192ea8  601e0012   and      w0, w19, #0xff
+0x0100192eac  b86f0094   bl       #0x1001aed8c   ; -> _strerror
+0x0100192eb0  681e4092   and      x8, x19, #0xff
+0x0100192eb4  e80301a9   stp      x8, x0, [sp, #0x10]
+0x0100192eb8  f55300a9   stp      x21, x20, [sp]
+0x0100192ebc  800700f0   adrp     x0, #0x100285000
+0x0100192ec0  00202691   add      x0, x0, #0x988
+0x0100192ec4  a10200d0   adrp     x1, #0x1001e8000
+0x0100192ec8  21402e91   add      x1, x1, #0xb90
+0x0100192ecc  a30200d0   adrp     x3, #0x1001e8000
+0x0100192ed0  63142f91   add      x3, x3, #0xbc5
+0x0100192ed4  c2038052   mov      w2, #0x1e
+0x0100192ed8  056a0094   bl       #0x1001ad6ec   ; -> _LogPrintF
+0x0100192edc  fd7b44a9   ldp      x29, x30, [sp, #0x40]
+0x0100192ee0  f44f43a9   ldp      x20, x19, [sp, #0x30]
+0x0100192ee4  f65742a9   ldp      x22, x21, [sp, #0x20]
+0x0100192ee8  ff430191   add      sp, sp, #0x50
+0x0100192eec  ff0f5fd6   retab    
+

@@ -1,0 +1,281 @@
+
+=== (1) dispatcher slot ref 0x1002e5dc0-0x1002e5f00 ===
+  0x1002e5dc0  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5dc4  mov	x22, x0
+  0x1002e5dc8  add	x8, sp, #0x138
+  0x1002e5dcc  adrp	x16, #0x1003fb000
+  0x1002e5dd0  ldr	x16, [x16, #0x498]  ; global 0x1003fb498
+  0x1002e5dd4  mov	x17, x8
+  0x1002e5dd8  movk	x17, #0x6ae1, lsl #48
+  0x1002e5ddc  pacda	x16, x17
+  0x1002e5de0  str	x16, [sp, #0x138]
+  0x1002e5de4  adrp	x9, #0x100353000
+  0x1002e5de8  ldr	d0, [x9, #0x8a0]
+  0x1002e5dec  str	d0, [sp, #0x140]
+  0x1002e5df0  add	x8, x8, #0x10
+  0x1002e5df4  adrp	x16, #0x1002e6000
+  0x1002e5df8  add	x16, x16, #0x8d8
+  0x1002e5dfc  pacia	x16, x8
+  0x1002e5e00  adrp	x8, #0x1003d0000
+  0x1002e5e04  add	x8, x8, #0x358
+  0x1002e5e08  stp	x16, x8, [sp, #0x148]
+  0x1002e5e0c  sub	x8, x29, #0xe8
+  0x1002e5e10  sub	x9, x29, #0xb8
+  0x1002e5e14  stp	x8, x9, [sp, #0x160]
+  0x1002e5e18  ldr	x8, [sp, #0x30]
+  0x1002e5e1c  str	x8, [sp, #0x170]
+  0x1002e5e20  mov	x0, x19
+  0x1002e5e24  bl	#0x10034f01c  ; _objc_retain
+  0x1002e5e28  str	x0, [sp, #0x158]
+  0x1002e5e2c  add	x3, sp, #0x138
+  0x1002e5e30  mov	x0, x21
+  0x1002e5e34  mov	x2, x22
+  0x1002e5e38  bl	#0x1003508c0  ; _objc_msgSend$handleActivationInfo:withCompletionBlock:
+  0x1002e5e3c  mov	x0, x22
+  0x1002e5e40  bl	#0x10034f00c  ; _objc_release
+  0x1002e5e44  mov	x22, #0
+  0x1002e5e48  mov	x23, #0
+  0x1002e5e4c  mov	x28, #0
+  0x1002e5e50  mov	x21, #0
+  0x1002e5e54  ldr	x0, [sp, #0x158]
+  0x1002e5e58  mov	x25, x24
+  0x1002e5e5c  b	#0x1002e5c8c
+  0x1002e5e60  adrp	x8, #0x1003d1000
+  0x1002e5e64  add	x8, x8, #0x560  ; slot 'HandleActivationInfoRequest'
+  0x1002e5e68  ldr	x2, [x8]  ; slot 'HandleActivationInfoRequest'
+  0x1002e5e6c  ldr	x0, [sp, #0x28]
+  0x1002e5e70  bl	#0x100350ea0  ; _objc_msgSend$isEqualToString:
+  0x1002e5e74  cbz	w0, #0x1002e5f8c
+  0x1002e5e78  adrp	x8, #0x1003d1000
+  0x1002e5e7c  add	x8, x8, #0x648  ; slot '∩┐╜∩┐╜∩┐╜∩┐╜'
+  0x1002e5e80  ldr	x21, [x8]  ; slot '∩┐╜∩┐╜∩┐╜∩┐╜'
+  0x1002e5e84  ldr	x0, [sp, #0x20]
+  0x1002e5e88  mov	x2, x21
+  0x1002e5e8c  bl	#0x1003515a0  ; _objc_msgSend$objectForKeyedSubscript:
+  0x1002e5e90  mov	x29, x29
+  0x1002e5e94  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5e98  mov	x26, x0
+  0x1002e5e9c  bl	#0x10033a108  ; _isNSDictionary
+  0x1002e5ea0  mov	x29, x29
+  0x1002e5ea4  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5ea8  cmp	x0, #0
+  0x1002e5eac  cset	w22, eq
+  0x1002e5eb0  bl	#0x10034f00c  ; _objc_release
+  0x1002e5eb4  cbnz	w22, #0x1002e62a8
+  0x1002e5eb8  adrp	x8, #0x1003d1000
+  0x1002e5ebc  add	x8, x8, #0x618  ; slot 'ActivationRecord'
+  0x1002e5ec0  ldr	x21, [x20, #0x20]
+  0x1002e5ec4  ldr	x8, [x8]  ; slot 'ActivationRecord'
+  0x1002e5ec8  stp	x8, x26, [x29, #-0x80]
+  0x1002e5ecc  adrp	x8, #0x1003fb000
+  0x1002e5ed0  ldr	x0, [x8, #0x138]  ; global 0x1003fb138
+  0x1002e5ed4  sub	x2, x29, #0x78
+  0x1002e5ed8  sub	x3, x29, #0x80
+  0x1002e5edc  mov	w4, #1
+  0x1002e5ee0  bl	#0x100350540  ; _objc_msgSend$dictionaryWithObjects:forKeys:count:
+  0x1002e5ee4  mov	x29, x29
+  0x1002e5ee8  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x1002e5eec  mov	x22, x0
+  0x1002e5ef0  add	x8, sp, #0xf8
+  0x1002e5ef4  adrp	x16, #0x1003fb000
+  0x1002e5ef8  ldr	x16, [x16, #0x498]  ; global 0x1003fb498
+  0x1002e5efc  mov	x17, x8
+  dispatcher site enclosing fn start: 0x1002e55c0
+
+=== (2) caller 0x10032d0f4 0x10032cfe4-0x10032d124 ===
+  0x10032cfe4  mov	x0, x24
+  0x10032cfe8  bl	#0x10034f01c  ; _objc_retain
+  0x10032cfec  mov	x23, x0
+  0x10032cff0  mov	x0, x23
+  0x10032cff4  mov	x2, x24
+  0x10032cff8  bl	#0x100350ea0  ; _objc_msgSend$isEqualToString:
+  0x10032cffc  tbz	w0, #0, #0x10032d280
+  0x10032d000  adrp	x8, #0x1003fb000
+  0x10032d004  ldr	x0, [x8, #0x160]  ; global 0x1003fb160
+  0x10032d008  bl	#0x10034ef1c  ; _objc_alloc_init
+  0x10032d00c  mov	x24, x0
+  0x10032d010  cbz	x0, #0x10032d2c8
+  0x10032d014  adrp	x8, #0x1003d1000
+  0x10032d018  add	x8, x8, #0x6a0  ; slot 'UseFactoryCertificates'
+  0x10032d01c  ldr	x3, [x8]  ; slot 'UseFactoryCertificates'
+  0x10032d020  adrp	x2, #0x1003fb000
+  0x10032d024  ldr	x2, [x2, #0x198]  ; global 0x1003fb198
+  0x10032d028  mov	x0, x24
+  0x10032d02c  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10032d030  mov	x0, x22
+  0x10032d034  bl	#0x10034f700  ; _objc_msgSend$activationNonce
+  0x10032d038  mov	x29, x29
+  0x10032d03c  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032d040  mov	x25, x0
+  0x10032d044  cbz	x0, #0x10032d308
+  0x10032d048  mov	x0, x22
+  0x10032d04c  mov	x2, #0
+  0x10032d050  bl	#0x100351aa0  ; _objc_msgSend$setActivationNonce:
+  0x10032d054  mov	x0, x22
+  0x10032d058  bl	#0x10034f720  ; _objc_msgSend$activationSessionClientName
+  0x10032d05c  mov	x29, x29
+  0x10032d060  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032d064  mov	x26, x0
+  0x10032d068  mov	x2, x21
+  0x10032d06c  bl	#0x100350ea0  ; _objc_msgSend$isEqualToString:
+  0x10032d070  mov	x27, x0
+  0x10032d074  mov	x0, x26
+  0x10032d078  bl	#0x10034f00c  ; _objc_release
+  0x10032d07c  tbz	w27, #0, #0x10032d344
+  0x10032d080  adrp	x8, #0x1003d1000
+  0x10032d084  add	x8, x8, #0x9b0  ; slot 'ActivationRandomness'
+  0x10032d088  ldr	x3, [x8]  ; slot 'ActivationRandomness'
+  0x10032d08c  mov	x0, x24
+  0x10032d090  mov	x2, x25
+  0x10032d094  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10032d098  mov	x0, x19
+  0x10032d09c  bl	#0x10033a34c  ; _dictionary_to_xml
+  0x10032d0a0  mov	x29, x29
+  0x10032d0a4  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032d0a8  mov	x26, x0
+  0x10032d0ac  adrp	x0, #0x1003c0000
+  0x10032d0b0  add	x0, x0, #0xa0c  ; str '-[MobileActivationDaemon handleActivationInfo:withCompletionBlock:]'
+  0x10032d0b4  str	x26, [sp]
+  0x10032d0b8  adrp	x2, #0x1003f7000
+  0x10032d0bc  add	x2, x2, #0x7c8
+  0x10032d0c0  mov	w1, #0
+  0x10032d0c4  bl	#0x1002d7aec  ; _maLog
+  0x10032d0c8  mov	x0, x26
+  0x10032d0cc  bl	#0x10034f00c  ; _objc_release
+  0x10032d0d0  mov	x0, x22
+  0x10032d0d4  bl	#0x1003501c0  ; _objc_msgSend$dark
+  0x10032d0d8  mov	x29, x29
+  0x10032d0dc  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032d0e0  mov	x27, x0
+  0x10032d0e4  str	xzr, [sp, #0x18]
+  0x10032d0e8  add	x3, sp, #0x18
+  0x10032d0ec  mov	x1, x19
+  0x10032d0f0  mov	x2, x24
+  0x10032d0f4  bl	#0x1002fce30  ; _handle_activate
+  0x10032d0f8  mov	x28, x0
+  0x10032d0fc  ldr	x0, [sp, #0x18]
+  0x10032d100  bl	#0x10034f01c  ; _objc_retain
+  0x10032d104  mov	x26, x0
+  0x10032d108  mov	x0, x27
+  0x10032d10c  bl	#0x10034f00c  ; _objc_release
+  0x10032d110  tbnz	w28, #0, #0x10032d20c
+  0x10032d114  mov	x0, x22
+  0x10032d118  bl	#0x1003501c0  ; _objc_msgSend$dark
+  0x10032d11c  mov	x29, x29
+  0x10032d120  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  caller 0x10032d0f4 enclosing fn start: 0x10032cdc4
+
+=== (2) caller 0x10032f680 0x10032f570-0x10032f6b0 ===
+  0x10032f570  bl	#0x10034f00c  ; _objc_release
+  0x10032f574  adrp	x8, #0x1003fb000
+  0x10032f578  ldr	x20, [x8, #0x240]  ; global 0x1003fb240
+  0x10032f57c  mov	x0, x24
+  0x10032f580  bl	#0x1003501c0  ; _objc_msgSend$dark
+  0x10032f584  mov	x29, x29
+  0x10032f588  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f58c  str	x0, [sp, #0x20]
+  0x10032f590  bl	#0x100002b04  ; _copy_activation_record
+  0x10032f594  mov	x29, x29
+  0x10032f598  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f59c  mov	x28, x0
+  0x10032f5a0  cmp	x0, #0
+  0x10032f5a4  cset	w2, ne
+  0x10032f5a8  mov	x0, x20
+  0x10032f5ac  bl	#0x100351420  ; _objc_msgSend$numberWithInt:
+  0x10032f5b0  mov	x29, x29
+  0x10032f5b4  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f5b8  mov	x20, x0
+  0x10032f5bc  mov	x0, x28
+  0x10032f5c0  bl	#0x10034f00c  ; _objc_release
+  0x10032f5c4  ldr	x0, [sp, #0x20]
+  0x10032f5c8  bl	#0x10034f00c  ; _objc_release
+  0x10032f5cc  adrp	x8, #0x1003d1000
+  0x10032f5d0  add	x8, x8, #0x450  ; slot 'UseCommittedUIK'
+  0x10032f5d4  ldr	x3, [x8]  ; slot 'UseCommittedUIK'
+  0x10032f5d8  mov	x0, x27
+  0x10032f5dc  mov	x2, x20
+  0x10032f5e0  bl	#0x100351ea0  ; _objc_msgSend$setObject:forKeyedSubscript:
+  0x10032f5e4  mov	x0, x25
+  0x10032f5e8  bl	#0x10033a34c  ; _dictionary_to_xml
+  0x10032f5ec  mov	x29, x29
+  0x10032f5f0  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f5f4  mov	x28, x0
+  0x10032f5f8  adrp	x0, #0x1003c0000
+  0x10032f5fc  add	x0, x0, #0xee7  ; str '-[MobileActivationDaemon handleActivationInfoWithSession:activationSignature:com'
+  0x10032f600  str	x28, [sp]
+  0x10032f604  adrp	x2, #0x1003f7000
+  0x10032f608  add	x2, x2, #0x7c8
+  0x10032f60c  mov	w1, #0
+  0x10032f610  bl	#0x1002d7aec  ; _maLog
+  0x10032f614  mov	x0, x28
+  0x10032f618  bl	#0x10034f00c  ; _objc_release
+  0x10032f61c  mov	x0, x24
+  0x10032f620  bl	#0x1003501c0  ; _objc_msgSend$dark
+  0x10032f624  mov	x29, x29
+  0x10032f628  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f62c  mov	x28, x0
+  0x10032f630  str	x0, [sp, #0x20]
+  0x10032f634  adrp	x8, #0x1003d1000
+  0x10032f638  add	x8, x8, #0x618  ; slot 'ActivationRecord'
+  0x10032f63c  ldr	x8, [x8]  ; slot 'ActivationRecord'
+  0x10032f640  stp	x8, x25, [x29, #-0x80]
+  0x10032f644  adrp	x8, #0x1003fb000
+  0x10032f648  ldr	x0, [x8, #0x138]  ; global 0x1003fb138
+  0x10032f64c  sub	x2, x29, #0x78
+  0x10032f650  sub	x3, x29, #0x80
+  0x10032f654  mov	w4, #1
+  0x10032f658  bl	#0x100350540  ; _objc_msgSend$dictionaryWithObjects:forKeys:count:
+  0x10032f65c  mov	x29, x29
+  0x10032f660  bl	#0x10034f04c  ; _objc_retainAutoreleasedReturnValue
+  0x10032f664  mov	x1, x0
+  0x10032f668  str	x0, [sp, #0x10]
+  0x10032f66c  ldr	x8, [sp, #0x28]
+  0x10032f670  str	x8, [sp, #0x38]
+  0x10032f674  add	x3, sp, #0x38
+  0x10032f678  mov	x0, x28
+  0x10032f67c  mov	x2, x27
+  0x10032f680  bl	#0x1002fce30  ; _handle_activate
+  0x10032f684  str	w0, [sp, #0x1c]
+  0x10032f688  ldr	x0, [sp, #0x38]
+  0x10032f68c  bl	#0x10034f01c  ; _objc_retain
+  0x10032f690  mov	x28, x0
+  0x10032f694  ldr	x0, [sp, #0x28]
+  0x10032f698  bl	#0x10034f00c  ; _objc_release
+  0x10032f69c  ldr	x0, [sp, #0x10]
+  0x10032f6a0  bl	#0x10034f00c  ; _objc_release
+  0x10032f6a4  ldr	x0, [sp, #0x20]
+  0x10032f6a8  bl	#0x10034f00c  ; _objc_release
+  0x10032f6ac  ldr	w8, [sp, #0x1c]
+  caller 0x10032f680 enclosing fn start: 0x10032f218
+
+=== (3) data table around 0x100420380 (None) ===
+  0x100420360  0x00000000000000e0  sym __mh_execute_header+0xe0
+  0x100420368  0x0000014e00000001  sym __mh_execute_header+0x1
+  0x100420370  0x00000001002fcd50  sym _delete_an_item
+  0x100420378  0x0000012e00000001  sym __mh_execute_header+0x1
+  0x100420380  0x00000001002fce30  sym _handle_activate
+  0x100420388  0x0000012400004961  sym _X509ExtensionParseSubjectKeyIdentifier+0x89
+  0x100420390  0x00000001002fce30  sym _handle_activate
+  0x100420398  0x0000002400000001  sym __mh_execute_header+0x1
+  0x1004203a0  0x0000000000001c78  sym __create_mapkey+0xc8
+  0x1004203a8  0x0000014e00000001  sym __mh_execute_header+0x1
+  0x1004203b0  0x00000001002fce30  sym _handle_activate
+  0x1004203b8  0x0000012e00000001  sym __mh_execute_header+0x1
+
+=== (3) data table around 0x100437dd0 (None) ===
+  0x100437db0  0x00000001002ecaec  sym _get_device_class
+  0x100437db8  0x0000010f00004950  sym _X509ExtensionParseSubjectKeyIdentifier+0x78
+  0x100437dc0  0x00000001002ec804  sym _get_device_type
+  0x100437dc8  0x0000010f00004961  sym _X509ExtensionParseSubjectKeyIdentifier+0x89
+  0x100437dd0  0x00000001002fce30  sym _handle_activate
+  0x100437dd8  0x0000010f00004972  sym _X509ExtensionParseSubjectKeyIdentifier+0x9a
+  0x100437de0  0x00000001002fc178  sym _handle_deactivate
+  0x100437de8  0x0000010f00004985  sym _X509ExtensionParseSubjectKeyIdentifier+0xad
+  0x100437df0  0x00000001002fef74  sym _handle_recert
+  0x100437df8  0x0000010f00004994  sym _X509ExtensionParseSubjectKeyIdentifier+0xbc
+  0x100437e00  0x00000001002fef1c  sym _handle_unbrick
+  0x100437e08  0x0000010f000049a4  sym _X509ExtensionParseAuthorityKeyIdentifier+0x8
+
+=== (4) strings in caller fn 0x10032cdc4..0x10032d4f4 ===
+
+=== (4) strings in caller fn 0x10032f218..0x10032fa80 ===

@@ -1,0 +1,103 @@
+old-only 102
+0x15fabf R)k(8H
+0x1d5701 %@ LISTEN: No PIN info available in callback
+0x1e324c -[RPCompanionLinkDaemon _activeDeviceRemoved:cnx:]
+0x1e32e3 -[RPCompanionLinkDaemon _activeDeviceRemoved:cnx:]_block_invoke
+0x1e5503 -[RPCompanionLinkDaemon registerForDaemonEvents]_block_invoke_4
+0x1e64f1 _sigPD
+0x1f4dd0 -[RPIdentityDaemon addOrUpdateAdHocPairedIdentity:]_block_invoke
+0x1f4e5e Error saving AdHocPaired identity: %@, error %@
+0x1fd062 Now %lu/%llu cached peers after adding %@
+0x2072e2 -[RPPeopleDaemon addOrUpdateAdHocPairedIdentity:error:]
+0x20ece4 -[RPRemoteDisplayDaemon _updateCameraCapabilities]
+0x20ed17 Continuity camera capabilities query returned nil
+0x20edc1 Registering for AVCaptureDeviceContinuityCaptureCameraCapabilitiesChanged Notification
+0x20eee3 -[RPRemoteDisplayDaemon _registerForCameraCapabilitiesRequest]_block_invoke_2
+0x211e80 /Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Pairing/RPPairingClient.swift
+0x212310 /Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Pairing/RPPairingDistributedActor.swift
+0x212460 No encryption stream available
+0x212810 /Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Swift/RPUtilities.swift
+0x212b70 /Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Pairing/RPPairingSession.swift
+0x2131c0 /Library/Caches/com.apple.xbs/88916DD1-913D-4306-82BD-7E3D01C87BD5/TemporaryDirectory.g4bxX3/Sources/Rapport_executables/Rapport/Pairing/RPPairingHelpers.swift
+0x217ef3 v44@0:8@16i24@28@?36
+0x21eebe addOrUpdateAdHocPairedIdentity:
+0x221d67 _activeDeviceRemoved:cnx:
+0x221fe8 _allowMessageForRegistrationOptions:cnx:
+0x225678 _handleFirstUnlock
+0x226479 _isAccountCheckedDevice:
+0x22ac08 _updateCameraCapabilities
+0x22b4f3 accountOwnerCheckApplies
+0x22bace addOrUpdateAdHocPairedIdentity:error:
+0x22d3b3 continuityCaptureCameraCapabilities
+0x22e6d0 encryptionStream
+0x23183b localAccountUpdated
+0x2326ab pairingInfoMap
+0x23424d resolveIdentityforSignature:data:flags:accountaltDSID:
+0x236c18 setIdentifierOverride:
+0x23a04f verifyIdentityProof:accountAltDSID:
+0x23acf0 Error discovering actor (sendPAKEIdentity): %@
+0x23c130 Server encryption stream created on-demand for session %s
+0x23c610 Finished bluetooth monitoring task
+0x23c660 Starting bluetooth monitoring task
+0x23e844 So15CUPairingStreamCSg
+0x23f023 ySDySS
+0x23f3ca GIego_
+0x2440b0 <string>24B152</string>
+0x24411d <string>27.2</string>
+0x24417a <string>iphoneos27.2.internal</string>
+0x295d4a _AVCaptureDeviceContinuityCaptureCameraCapabilitiesChangedNotification
+0x295d91 _OBJC_CLASS_$_AVCaptureDevice
+0x29bd57 888888
+0x29de4b h@Dldl\88D@@8@88488
+0x29de7d @8@88@8
+0x29df1d 8<LL888hhPh4`h444TTX`4
+0x29dfdc <<$$$<8X8X88888\X888888x8<888<X8T888P||4h8x@L8l8@@@
+0x29e01c \88@TTHLLLdL
+0x29e0af 4<L8888 88@8<88888@4<44888D44  
+0x29e10c @888H88
+0x29e21f 8888884<8<88@84
+0x2b2ef0 pGe;E@
+0x2b3513 "3S"RS
+0x2b3834 _ZygL>
+0x2b3d25 weH\\Q$^
+0x2b3e38 AqNLou
+0x2b3f29 ]_rgT>
+0x2b3f3a x,5_Z;
+0x2b403d ds))S6v
+0x2b4481 [#=hLOz
+0x2b44a9 bJ0J%F
+0x2b4536 2a1~AW
+0x2b46e6 IeI7hF<VbZ
+0x2b4760 :?\`*l
+0x2b4792 MD~`dR$
+0x2b50c1 JqdXaell
+0x2b511b A&vQ\x
+0x2b5239 ]Fe8kzi
+0x2b5289 DM{:m7T
+0x2b5661 99,~ @\A
+0x2b5b6d .a*vqI
+0x2b6084 \d*XB)J0m
+0x2b61b1 g!IHsj,
+0x2b6256 w.P\3j*
+0x2b6268 \$@G1qg
+0x2b62c0 5YSbdI
+0x2b6427 *@9WX'
+0x2b67b1 KGMCBvW
+0x2b690c kvT}Ir
+0x2b6975 JQU-W^s
+0x2b6cdb PjUw:m
+0x2b7035 mU(%jR
+0x2b73b9 0+sLRE
+0x2b73e0 bqd}jS
+0x2b7492 ;|d5,cnw
+0x2b7742 mz[BdD
+0x2b78fd fg.w2CE
+0x2b7cec +w|c]\
+0x2b7d6f 62kF"Pj
+0x2b7da1 00`iOdX
+0x2b7f1a r)V&@BF
+0x2b7f64 TNUyx$
+0x2b802e j"p]CZ
+0x2b8171 K@Dl`m
+0x2b8401 06<?xml version="1.0" encoding="UTF-8"?>
+0x2bcf1a com.apple.duetactivityscheduler0

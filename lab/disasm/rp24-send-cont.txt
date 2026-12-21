@@ -1,0 +1,1733 @@
+0x0100171cec  pacibsp  
+0x0100171cf0  sub      sp, sp, #0xc0
+0x0100171cf4  stp      x28, x27, [sp, #0x60]
+0x0100171cf8  stp      x26, x25, [sp, #0x70]
+0x0100171cfc  stp      x24, x23, [sp, #0x80]
+0x0100171d00  stp      x22, x21, [sp, #0x90]
+0x0100171d04  stp      x20, x19, [sp, #0xa0]
+0x0100171d08  stp      x29, x30, [sp, #0xb0]
+0x0100171d0c  add      x29, sp, #0xb0
+0x0100171d10  mov      x21, x4
+0x0100171d14  mov      x23, x3
+0x0100171d18  mov      x19, x2
+0x0100171d1c  mov      x24, x1
+0x0100171d20  mov      x25, x0
+0x0100171d24  mov      x0, #0
+0x0100171d28  bl       #0x1001aca6c  ; -> _$sScPMa
+0x0100171d2c  mov      x2, x0
+0x0100171d30  mov      x8, x0
+0x0100171d34  ldr      x16, [x8, #-8]!
+0x0100171d38  mov      x17, x8
+0x0100171d3c  movk     x17, #0x2e3f, lsl #48
+0x0100171d40  autda    x16, x17
+0x0100171d44  ldr      x8, [x16, #0x30]!
+0x0100171d48  mov      x0, x19
+0x0100171d4c  mov      w1, #1
+0x0100171d50  movk     x16, #0x60f0, lsl #48
+0x0100171d54  blraa    x8, x16
+0x0100171d58  cmp      w0, #1
+0x0100171d5c  b.ne     #0x100171dfc
+0x0100171d60  mov      w22, #0x1c00
+0x0100171d64  ldr      x27, [x21, #0x10]
+0x0100171d68  cbz      x27, #0x100171e14
+0x0100171d6c  ldr      x26, [x21, #0x18]
+0x0100171d70  mov      x0, x27
+0x0100171d74  bl       #0x1001af03c  ; -> _swift_getObjectType
+0x0100171d78  mov      x28, x0
+0x0100171d7c  mov      x0, x27
+0x0100171d80  bl       #0x1001af37c  ; -> _swift_unknownObjectRetain
+0x0100171d84  mov      x20, x27
+0x0100171d88  mov      x0, x28
+0x0100171d8c  mov      x1, x26
+0x0100171d90  bl       #0x1001ac9dc  ; -> _$sScA15unownedExecutorScevgTj
+0x0100171d94  mov      x20, x0
+0x0100171d98  mov      x26, x1
+0x0100171d9c  mov      x0, x27
+0x0100171da0  bl       #0x1001af35c  ; -> _swift_unknownObjectRelease
+0x0100171da4  cbz      x24, #0x100171e20
+0x0100171da8  mov      x0, x25
+0x0100171dac  mov      x1, x24
+0x0100171db0  bl       #0x1001ac82c  ; -> _$sSS11utf8CStrings15ContiguousArrayVys4Int8VGvg
+0x0100171db4  mov      x25, x0
+0x0100171db8  mov      x0, x24
+0x0100171dbc  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100171dc0  add      x27, x25, #0x20
+0x0100171dc4  adrp     x0, #0x100257000
+0x0100171dc8  add      x0, x0, #0xb10
+0x0100171dcc  mov      w1, #0x20
+0x0100171dd0  mov      w2, #7
+0x0100171dd4  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100171dd8  mov      x24, x0
+0x0100171ddc  stp      x23, x21, [x0, #0x10]
+0x0100171de0  orr      x23, x26, x20
+0x0100171de4  bl       #0x1001af23c  ; -> _swift_retain_x21
+0x0100171de8  cbz      x23, #0x100171e54
+0x0100171dec  stp      xzr, xzr, [sp, #0x20]
+0x0100171df0  add      x8, sp, #0x20
+0x0100171df4  stp      x20, x26, [sp, #0x30]
+0x0100171df8  b        #0x100171e58
+0x0100171dfc  mov      x20, x19
+0x0100171e00  bl       #0x1001aca5c  ; -> _$sScP8rawValues5UInt8Vvg
+0x0100171e04  mov      w22, #0x1c00
+0x0100171e08  bfxil    x22, x0, #0, #8
+0x0100171e0c  ldr      x27, [x21, #0x10]
+0x0100171e10  cbnz     x27, #0x100171d6c
+0x0100171e14  mov      x20, #0
+0x0100171e18  mov      x26, #0
+0x0100171e1c  cbnz     x24, #0x100171da8
+0x0100171e20  adrp     x0, #0x100257000
+0x0100171e24  add      x0, x0, #0xae8
+0x0100171e28  mov      w1, #0x20
+0x0100171e2c  mov      w2, #7
+0x0100171e30  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100171e34  mov      x4, x0
+0x0100171e38  stp      x23, x21, [x0, #0x10]
+0x0100171e3c  orr      x8, x26, x20
+0x0100171e40  cbz      x8, #0x100171ea4
+0x0100171e44  stp      xzr, xzr, [sp, #0x40]
+0x0100171e48  add      x1, sp, #0x40
+0x0100171e4c  stp      x20, x26, [sp, #0x50]
+0x0100171e50  b        #0x100171ea8  ; -> _$sytN
+0x0100171e54  mov      x8, #0
+0x0100171e58  mov      w9, #7
+0x0100171e5c  stp      x9, x8, [sp, #8]
+0x0100171e60  str      x27, [sp, #0x18]
+0x0100171e64  adrp     x8, #0x100266000
+0x0100171e68  ldr      x8, [x8, #0x3f0]
+0x0100171e6c  adrp     x16, #0x1001d3000
+0x0100171e70  add      x16, x16, #0xef8
+0x0100171e74  mov      x17, #0x720f
+0x0100171e78  pacda    x16, x17
+0x0100171e7c  mov      x3, x16
+0x0100171e80  add      x1, sp, #8
+0x0100171e84  add      x2, x8, #8
+0x0100171e88  mov      x0, x22
+0x0100171e8c  mov      x4, x24
+0x0100171e90  bl       #0x1001af31c  ; -> _swift_task_create
+0x0100171e94  mov      x20, x0
+0x0100171e98  bl       #0x1001af12c  ; -> _swift_release_x21
+0x0100171e9c  bl       #0x1001af16c  ; -> _swift_release_x25
+0x0100171ea0  b        #0x100171ed4
+0x0100171ea4  mov      x1, #0
+0x0100171ea8  adrp     x8, #0x100266000
+0x0100171eac  ldr      x8, [x8, #0x3f0]
+0x0100171eb0  adrp     x16, #0x1001d3000
+0x0100171eb4  add      x16, x16, #0xef0
+0x0100171eb8  mov      x17, #0x720f
+0x0100171ebc  pacda    x16, x17
+0x0100171ec0  mov      x3, x16
+0x0100171ec4  add      x2, x8, #8
+0x0100171ec8  mov      x0, x22
+0x0100171ecc  bl       #0x1001af31c  ; -> _swift_task_create
+0x0100171ed0  mov      x20, x0
+0x0100171ed4  adrp     x1, #0x100289000
+0x0100171ed8  add      x1, x1, #0xa0
+0x0100171edc  adrp     x2, #0x1001d2000
+0x0100171ee0  add      x2, x2, #0xde0
+0x0100171ee4  mov      x0, x19
+0x0100171ee8  bl       #0x10000948c
+0x0100171eec  mov      x0, x20
+0x0100171ef0  ldp      x29, x30, [sp, #0xb0]
+0x0100171ef4  ldp      x20, x19, [sp, #0xa0]
+0x0100171ef8  ldp      x22, x21, [sp, #0x90]
+0x0100171efc  ldp      x24, x23, [sp, #0x80]
+0x0100171f00  ldp      x26, x25, [sp, #0x70]
+0x0100171f04  ldp      x28, x27, [sp, #0x60]
+0x0100171f08  add      sp, sp, #0xc0
+0x0100171f0c  retab    
+0x0100171f10  pacibsp  
+0x0100171f14  stp      x22, x21, [sp, #-0x30]!
+0x0100171f18  stp      x20, x19, [sp, #0x10]
+0x0100171f1c  stp      x29, x30, [sp, #0x20]
+0x0100171f20  add      x29, sp, #0x20
+0x0100171f24  mov      x19, x3
+0x0100171f28  mov      x20, x0
+0x0100171f2c  tbz      w2, #0, #0x100171f5c
+0x0100171f30  ldr      x9, [x19, #0x18]
+0x0100171f34  lsr      x8, x9, #1
+0x0100171f38  cmp      x8, x1
+0x0100171f3c  b.ge     #0x100171f60
+0x0100171f40  mov      x10, #0x4000000000000000
+0x0100171f44  cmn      x8, x10
+0x0100171f48  b.mi     #0x100172030
+0x0100171f4c  and      x8, x9, #0xfffffffffffffffe
+0x0100171f50  cmp      x8, x1
+0x0100171f54  csel     x8, x8, x1, gt
+0x0100171f58  b        #0x100171f60
+0x0100171f5c  mov      x8, x1
+0x0100171f60  ldr      x21, [x19, #0x10]
+0x0100171f64  cmp      x8, x21
+0x0100171f68  csel     x22, x8, x21, gt
+0x0100171f6c  cbz      x22, #0x100171fcc
+0x0100171f70  adrp     x0, #0x100288000
+0x0100171f74  add      x0, x0, #0xaf8
+0x0100171f78  adrp     x1, #0x1001d3000
+0x0100171f7c  add      x1, x1, #0xff0
+0x0100171f80  bl       #0x100007184
+0x0100171f84  mov      w8, #0x70
+0x0100171f88  mov      x9, #0x20
+0x0100171f8c  madd     x1, x22, x8, x9
+0x0100171f90  mov      w2, #7
+0x0100171f94  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100171f98  mov      x22, x0
+0x0100171f9c  bl       #0x10011bf14
+0x0100171fa0  sub      x8, x0, #0x20
+0x0100171fa4  mov      x9, #0x4925
+0x0100171fa8  movk     x9, #0x2492, lsl #16
+0x0100171fac  movk     x9, #0x9249, lsl #32
+0x0100171fb0  movk     x9, #0x4924, lsl #48
+0x0100171fb4  smulh    x8, x8, x9
+0x0100171fb8  asr      x9, x8, #5
+0x0100171fbc  add      x8, x9, x8, lsr #63
+0x0100171fc0  lsl      x8, x8, #1
+0x0100171fc4  stp      x21, x8, [x22, #0x10]
+0x0100171fc8  b        #0x100171fd4
+0x0100171fcc  adrp     x22, #0x100266000
+0x0100171fd0  ldr      x22, [x22, #0x3f8]
+0x0100171fd4  add      x0, x22, #0x20
+0x0100171fd8  add      x1, x19, #0x20
+0x0100171fdc  tbz      w20, #0, #0x100172004
+0x0100171fe0  lsl      x8, x21, #7
+0x0100171fe4  sub      x2, x8, x21, lsl #4
+0x0100171fe8  add      x8, x1, x2
+0x0100171fec  cmp      x22, x19
+0x0100171ff0  ccmp     x0, x8, #2, eq
+0x0100171ff4  b.lo     #0x100171ffc
+0x0100171ff8  bl       #0x1001adefc  ; -> _memmove
+0x0100171ffc  str      xzr, [x19, #0x10]
+0x0100172000  b        #0x100172014
+0x0100172004  adrp     x3, #0x100257000
+0x0100172008  add      x3, x3, #0x420
+0x010017200c  mov      x2, x21
+0x0100172010  bl       #0x1001aedfc  ; -> _swift_arrayInitWithCopy
+0x0100172014  mov      x0, x19
+0x0100172018  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x010017201c  mov      x0, x22
+0x0100172020  ldp      x29, x30, [sp, #0x20]
+0x0100172024  ldp      x20, x19, [sp, #0x10]
+0x0100172028  ldp      x22, x21, [sp], #0x30
+0x010017202c  retab    
+0x0100172030  brk      #1
+0x0100172034  pacibsp  
+0x0100172038  stp      x26, x25, [sp, #-0x50]!
+0x010017203c  stp      x24, x23, [sp, #0x10]
+0x0100172040  stp      x22, x21, [sp, #0x20]
+0x0100172044  stp      x20, x19, [sp, #0x30]
+0x0100172048  stp      x29, x30, [sp, #0x40]
+0x010017204c  add      x29, sp, #0x40
+0x0100172050  mov      x19, x3
+0x0100172054  mov      x21, x0
+0x0100172058  tbz      w2, #0, #0x100172088
+0x010017205c  ldr      x9, [x19, #0x18]
+0x0100172060  lsr      x8, x9, #1
+0x0100172064  cmp      x8, x1
+0x0100172068  b.ge     #0x10017208c
+0x010017206c  mov      x10, #0x4000000000000000
+0x0100172070  cmn      x8, x10
+0x0100172074  b.mi     #0x100172210
+0x0100172078  and      x8, x9, #0xfffffffffffffffe
+0x010017207c  cmp      x8, x1
+0x0100172080  csel     x8, x8, x1, gt
+0x0100172084  b        #0x10017208c
+0x0100172088  mov      x8, x1
+0x010017208c  ldr      x20, [x19, #0x10]
+0x0100172090  cmp      x8, x20
+0x0100172094  csel     x24, x8, x20, gt
+0x0100172098  cbz      x24, #0x100172148
+0x010017209c  adrp     x0, #0x100288000
+0x01001720a0  add      x0, x0, #0xad0
+0x01001720a4  adrp     x1, #0x1001d4000
+0x01001720a8  add      x1, x1, #0xde0
+0x01001720ac  bl       #0x100007184
+0x01001720b0  mov      x22, x0
+0x01001720b4  mov      x0, #0
+0x01001720b8  bl       #0x10018707c
+0x01001720bc  ldr      x8, [x0, #-8]!
+0x01001720c0  mov      x16, x8
+0x01001720c4  mov      x17, x0
+0x01001720c8  movk     x17, #0x2e3f, lsl #48
+0x01001720cc  autda    x16, x17
+0x01001720d0  mov      x17, x16
+0x01001720d4  xpacd    x17
+0x01001720d8  cmp      x16, x17
+0x01001720dc  b.eq     #0x1001720e4
+0x01001720e0  brk      #0xc472
+0x01001720e4  mov      x9, x16
+0x01001720e8  mov      x16, x8
+0x01001720ec  mov      x17, x0
+0x01001720f0  movk     x17, #0x2e3f, lsl #48
+0x01001720f4  autda    x16, x17
+0x01001720f8  ldr      x23, [x16, #0x48]
+0x01001720fc  ldrb     w8, [x9, #0x50]
+0x0100172100  add      x9, x8, #0x20
+0x0100172104  bic      x25, x9, x8
+0x0100172108  madd     x1, x23, x24, x25
+0x010017210c  orr      x2, x8, #7
+0x0100172110  mov      x0, x22
+0x0100172114  bl       #0x1001aedcc  ; -> _swift_allocObject
+0x0100172118  mov      x22, x0
+0x010017211c  bl       #0x10011bf14
+0x0100172120  cbz      x23, #0x100172208
+0x0100172124  sub      x8, x0, x25
+0x0100172128  mov      x9, #-0x8000000000000000
+0x010017212c  cmp      x8, x9
+0x0100172130  ccmn     x23, #1, #0, eq
+0x0100172134  b.eq     #0x10017220c
+0x0100172138  sdiv     x8, x8, x23
+0x010017213c  lsl      x8, x8, #1
+0x0100172140  stp      x20, x8, [x22, #0x10]
+0x0100172144  b        #0x100172150
+0x0100172148  adrp     x22, #0x100266000
+0x010017214c  ldr      x22, [x22, #0x3f8]
+0x0100172150  mov      x0, #0
+0x0100172154  bl       #0x10018707c
+0x0100172158  mov      x3, x0
+0x010017215c  mov      x17, x0
+0x0100172160  ldr      x16, [x17, #-8]!
+0x0100172164  movk     x17, #0x2e3f, lsl #48
+0x0100172168  autda    x16, x17
+0x010017216c  mov      x17, x16
+0x0100172170  xpacd    x17
+0x0100172174  cmp      x16, x17
+0x0100172178  b.eq     #0x100172180
+0x010017217c  brk      #0xc472
+0x0100172180  mov      x8, x16
+0x0100172184  ldrb     w9, [x16, #0x50]
+0x0100172188  add      x10, x9, #0x20
+0x010017218c  bic      x9, x10, x9
+0x0100172190  add      x0, x22, x9
+0x0100172194  add      x1, x19, x9
+0x0100172198  tbz      w21, #0, #0x1001721cc
+0x010017219c  cmp      x22, x19
+0x01001721a0  b.lo     #0x1001721d8
+0x01001721a4  ldr      x8, [x8, #0x48]
+0x01001721a8  mul      x8, x8, x20
+0x01001721ac  add      x9, x1, x8
+0x01001721b0  cmp      x0, x9
+0x01001721b4  b.hs     #0x1001721d8
+0x01001721b8  cmp      x22, x19
+0x01001721bc  b.eq     #0x1001721e0
+0x01001721c0  mov      x2, x20
+0x01001721c4  bl       #0x1001aee0c  ; -> _swift_arrayInitWithTakeBackToFront
+0x01001721c8  b        #0x1001721e0
+0x01001721cc  mov      x2, x20
+0x01001721d0  bl       #0x1001aedfc  ; -> _swift_arrayInitWithCopy
+0x01001721d4  b        #0x1001721e4
+0x01001721d8  mov      x2, x20
+0x01001721dc  bl       #0x1001aee1c  ; -> _swift_arrayInitWithTakeFrontToBack
+0x01001721e0  str      xzr, [x19, #0x10]
+0x01001721e4  mov      x0, x19
+0x01001721e8  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01001721ec  mov      x0, x22
+0x01001721f0  ldp      x29, x30, [sp, #0x40]
+0x01001721f4  ldp      x20, x19, [sp, #0x30]
+0x01001721f8  ldp      x22, x21, [sp, #0x20]
+0x01001721fc  ldp      x24, x23, [sp, #0x10]
+0x0100172200  ldp      x26, x25, [sp], #0x50
+0x0100172204  retab    
+0x0100172208  brk      #1
+0x010017220c  brk      #1
+0x0100172210  brk      #1
+0x0100172214  pacibsp  
+0x0100172218  sub      sp, sp, #0xc0
+0x010017221c  stp      x28, x27, [sp, #0x60]
+0x0100172220  stp      x26, x25, [sp, #0x70]
+0x0100172224  stp      x24, x23, [sp, #0x80]
+0x0100172228  stp      x22, x21, [sp, #0x90]
+0x010017222c  stp      x20, x19, [sp, #0xa0]
+0x0100172230  stp      x29, x30, [sp, #0xb0]
+0x0100172234  add      x29, sp, #0xb0
+0x0100172238  mov      x19, x20
+0x010017223c  mov      x22, x1
+0x0100172240  ldr      x21, [x20]
+0x0100172244  ldr      x8, [x21, #0x18]
+0x0100172248  cmp      x8, x0
+0x010017224c  csel     x20, x8, x0, gt
+0x0100172250  adrp     x0, #0x100288000
+0x0100172254  add      x0, x0, #0xaf0
+0x0100172258  adrp     x1, #0x1001d3000
+0x010017225c  add      x1, x1, #0xfe0
+0x0100172260  bl       #0x100007184
+0x0100172264  mov      x3, x0
+0x0100172268  mov      x0, x21
+0x010017226c  mov      x1, x20
+0x0100172270  str      w22, [sp, #0x14]
+0x0100172274  mov      x2, x22
+0x0100172278  mov      x20, x3
+0x010017227c  bl       #0x1001acecc  ; -> _$ss18_DictionaryStorageC6resize8original8capacity4moveAByxq_Gs05__RawaB0C_SiSbtFZ
+0x0100172280  mov      x22, x0
+0x0100172284  ldr      x8, [x21, #0x10]
+0x0100172288  cbz      x8, #0x10017247c
+0x010017228c  stp      x19, x21, [sp]
+0x0100172290  mov      x27, #0
+0x0100172294  mov      x24, x21
+0x0100172298  ldr      x8, [x24, #0x40]!
+0x010017229c  ldurb    w9, [x24, #-0x20]
+0x01001722a0  and      x10, x9, #0x3f
+0x01001722a4  mov      w11, #1
+0x01001722a8  lsl      x9, x11, x9
+0x01001722ac  mov      x12, #-1
+0x01001722b0  lsl      x11, x12, x9
+0x01001722b4  cmp      w10, #6
+0x01001722b8  csinv    x10, x12, x11, hs
+0x01001722bc  and      x23, x10, x8
+0x01001722c0  add      x8, x9, #0x3f
+0x01001722c4  lsr      x19, x8, #6
+0x01001722c8  add      x28, x22, #0x40
+0x01001722cc  b        #0x100172368
+0x01001722d0  ldr      x0, [x22, #0x28]
+0x01001722d4  add      x8, sp, #0x18
+0x01001722d8  bl       #0x1001ad0dc  ; -> _$ss6HasherV5_seedABSi_tcfC
+0x01001722dc  add      x0, sp, #0x18
+0x01001722e0  mov      x1, x25
+0x01001722e4  mov      x2, x26
+0x01001722e8  bl       #0x1001ac86c  ; -> _$sSS4hash4intoys6HasherVz_tF
+0x01001722ec  add      x20, sp, #0x18
+0x01001722f0  bl       #0x1001ad0fc  ; -> _$ss6HasherV9_finalizeSiyF
+0x01001722f4  ldrb     w8, [x22, #0x20]
+0x01001722f8  mov      x12, #-1
+0x01001722fc  lsl      x10, x12, x8
+0x0100172300  bic      x9, x0, x10
+0x0100172304  lsr      x8, x9, #6
+0x0100172308  ldr      x11, [x28, x8, lsl #3]
+0x010017230c  lsl      x12, x12, x9
+0x0100172310  bics     x11, x12, x11
+0x0100172314  b.eq     #0x1001723d8
+0x0100172318  rbit     x8, x11
+0x010017231c  clz      x8, x8
+0x0100172320  and      x9, x9, #0x7fffffffffffffc0
+0x0100172324  orr      x8, x8, x9
+0x0100172328  lsr      x9, x8, #3
+0x010017232c  and      x9, x9, #0x1ffffffffffffff8
+0x0100172330  mov      w10, #1
+0x0100172334  lsl      x10, x10, x8
+0x0100172338  ldr      x11, [x28, x9]
+0x010017233c  orr      x10, x10, x11
+0x0100172340  str      x10, [x28, x9]
+0x0100172344  ldr      x9, [x22, #0x30]
+0x0100172348  add      x10, x9, x8, lsl #4
+0x010017234c  stp      x25, x26, [x10]
+0x0100172350  ldr      x9, [x22, #0x38]
+0x0100172354  str      x21, [x9, x8, lsl #3]
+0x0100172358  ldr      x8, [x22, #0x10]
+0x010017235c  add      x8, x8, #1
+0x0100172360  str      x8, [x22, #0x10]
+0x0100172364  ldr      x21, [sp, #8]
+0x0100172368  cbz      x23, #0x100172384
+0x010017236c  rbit     x8, x23
+0x0100172370  clz      x8, x8
+0x0100172374  sub      x9, x23, #1
+0x0100172378  and      x23, x9, x23
+0x010017237c  orr      x8, x8, x27, lsl #6
+0x0100172380  b        #0x1001723b0
+0x0100172384  adds     x27, x27, #1
+0x0100172388  b.vs     #0x1001724a4
+0x010017238c  cmp      x27, x19
+0x0100172390  b.ge     #0x100172430
+0x0100172394  ldr      x8, [x24, x27, lsl #3]
+0x0100172398  cbz      x8, #0x100172384
+0x010017239c  rbit     x9, x8
+0x01001723a0  clz      x9, x9
+0x01001723a4  sub      x10, x8, #1
+0x01001723a8  and      x23, x10, x8
+0x01001723ac  orr      x8, x9, x27, lsl #6
+0x01001723b0  ldp      x11, x9, [x21, #0x30]
+0x01001723b4  add      x10, x11, x8, lsl #4
+0x01001723b8  ldp      x25, x26, [x10]
+0x01001723bc  ldr      x21, [x9, x8, lsl #3]
+0x01001723c0  ldr      w8, [sp, #0x14]
+0x01001723c4  tbnz     w8, #0, #0x1001722d0
+0x01001723c8  mov      x0, x26
+0x01001723cc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001723d0  bl       #0x1001aea9c  ; -> _objc_retain_x21
+0x01001723d4  b        #0x1001722d0
+0x01001723d8  mov      w9, #0
+0x01001723dc  mov      w11, #0x3f
+0x01001723e0  sub      x10, x11, x10
+0x01001723e4  lsr      x10, x10, #6
+0x01001723e8  b        #0x100172408
+0x01001723ec  cmp      x8, x10
+0x01001723f0  cset     w11, eq
+0x01001723f4  csel     x8, xzr, x8, eq
+0x01001723f8  orr      w9, w11, w9
+0x01001723fc  ldr      x11, [x28, x8, lsl #3]
+0x0100172400  cmn      x11, #1
+0x0100172404  b.ne     #0x10017241c
+0x0100172408  add      x8, x8, #1
+0x010017240c  cmp      x8, x10
+0x0100172410  b.ne     #0x1001723ec
+0x0100172414  tbz      w9, #0, #0x1001723ec
+0x0100172418  b        #0x1001724a8
+0x010017241c  mvn      x9, x11
+0x0100172420  rbit     x9, x9
+0x0100172424  clz      x9, x9
+0x0100172428  orr      x8, x9, x8, lsl #6
+0x010017242c  b        #0x100172328
+0x0100172430  ldr      x19, [sp]
+0x0100172434  ldr      w8, [sp, #0x14]
+0x0100172438  tbz      w8, #0, #0x10017247c
+0x010017243c  ldrb     w8, [x21, #0x20]
+0x0100172440  and      x9, x8, #0x3f
+0x0100172444  mov      w10, #1
+0x0100172448  lsl      x8, x10, x8
+0x010017244c  cmp      w9, #5
+0x0100172450  b.hi     #0x100172464
+0x0100172454  mov      x9, #-1
+0x0100172458  lsl      x8, x9, x8
+0x010017245c  str      x8, [x24]
+0x0100172460  b        #0x100172478
+0x0100172464  add      x8, x8, #0x3f
+0x0100172468  lsr      x8, x8, #3
+0x010017246c  and      x1, x8, #0xffffffffffffff8
+0x0100172470  mov      x0, x24
+0x0100172474  bl       #0x1001adc5c  ; -> _bzero
+0x0100172478  str      xzr, [x21, #0x10]
+0x010017247c  bl       #0x1001af12c  ; -> _swift_release_x21
+0x0100172480  str      x22, [x19]
+0x0100172484  ldp      x29, x30, [sp, #0xb0]
+0x0100172488  ldp      x20, x19, [sp, #0xa0]
+0x010017248c  ldp      x22, x21, [sp, #0x90]
+0x0100172490  ldp      x24, x23, [sp, #0x80]
+0x0100172494  ldp      x26, x25, [sp, #0x70]
+0x0100172498  ldp      x28, x27, [sp, #0x60]
+0x010017249c  add      sp, sp, #0xc0
+0x01001724a0  retab    
+0x01001724a4  brk      #1
+0x01001724a8  brk      #1
+0x01001724ac  pacibsp  
+0x01001724b0  stp      x28, x27, [sp, #-0x60]!
+0x01001724b4  stp      x26, x25, [sp, #0x10]
+0x01001724b8  stp      x24, x23, [sp, #0x20]
+0x01001724bc  stp      x22, x21, [sp, #0x30]
+0x01001724c0  stp      x20, x19, [sp, #0x40]
+0x01001724c4  stp      x29, x30, [sp, #0x50]
+0x01001724c8  add      x29, sp, #0x50
+0x01001724cc  sub      sp, sp, #0x50
+0x01001724d0  mov      x19, x20
+0x01001724d4  mov      x22, x1
+0x01001724d8  mov      x20, x0
+0x01001724dc  mov      x0, #0
+0x01001724e0  bl       #0x1001abebc  ; -> _$s10Foundation4UUIDVMa
+0x01001724e4  mov      x25, x0
+0x01001724e8  mov      x9, x0
+0x01001724ec  ldr      x8, [x9, #-8]!
+0x01001724f0  mov      x16, x8
+0x01001724f4  mov      x17, x9
+0x01001724f8  movk     x17, #0x2e3f, lsl #48
+0x01001724fc  autda    x16, x17
+0x0100172500  mov      x17, x16
+0x0100172504  xpacd    x17
+0x0100172508  cmp      x16, x17
+0x010017250c  b.eq     #0x100172514
+0x0100172510  brk      #0xc472
+0x0100172514  mov      x21, x16
+0x0100172518  mov      x16, x8
+0x010017251c  mov      x17, x9
+0x0100172520  movk     x17, #0x2e3f, lsl #48
+0x0100172524  autda    x16, x17
+0x0100172528  ldr      x8, [x16, #0x40]
+0x010017252c  mov      x9, x8
+0x0100172530  adrp     x17, #0x100266000
+0x0100172534  add      x17, x17, #0xa48
+0x0100172538  ldr      x16, [x17]
+0x010017253c  blraa    x16, x17
+0x0100172540  mov      x9, sp
+0x0100172544  add      x8, x8, #0xf
+0x0100172548  and      x8, x8, #0xfffffffffffffff0
+0x010017254c  sub      x26, x9, x8
+0x0100172550  mov      sp, x26
+0x0100172554  ldr      x27, [x19]
+0x0100172558  ldr      x8, [x27, #0x18]
+0x010017255c  cmp      x8, x20
+0x0100172560  csel     x20, x8, x20, gt
+0x0100172564  adrp     x0, #0x100288000
+0x0100172568  add      x0, x0, #0xac8
+0x010017256c  adrp     x1, #0x1001d3000
+0x0100172570  add      x1, x1, #0xfc8
+0x0100172574  bl       #0x100007184
+0x0100172578  mov      x3, x0
+0x010017257c  mov      x0, x27
+0x0100172580  mov      x1, x20
+0x0100172584  stur     w22, [x29, #-0x74]
+0x0100172588  mov      x2, x22
+0x010017258c  mov      x20, x3
+0x0100172590  bl       #0x1001acecc  ; -> _$ss18_DictionaryStorageC6resize8original8capacity4moveAByxq_Gs05__RawaB0C_SiSbtFZ
+0x0100172594  mov      x22, x0
+0x0100172598  ldr      x8, [x27, #0x10]
+0x010017259c  cbz      x8, #0x100172830
+0x01001725a0  stur     x19, [x29, #-0x98]
+0x01001725a4  mov      x28, #0
+0x01001725a8  stp      x21, x27, [x29, #-0x88]
+0x01001725ac  ldr      x8, [x27, #0x40]!
+0x01001725b0  ldurb    w9, [x27, #-0x20]
+0x01001725b4  and      x10, x9, #0x3f
+0x01001725b8  mov      w11, #1
+0x01001725bc  lsl      x9, x11, x9
+0x01001725c0  mov      x12, #-1
+0x01001725c4  lsl      x11, x12, x9
+0x01001725c8  cmp      w10, #6
+0x01001725cc  csinv    x10, x12, x11, hs
+0x01001725d0  and      x24, x10, x8
+0x01001725d4  add      x8, x9, #0x3f
+0x01001725d8  lsr      x19, x8, #6
+0x01001725dc  add      x8, x21, #0x10
+0x01001725e0  stur     x8, [x29, #-0x90]
+0x01001725e4  add      x8, x21, #0x20
+0x01001725e8  stur     x8, [x29, #-0x70]
+0x01001725ec  add      x23, x22, #0x40
+0x01001725f0  stp      x26, x25, [x29, #-0x60]
+0x01001725f4  b        #0x100172664
+0x01001725f8  rbit     x8, x11
+0x01001725fc  clz      x8, x8
+0x0100172600  and      x9, x9, #0x7fffffffffffffc0
+0x0100172604  orr      x20, x8, x9
+0x0100172608  lsr      x8, x20, #3
+0x010017260c  and      x8, x8, #0x1ffffffffffffff8
+0x0100172610  mov      w9, #1
+0x0100172614  lsl      x9, x9, x20
+0x0100172618  ldr      x10, [x23, x8]
+0x010017261c  orr      x9, x9, x10
+0x0100172620  str      x9, [x23, x8]
+0x0100172624  ldr      x8, [x22, #0x30]
+0x0100172628  ldp      x9, x1, [x29, #-0x68]
+0x010017262c  mul      x9, x9, x20
+0x0100172630  add      x0, x8, x9
+0x0100172634  ldur     x9, [x29, #-0x70]
+0x0100172638  ldr      x8, [x9]
+0x010017263c  ldur     x2, [x29, #-0x58]
+0x0100172640  mov      x17, x9
+0x0100172644  movk     x17, #0x48d8, lsl #48
+0x0100172648  blraa    x8, x17
+0x010017264c  ldr      x8, [x22, #0x38]
+0x0100172650  str      x25, [x8, x20, lsl #3]
+0x0100172654  ldr      x8, [x22, #0x10]
+0x0100172658  add      x8, x8, #1
+0x010017265c  str      x8, [x22, #0x10]
+0x0100172660  ldur     x21, [x29, #-0x88]
+0x0100172664  cbz      x24, #0x100172684
+0x0100172668  rbit     x8, x24
+0x010017266c  clz      x8, x8
+0x0100172670  sub      x9, x24, #1
+0x0100172674  and      x24, x9, x24
+0x0100172678  orr      x20, x8, x28, lsl #6
+0x010017267c  ldur     x25, [x29, #-0x80]
+0x0100172680  b        #0x1001726c0
+0x0100172684  adds     x28, x28, #1
+0x0100172688  ldur     x25, [x29, #-0x80]
+0x010017268c  b.vs     #0x100172884
+0x0100172690  cmp      x28, x19
+0x0100172694  b.ge     #0x1001727fc
+0x0100172698  ldr      x8, [x27, x28, lsl #3]
+0x010017269c  cbnz     x8, #0x1001726ac
+0x01001726a0  adds     x28, x28, #1
+0x01001726a4  b.vc     #0x100172690
+0x01001726a8  b        #0x100172884
+0x01001726ac  rbit     x9, x8
+0x01001726b0  clz      x9, x9
+0x01001726b4  sub      x10, x8, #1
+0x01001726b8  and      x24, x10, x8
+0x01001726bc  orr      x20, x9, x28, lsl #6
+0x01001726c0  ldr      x8, [x25, #0x30]
+0x01001726c4  ldr      x9, [x21, #0x48]
+0x01001726c8  stur     x9, [x29, #-0x68]
+0x01001726cc  mul      x9, x9, x20
+0x01001726d0  add      x1, x8, x9
+0x01001726d4  ldur     w8, [x29, #-0x74]
+0x01001726d8  tbz      w8, #0, #0x100172708
+0x01001726dc  ldur     x9, [x29, #-0x70]
+0x01001726e0  ldr      x8, [x9]
+0x01001726e4  ldp      x26, x21, [x29, #-0x60]
+0x01001726e8  mov      x0, x26
+0x01001726ec  mov      x2, x21
+0x01001726f0  mov      x17, x9
+0x01001726f4  movk     x17, #0x48d8, lsl #48
+0x01001726f8  blraa    x8, x17
+0x01001726fc  ldr      x8, [x25, #0x38]
+0x0100172700  ldr      x25, [x8, x20, lsl #3]
+0x0100172704  b        #0x100172734
+0x0100172708  ldur     x9, [x29, #-0x90]
+0x010017270c  ldr      x8, [x9]
+0x0100172710  ldp      x26, x21, [x29, #-0x60]
+0x0100172714  mov      x0, x26
+0x0100172718  mov      x2, x21
+0x010017271c  mov      x17, x9
+0x0100172720  movk     x17, #0xe3ba, lsl #48
+0x0100172724  blraa    x8, x17
+0x0100172728  ldr      x8, [x25, #0x38]
+0x010017272c  ldr      x25, [x8, x20, lsl #3]
+0x0100172730  bl       #0x1001af27c  ; -> _swift_retain_x25
+0x0100172734  ldr      x20, [x22, #0x28]
+0x0100172738  adrp     x16, #0x100265000
+0x010017273c  ldr      x16, [x16, #0xf30]
+0x0100172740  mov      x17, #0xa302
+0x0100172744  pacia    x16, x17
+0x0100172748  mov      x1, x16
+0x010017274c  adrp     x16, #0x100265000
+0x0100172750  ldr      x16, [x16, #0xf40]
+0x0100172754  mov      x17, #0xc6eb
+0x0100172758  pacda    x16, x17
+0x010017275c  mov      x2, x16
+0x0100172760  adrp     x0, #0x100288000
+0x0100172764  add      x0, x0, #0x930
+0x0100172768  bl       #0x1000070d0
+0x010017276c  mov      x2, x0
+0x0100172770  mov      x0, x20
+0x0100172774  mov      x20, x26
+0x0100172778  mov      x1, x21
+0x010017277c  bl       #0x1001ac75c  ; -> _$sSH13_rawHashValue4seedS2i_tFTj
+0x0100172780  ldrb     w8, [x22, #0x20]
+0x0100172784  mov      x12, #-1
+0x0100172788  lsl      x10, x12, x8
+0x010017278c  bic      x9, x0, x10
+0x0100172790  lsr      x8, x9, #6
+0x0100172794  ldr      x11, [x23, x8, lsl #3]
+0x0100172798  lsl      x12, x12, x9
+0x010017279c  bics     x11, x12, x11
+0x01001727a0  b.ne     #0x1001725f8
+0x01001727a4  mov      w9, #0
+0x01001727a8  mov      w11, #0x3f
+0x01001727ac  sub      x10, x11, x10
+0x01001727b0  lsr      x10, x10, #6
+0x01001727b4  b        #0x1001727d4
+0x01001727b8  cmp      x8, x10
+0x01001727bc  cset     w11, eq
+0x01001727c0  csel     x8, xzr, x8, eq
+0x01001727c4  orr      w9, w11, w9
+0x01001727c8  ldr      x11, [x23, x8, lsl #3]
+0x01001727cc  cmn      x11, #1
+0x01001727d0  b.ne     #0x1001727e8
+0x01001727d4  add      x8, x8, #1
+0x01001727d8  cmp      x8, x10
+0x01001727dc  b.ne     #0x1001727b8
+0x01001727e0  tbz      w9, #0, #0x1001727b8
+0x01001727e4  b        #0x100172888
+0x01001727e8  mvn      x9, x11
+0x01001727ec  rbit     x9, x9
+0x01001727f0  clz      x9, x9
+0x01001727f4  orr      x20, x9, x8, lsl #6
+0x01001727f8  b        #0x100172608
+0x01001727fc  ldur     w8, [x29, #-0x74]
+0x0100172800  tbz      w8, #0, #0x100172838
+0x0100172804  ldrb     w8, [x25, #0x20]
+0x0100172808  and      x9, x8, #0x3f
+0x010017280c  mov      w10, #1
+0x0100172810  lsl      x8, x10, x8
+0x0100172814  cmp      w9, #6
+0x0100172818  ldur     x19, [x29, #-0x98]
+0x010017281c  b.hs     #0x100172844
+0x0100172820  mov      x9, #-1
+0x0100172824  lsl      x8, x9, x8
+0x0100172828  str      x8, [x27]
+0x010017282c  b        #0x100172858
+0x0100172830  bl       #0x1001af18c  ; -> _swift_release_x27
+0x0100172834  b        #0x100172860
+0x0100172838  bl       #0x1001af16c  ; -> _swift_release_x25
+0x010017283c  ldur     x19, [x29, #-0x98]
+0x0100172840  b        #0x100172860
+0x0100172844  add      x8, x8, #0x3f
+0x0100172848  lsr      x8, x8, #3
+0x010017284c  and      x1, x8, #0xffffffffffffff8
+0x0100172850  mov      x0, x27
+0x0100172854  bl       #0x1001adc5c  ; -> _bzero
+0x0100172858  str      xzr, [x25, #0x10]
+0x010017285c  bl       #0x1001af16c  ; -> _swift_release_x25
+0x0100172860  str      x22, [x19]
+0x0100172864  sub      sp, x29, #0x50
+0x0100172868  ldp      x29, x30, [sp, #0x50]
+0x010017286c  ldp      x20, x19, [sp, #0x40]
+0x0100172870  ldp      x22, x21, [sp, #0x30]
+0x0100172874  ldp      x24, x23, [sp, #0x20]
+0x0100172878  ldp      x26, x25, [sp, #0x10]
+0x010017287c  ldp      x28, x27, [sp], #0x60
+0x0100172880  retab    
+0x0100172884  brk      #1
+0x0100172888  brk      #1
+0x010017288c  pacibsp  
+0x0100172890  stp      x26, x25, [sp, #-0x50]!
+0x0100172894  stp      x24, x23, [sp, #0x10]
+0x0100172898  stp      x22, x21, [sp, #0x20]
+0x010017289c  stp      x20, x19, [sp, #0x30]
+0x01001728a0  stp      x29, x30, [sp, #0x40]
+0x01001728a4  add      x29, sp, #0x40
+0x01001728a8  mov      x23, x20
+0x01001728ac  mov      x25, x3
+0x01001728b0  mov      x19, x2
+0x01001728b4  mov      x22, x1
+0x01001728b8  mov      x21, x0
+0x01001728bc  ldr      x20, [x20]
+0x01001728c0  mov      x0, x1
+0x01001728c4  mov      x1, x2
+0x01001728c8  bl       #0x100129220
+0x01001728cc  ldr      x8, [x20, #0x10]
+0x01001728d0  mvn      w9, w1
+0x01001728d4  and      x9, x9, #1
+0x01001728d8  adds     x8, x8, x9
+0x01001728dc  b.vs     #0x100172970
+0x01001728e0  mov      x24, x1
+0x01001728e4  ldr      x9, [x20, #0x18]
+0x01001728e8  cmp      x9, x8
+0x01001728ec  b.ge     #0x100172930
+0x01001728f0  and      w1, w25, #1
+0x01001728f4  mov      x0, x8
+0x01001728f8  mov      x20, x23
+0x01001728fc  bl       #0x100172214
+0x0100172900  ldr      x20, [x23]
+0x0100172904  mov      x0, x22
+0x0100172908  mov      x1, x19
+0x010017290c  bl       #0x100129220
+0x0100172910  and      w8, w1, #1
+0x0100172914  and      w9, w24, #1
+0x0100172918  cmp      w9, w8
+0x010017291c  b.eq     #0x100172934
+0x0100172920  adrp     x0, #0x100266000
+0x0100172924  ldr      x0, [x0, #0x270]
+0x0100172928  bl       #0x1001ad00c  ; -> _$ss53KEY_TYPE_OF_DICTIONARY_VIOLATES_HASHABLE_REQUIREMENTSys5NeverOypXpF
+0x010017292c  brk      #1
+0x0100172930  tbz      w25, #0, #0x100172974
+0x0100172934  ldr      x8, [x23]
+0x0100172938  tbz      w24, #0, #0x10017298c
+0x010017293c  ldr      x8, [x8, #0x38]
+0x0100172940  ldr      x1, [x8, x0, lsl #3]
+0x0100172944  str      x21, [x8, x0, lsl #3]
+0x0100172948  ldp      x29, x30, [sp, #0x40]
+0x010017294c  ldp      x20, x19, [sp, #0x30]
+0x0100172950  ldp      x22, x21, [sp, #0x20]
+0x0100172954  ldp      x24, x23, [sp, #0x10]
+0x0100172958  ldp      x26, x25, [sp], #0x50
+0x010017295c  autibsp  
+0x0100172960  eor      x16, x30, x30, lsl #1
+0x0100172964  tbz      x16, #0x3e, #0x10017296c
+0x0100172968  brk      #0xc471
+0x010017296c  b        #0x1001ae90c  ; -> _objc_release_x1
+0x0100172970  brk      #1
+0x0100172974  mov      x20, x23
+0x0100172978  mov      x25, x0
+0x010017297c  bl       #0x100172bc8
+0x0100172980  mov      x0, x25
+0x0100172984  ldr      x8, [x23]
+0x0100172988  tbnz     w24, #0, #0x10017293c
+0x010017298c  add      x9, x8, #0x40
+0x0100172990  lsr      x10, x0, #3
+0x0100172994  and      x10, x10, #0x1ffffffffffffff8
+0x0100172998  mov      w11, #1
+0x010017299c  lsl      x11, x11, x0
+0x01001729a0  ldr      x12, [x9, x10]
+0x01001729a4  orr      x11, x12, x11
+0x01001729a8  str      x11, [x9, x10]
+0x01001729ac  ldr      x9, [x8, #0x30]
+0x01001729b0  add      x10, x9, x0, lsl #4
+0x01001729b4  stp      x22, x19, [x10]
+0x01001729b8  ldr      x9, [x8, #0x38]
+0x01001729bc  str      x21, [x9, x0, lsl #3]
+0x01001729c0  ldr      x9, [x8, #0x10]
+0x01001729c4  adds     x9, x9, #1
+0x01001729c8  b.vs     #0x1001729fc
+0x01001729cc  str      x9, [x8, #0x10]
+0x01001729d0  mov      x0, x19
+0x01001729d4  ldp      x29, x30, [sp, #0x40]
+0x01001729d8  ldp      x20, x19, [sp, #0x30]
+0x01001729dc  ldp      x22, x21, [sp, #0x20]
+0x01001729e0  ldp      x24, x23, [sp, #0x10]
+0x01001729e4  ldp      x26, x25, [sp], #0x50
+0x01001729e8  autibsp  
+0x01001729ec  eor      x16, x30, x30, lsl #1
+0x01001729f0  tbz      x16, #0x3e, #0x1001729f8
+0x01001729f4  brk      #0xc471
+0x01001729f8  b        #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001729fc  brk      #1
+0x0100172a00  pacibsp  
+0x0100172a04  stp      x28, x27, [sp, #-0x60]!
+0x0100172a08  stp      x26, x25, [sp, #0x10]
+0x0100172a0c  stp      x24, x23, [sp, #0x20]
+0x0100172a10  stp      x22, x21, [sp, #0x30]
+0x0100172a14  stp      x20, x19, [sp, #0x40]
+0x0100172a18  stp      x29, x30, [sp, #0x50]
+0x0100172a1c  add      x29, sp, #0x50
+0x0100172a20  mov      x23, x20
+0x0100172a24  mov      x27, x2
+0x0100172a28  mov      x21, x1
+0x0100172a2c  mov      x19, x0
+0x0100172a30  mov      x0, #0
+0x0100172a34  bl       #0x1001abebc  ; -> _$s10Foundation4UUIDVMa
+0x0100172a38  mov      x22, x0
+0x0100172a3c  mov      x9, x0
+0x0100172a40  ldr      x8, [x9, #-8]!
+0x0100172a44  mov      x16, x8
+0x0100172a48  mov      x17, x9
+0x0100172a4c  movk     x17, #0x2e3f, lsl #48
+0x0100172a50  autda    x16, x17
+0x0100172a54  mov      x17, x16
+0x0100172a58  xpacd    x17
+0x0100172a5c  cmp      x16, x17
+0x0100172a60  b.eq     #0x100172a68
+0x0100172a64  brk      #0xc472
+0x0100172a68  mov      x24, x16
+0x0100172a6c  mov      x16, x8
+0x0100172a70  mov      x17, x9
+0x0100172a74  movk     x17, #0x2e3f, lsl #48
+0x0100172a78  autda    x16, x17
+0x0100172a7c  ldr      x8, [x16, #0x40]
+0x0100172a80  mov      x9, x8
+0x0100172a84  adrp     x17, #0x100266000
+0x0100172a88  add      x17, x17, #0xa48
+0x0100172a8c  ldr      x16, [x17]
+0x0100172a90  blraa    x16, x17
+0x0100172a94  mov      x9, sp
+0x0100172a98  add      x8, x8, #0xf
+0x0100172a9c  and      x8, x8, #0xfffffffffffffff0
+0x0100172aa0  sub      x25, x9, x8
+0x0100172aa4  mov      sp, x25
+0x0100172aa8  ldr      x20, [x20]
+0x0100172aac  mov      x0, x21
+0x0100172ab0  bl       #0x1000328f8
+0x0100172ab4  ldr      x8, [x20, #0x10]
+0x0100172ab8  mvn      w9, w1
+0x0100172abc  and      x9, x9, #1
+0x0100172ac0  adds     x8, x8, x9
+0x0100172ac4  b.vs     #0x100172b58
+0x0100172ac8  mov      x26, x1
+0x0100172acc  ldr      x9, [x20, #0x18]
+0x0100172ad0  cmp      x9, x8
+0x0100172ad4  b.ge     #0x100172b10
+0x0100172ad8  and      w1, w27, #1
+0x0100172adc  mov      x0, x8
+0x0100172ae0  mov      x20, x23
+0x0100172ae4  bl       #0x1001724ac
+0x0100172ae8  ldr      x20, [x23]
+0x0100172aec  mov      x0, x21
+0x0100172af0  bl       #0x1000328f8
+0x0100172af4  and      w8, w1, #1
+0x0100172af8  and      w9, w26, #1
+0x0100172afc  cmp      w9, w8
+0x0100172b00  b.eq     #0x100172b14
+0x0100172b04  mov      x0, x22
+0x0100172b08  bl       #0x1001ad00c  ; -> _$ss53KEY_TYPE_OF_DICTIONARY_VIOLATES_HASHABLE_REQUIREMENTSys5NeverOypXpF
+0x0100172b0c  brk      #1
+0x0100172b10  tbz      w27, #0, #0x100172b5c
+0x0100172b14  ldr      x20, [x23]
+0x0100172b18  tbz      w26, #0, #0x100172b74
+0x0100172b1c  ldr      x8, [x20, #0x38]
+0x0100172b20  ldr      x1, [x8, x0, lsl #3]
+0x0100172b24  str      x19, [x8, x0, lsl #3]
+0x0100172b28  sub      sp, x29, #0x50
+0x0100172b2c  ldp      x29, x30, [sp, #0x50]
+0x0100172b30  ldp      x20, x19, [sp, #0x40]
+0x0100172b34  ldp      x22, x21, [sp, #0x30]
+0x0100172b38  ldp      x24, x23, [sp, #0x20]
+0x0100172b3c  ldp      x26, x25, [sp, #0x10]
+0x0100172b40  ldp      x28, x27, [sp], #0x60
+0x0100172b44  autibsp  
+0x0100172b48  eor      x16, x30, x30, lsl #1
+0x0100172b4c  tbz      x16, #0x3e, #0x100172b54
+0x0100172b50  brk      #0xc471
+0x0100172b54  b        #0x1001af0ec  ; -> _swift_release_x1
+0x0100172b58  brk      #1
+0x0100172b5c  mov      x20, x23
+0x0100172b60  mov      x27, x0
+0x0100172b64  bl       #0x100172d30
+0x0100172b68  mov      x0, x27
+0x0100172b6c  ldr      x20, [x23]
+0x0100172b70  tbnz     w26, #0, #0x100172b1c
+0x0100172b74  ldr      x8, [x24, #0x10]!
+0x0100172b78  mov      x23, x0
+0x0100172b7c  mov      x0, x25
+0x0100172b80  mov      x1, x21
+0x0100172b84  mov      x2, x22
+0x0100172b88  mov      x17, x24
+0x0100172b8c  movk     x17, #0xe3ba, lsl #48
+0x0100172b90  blraa    x8, x17
+0x0100172b94  mov      x0, x23
+0x0100172b98  mov      x1, x25
+0x0100172b9c  mov      x2, x19
+0x0100172ba0  mov      x3, x20
+0x0100172ba4  bl       #0x100165f0c
+0x0100172ba8  sub      sp, x29, #0x50
+0x0100172bac  ldp      x29, x30, [sp, #0x50]
+0x0100172bb0  ldp      x20, x19, [sp, #0x40]
+0x0100172bb4  ldp      x22, x21, [sp, #0x30]
+0x0100172bb8  ldp      x24, x23, [sp, #0x20]
+0x0100172bbc  ldp      x26, x25, [sp, #0x10]
+0x0100172bc0  ldp      x28, x27, [sp], #0x60
+0x0100172bc4  retab    
+0x0100172bc8  pacibsp  
+0x0100172bcc  stp      x26, x25, [sp, #-0x50]!
+0x0100172bd0  stp      x24, x23, [sp, #0x10]
+0x0100172bd4  stp      x22, x21, [sp, #0x20]
+0x0100172bd8  stp      x20, x19, [sp, #0x30]
+0x0100172bdc  stp      x29, x30, [sp, #0x40]
+0x0100172be0  add      x29, sp, #0x40
+0x0100172be4  mov      x19, x20
+0x0100172be8  adrp     x0, #0x100288000
+0x0100172bec  add      x0, x0, #0xaf0
+0x0100172bf0  adrp     x1, #0x1001d3000
+0x0100172bf4  add      x1, x1, #0xfe0
+0x0100172bf8  bl       #0x100007184
+0x0100172bfc  mov      x20, x0
+0x0100172c00  ldr      x21, [x19]
+0x0100172c04  mov      x0, x21
+0x0100172c08  bl       #0x1001acebc  ; -> _$ss18_DictionaryStorageC4copy8originalAByxq_Gs05__RawaB0C_tFZ
+0x0100172c0c  mov      x20, x0
+0x0100172c10  ldr      x8, [x21, #0x10]
+0x0100172c14  cbz      x8, #0x100172d0c
+0x0100172c18  add      x0, x20, #0x40
+0x0100172c1c  ldrb     w8, [x20, #0x20]
+0x0100172c20  mov      w9, #1
+0x0100172c24  lsl      x8, x9, x8
+0x0100172c28  add      x22, x21, #0x40
+0x0100172c2c  add      x8, x8, #0x3f
+0x0100172c30  lsr      x8, x8, #6
+0x0100172c34  add      x9, x22, x8, lsl #3
+0x0100172c38  cmp      x20, x21
+0x0100172c3c  ccmp     x0, x9, #2, eq
+0x0100172c40  b.lo     #0x100172c50
+0x0100172c44  lsl      x2, x8, #3
+0x0100172c48  mov      x1, x22
+0x0100172c4c  bl       #0x1001adefc  ; -> _memmove
+0x0100172c50  mov      x23, #0
+0x0100172c54  ldr      x8, [x21, #0x10]
+0x0100172c58  str      x8, [x20, #0x10]
+0x0100172c5c  ldrb     w8, [x21, #0x20]
+0x0100172c60  and      x9, x8, #0x3f
+0x0100172c64  mov      w10, #1
+0x0100172c68  lsl      x8, x10, x8
+0x0100172c6c  ldr      x10, [x21, #0x40]
+0x0100172c70  mov      x11, #-1
+0x0100172c74  cmp      w9, #6
+0x0100172c78  lsl      x9, x11, x8
+0x0100172c7c  csinv    x9, x11, x9, hs
+0x0100172c80  and      x25, x9, x10
+0x0100172c84  add      x8, x8, #0x3f
+0x0100172c88  lsr      x24, x8, #6
+0x0100172c8c  cbz      x25, #0x100172ca8
+0x0100172c90  rbit     x8, x25
+0x0100172c94  clz      x8, x8
+0x0100172c98  sub      x9, x25, #1
+0x0100172c9c  and      x25, x9, x25
+0x0100172ca0  orr      x8, x8, x23, lsl #6
+0x0100172ca4  b        #0x100172cd4
+0x0100172ca8  adds     x23, x23, #1
+0x0100172cac  b.vs     #0x100172d2c
+0x0100172cb0  cmp      x23, x24
+0x0100172cb4  b.ge     #0x100172d0c
+0x0100172cb8  ldr      x8, [x22, x23, lsl #3]
+0x0100172cbc  cbz      x8, #0x100172ca8
+0x0100172cc0  rbit     x9, x8
+0x0100172cc4  clz      x9, x9
+0x0100172cc8  sub      x10, x8, #1
+0x0100172ccc  and      x25, x10, x8
+0x0100172cd0  orr      x8, x9, x23, lsl #6
+0x0100172cd4  ldr      x9, [x21, #0x30]
+0x0100172cd8  add      x10, x9, x8, lsl #4
+0x0100172cdc  ldp      x9, x0, [x10]
+0x0100172ce0  ldr      x10, [x21, #0x38]
+0x0100172ce4  ldr      x26, [x10, x8, lsl #3]
+0x0100172ce8  ldr      x10, [x20, #0x30]
+0x0100172cec  add      x11, x10, x8, lsl #4
+0x0100172cf0  stp      x9, x0, [x11]
+0x0100172cf4  ldr      x9, [x20, #0x38]
+0x0100172cf8  str      x26, [x9, x8, lsl #3]
+0x0100172cfc  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100172d00  bl       #0x1001aeaec  ; -> _objc_retain_x26
+0x0100172d04  cbnz     x25, #0x100172c90
+0x0100172d08  b        #0x100172ca8
+0x0100172d0c  bl       #0x1001af12c  ; -> _swift_release_x21
+0x0100172d10  str      x20, [x19]
+0x0100172d14  ldp      x29, x30, [sp, #0x40]
+0x0100172d18  ldp      x20, x19, [sp, #0x30]
+0x0100172d1c  ldp      x22, x21, [sp, #0x20]
+0x0100172d20  ldp      x24, x23, [sp, #0x10]
+0x0100172d24  ldp      x26, x25, [sp], #0x50
+0x0100172d28  retab    
+0x0100172d2c  brk      #1
+0x0100172d30  pacibsp  
+0x0100172d34  stp      x28, x27, [sp, #-0x60]!
+0x0100172d38  stp      x26, x25, [sp, #0x10]
+0x0100172d3c  stp      x24, x23, [sp, #0x20]
+0x0100172d40  stp      x22, x21, [sp, #0x30]
+0x0100172d44  stp      x20, x19, [sp, #0x40]
+0x0100172d48  stp      x29, x30, [sp, #0x50]
+0x0100172d4c  add      x29, sp, #0x50
+0x0100172d50  mov      x19, x20
+0x0100172d54  adrp     x0, #0x100288000
+0x0100172d58  add      x0, x0, #0xac8
+0x0100172d5c  adrp     x1, #0x1001d3000
+0x0100172d60  add      x1, x1, #0xfc8
+0x0100172d64  bl       #0x100007184
+0x0100172d68  mov      x20, x0
+0x0100172d6c  ldr      x21, [x19]
+0x0100172d70  mov      x0, x21
+0x0100172d74  bl       #0x1001acebc  ; -> _$ss18_DictionaryStorageC4copy8originalAByxq_Gs05__RawaB0C_tFZ
+0x0100172d78  mov      x20, x0
+0x0100172d7c  ldr      x8, [x21, #0x10]
+0x0100172d80  cbz      x8, #0x100172ea8
+0x0100172d84  add      x0, x20, #0x40
+0x0100172d88  ldrb     w8, [x20, #0x20]
+0x0100172d8c  mov      w9, #1
+0x0100172d90  lsl      x8, x9, x8
+0x0100172d94  add      x22, x21, #0x40
+0x0100172d98  add      x8, x8, #0x3f
+0x0100172d9c  lsr      x8, x8, #6
+0x0100172da0  add      x9, x22, x8, lsl #3
+0x0100172da4  cmp      x20, x21
+0x0100172da8  ccmp     x0, x9, #2, eq
+0x0100172dac  b.lo     #0x100172dbc
+0x0100172db0  lsl      x2, x8, #3
+0x0100172db4  mov      x1, x22
+0x0100172db8  bl       #0x1001adefc  ; -> _memmove
+0x0100172dbc  mov      x23, #0
+0x0100172dc0  ldr      x8, [x21, #0x10]
+0x0100172dc4  str      x8, [x20, #0x10]
+0x0100172dc8  ldrb     w8, [x21, #0x20]
+0x0100172dcc  and      x9, x8, #0x3f
+0x0100172dd0  mov      w10, #1
+0x0100172dd4  lsl      x8, x10, x8
+0x0100172dd8  ldr      x10, [x21, #0x40]
+0x0100172ddc  mov      x11, #-1
+0x0100172de0  cmp      w9, #6
+0x0100172de4  lsl      x9, x11, x8
+0x0100172de8  csinv    x9, x11, x9, hs
+0x0100172dec  and      x25, x9, x10
+0x0100172df0  add      x8, x8, #0x3f
+0x0100172df4  lsr      x24, x8, #6
+0x0100172df8  cbz      x25, #0x100172e14
+0x0100172dfc  rbit     x8, x25
+0x0100172e00  clz      x8, x8
+0x0100172e04  sub      x9, x25, #1
+0x0100172e08  and      x25, x9, x25
+0x0100172e0c  orr      x26, x8, x23, lsl #6
+0x0100172e10  b        #0x100172e40
+0x0100172e14  adds     x23, x23, #1
+0x0100172e18  b.vs     #0x100172ecc
+0x0100172e1c  cmp      x23, x24
+0x0100172e20  b.ge     #0x100172ea8
+0x0100172e24  ldr      x8, [x22, x23, lsl #3]
+0x0100172e28  cbz      x8, #0x100172e14
+0x0100172e2c  rbit     x9, x8
+0x0100172e30  clz      x9, x9
+0x0100172e34  sub      x10, x8, #1
+0x0100172e38  and      x25, x10, x8
+0x0100172e3c  orr      x26, x9, x23, lsl #6
+0x0100172e40  ldr      x27, [x21, #0x30]
+0x0100172e44  mov      x0, #0
+0x0100172e48  bl       #0x1001abebc  ; -> _$s10Foundation4UUIDVMa
+0x0100172e4c  mov      x2, x0
+0x0100172e50  mov      x8, x0
+0x0100172e54  ldr      x16, [x8, #-8]!
+0x0100172e58  mov      x17, x8
+0x0100172e5c  movk     x17, #0x2e3f, lsl #48
+0x0100172e60  autda    x16, x17
+0x0100172e64  ldr      x9, [x16, #0x10]!
+0x0100172e68  mov      x8, x16
+0x0100172e6c  ldr      x10, [x16, #0x38]
+0x0100172e70  mul      x10, x10, x26
+0x0100172e74  add      x1, x27, x10
+0x0100172e78  ldr      x11, [x21, #0x38]
+0x0100172e7c  ldr      x27, [x11, x26, lsl #3]
+0x0100172e80  ldr      x11, [x20, #0x30]
+0x0100172e84  add      x0, x11, x10
+0x0100172e88  mov      x17, x8
+0x0100172e8c  movk     x17, #0xe3ba, lsl #48
+0x0100172e90  blraa    x9, x17
+0x0100172e94  ldr      x8, [x20, #0x38]
+0x0100172e98  str      x27, [x8, x26, lsl #3]
+0x0100172e9c  bl       #0x1001af29c  ; -> _swift_retain_x27
+0x0100172ea0  cbnz     x25, #0x100172dfc
+0x0100172ea4  b        #0x100172e14
+0x0100172ea8  bl       #0x1001af12c  ; -> _swift_release_x21
+0x0100172eac  str      x20, [x19]
+0x0100172eb0  ldp      x29, x30, [sp, #0x50]
+0x0100172eb4  ldp      x20, x19, [sp, #0x40]
+0x0100172eb8  ldp      x22, x21, [sp, #0x30]
+0x0100172ebc  ldp      x24, x23, [sp, #0x20]
+0x0100172ec0  ldp      x26, x25, [sp, #0x10]
+0x0100172ec4  ldp      x28, x27, [sp], #0x60
+0x0100172ec8  retab    
+0x0100172ecc  brk      #1
+0x0100172ed0  pacibsp  
+0x0100172ed4  sub      sp, sp, #0x50
+0x0100172ed8  stp      x22, x21, [sp, #0x20]
+0x0100172edc  stp      x20, x19, [sp, #0x30]
+0x0100172ee0  stp      x29, x30, [sp, #0x40]
+0x0100172ee4  add      x29, sp, #0x40
+0x0100172ee8  mov      x19, x4
+0x0100172eec  mov      x20, x3
+0x0100172ef0  stp      x0, x1, [sp]
+0x0100172ef4  stp      x2, x3, [sp, #0x10]
+0x0100172ef8  bl       #0x1001745f0
+0x0100172efc  mov      x21, x0
+0x0100172f00  mov      x0, x20
+0x0100172f04  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100172f08  adrp     x1, #0x100266000
+0x0100172f0c  ldr      x1, [x1, #0x320]
+0x0100172f10  adrp     x2, #0x100266000
+0x0100172f14  ldr      x2, [x2, #0x330]
+0x0100172f18  mov      x0, sp
+0x0100172f1c  mov      x3, x21
+0x0100172f20  bl       #0x1001ac93c  ; -> _$sSSySSxcs25LosslessStringConvertibleRzSTRzSJ7ElementSTRtzlufC
+0x0100172f24  mov      x20, x0
+0x0100172f28  tbnz     x1, #0x3c, #0x1001731a4
+0x0100172f2c  tbnz     x1, #0x3d, #0x1001731c8
+0x0100172f30  tbz      x20, #0x3c, #0x100173450
+0x0100172f34  and      x8, x1, #0xfffffffffffffff
+0x0100172f38  add      x0, x8, #0x20
+0x0100172f3c  and      x8, x20, #0xffffffffffff
+0x0100172f40  ldrb     w9, [x0]
+0x0100172f44  cmp      w9, #0x2b
+0x0100172f48  b.eq     #0x100173014
+0x0100172f4c  cmp      w9, #0x2d
+0x0100172f50  b.ne     #0x1001730dc
+0x0100172f54  cmp      x8, #1
+0x0100172f58  b.lt     #0x100173468
+0x0100172f5c  cmp      x8, #1
+0x0100172f60  b.eq     #0x100173424
+0x0100172f64  mov      x9, #0
+0x0100172f68  add      w11, w19, #0x37
+0x0100172f6c  add      w10, w19, #0x57
+0x0100172f70  add      w12, w19, #0x30
+0x0100172f74  cmp      x19, #0xb
+0x0100172f78  mov      w13, #0x61
+0x0100172f7c  csel     w10, w13, w10, lt
+0x0100172f80  mov      w13, #0x41
+0x0100172f84  csel     w11, w13, w11, lt
+0x0100172f88  mov      w13, #0x3a
+0x0100172f8c  csel     w12, w12, w13, lt
+0x0100172f90  add      x13, x0, #1
+0x0100172f94  add      x14, x0, x8
+0x0100172f98  mov      w21, #1
+0x0100172f9c  ldrb     w8, [x13]
+0x0100172fa0  cmp      w8, #0x30
+0x0100172fa4  b.lo     #0x100172fb8
+0x0100172fa8  cmp      w8, w12, uxtb
+0x0100172fac  b.hs     #0x100172fb8
+0x0100172fb0  mov      w15, #0xd0
+0x0100172fb4  b        #0x100172fe8
+0x0100172fb8  cmp      w8, #0x41
+0x0100172fbc  b.lo     #0x100172fd0
+0x0100172fc0  cmp      w8, w11, uxtb
+0x0100172fc4  b.hs     #0x100172fd0
+0x0100172fc8  mov      w15, #0xc9
+0x0100172fcc  b        #0x100172fe8
+0x0100172fd0  mov      x20, #0
+0x0100172fd4  cmp      w8, #0x61
+0x0100172fd8  b.lo     #0x10017342c
+0x0100172fdc  cmp      w8, w10, uxtb
+0x0100172fe0  b.hs     #0x10017342c
+0x0100172fe4  mov      w15, #0xa9
+0x0100172fe8  mul      x16, x9, x19
+0x0100172fec  smulh    x9, x9, x19
+0x0100172ff0  cmp      x9, x16, asr #63
+0x0100172ff4  b.ne     #0x100173424
+0x0100172ff8  add      w8, w8, w15
+0x0100172ffc  subs     x9, x16, w8, uxtb
+0x0100173000  b.vs     #0x100173424
+0x0100173004  add      x13, x13, #1
+0x0100173008  cmp      x13, x14
+0x010017300c  b.ne     #0x100172f9c
+0x0100173010  b        #0x1001730d0
+0x0100173014  cmp      x8, #1
+0x0100173018  b.lt     #0x100173470
+0x010017301c  cmp      x8, #1
+0x0100173020  b.eq     #0x100173424
+0x0100173024  mov      x9, #0
+0x0100173028  add      w11, w19, #0x37
+0x010017302c  add      w10, w19, #0x57
+0x0100173030  add      w12, w19, #0x30
+0x0100173034  cmp      x19, #0xb
+0x0100173038  mov      w13, #0x61
+0x010017303c  csel     w10, w13, w10, lt
+0x0100173040  mov      w13, #0x41
+0x0100173044  csel     w11, w13, w11, lt
+0x0100173048  mov      w13, #0x3a
+0x010017304c  csel     w12, w12, w13, lt
+0x0100173050  add      x13, x0, #1
+0x0100173054  add      x14, x0, x8
+0x0100173058  mov      w21, #1
+0x010017305c  ldrb     w8, [x13]
+0x0100173060  cmp      w8, #0x30
+0x0100173064  b.lo     #0x100173078
+0x0100173068  cmp      w8, w12, uxtb
+0x010017306c  b.hs     #0x100173078
+0x0100173070  mov      w15, #0xd0
+0x0100173074  b        #0x1001730a8
+0x0100173078  cmp      w8, #0x41
+0x010017307c  b.lo     #0x100173090
+0x0100173080  cmp      w8, w11, uxtb
+0x0100173084  b.hs     #0x100173090
+0x0100173088  mov      w15, #0xc9
+0x010017308c  b        #0x1001730a8
+0x0100173090  mov      x20, #0
+0x0100173094  cmp      w8, #0x61
+0x0100173098  b.lo     #0x10017342c
+0x010017309c  cmp      w8, w10, uxtb
+0x01001730a0  b.hs     #0x10017342c
+0x01001730a4  mov      w15, #0xa9
+0x01001730a8  mul      x16, x9, x19
+0x01001730ac  smulh    x9, x9, x19
+0x01001730b0  cmp      x9, x16, asr #63
+0x01001730b4  b.ne     #0x100173424
+0x01001730b8  add      w8, w8, w15
+0x01001730bc  adds     x9, x16, w8, uxtb
+0x01001730c0  b.vs     #0x100173424
+0x01001730c4  add      x13, x13, #1
+0x01001730c8  cmp      x13, x14
+0x01001730cc  b.ne     #0x10017305c
+0x01001730d0  mov      w21, #0
+0x01001730d4  mov      x20, x9
+0x01001730d8  b        #0x10017342c
+0x01001730dc  cbz      x8, #0x100173424
+0x01001730e0  add      w10, w19, #0x37
+0x01001730e4  add      w9, w19, #0x57
+0x01001730e8  add      w11, w19, #0x30
+0x01001730ec  cmp      x19, #0xb
+0x01001730f0  mov      w12, #0x61
+0x01001730f4  csel     w9, w12, w9, lt
+0x01001730f8  mov      w12, #0x41
+0x01001730fc  csel     w10, w12, w10, lt
+0x0100173100  mov      w12, #0x3a
+0x0100173104  csel     w11, w11, w12, lt
+0x0100173108  cbz      x0, #0x100173198
+0x010017310c  mov      x12, #0
+0x0100173110  add      x13, x0, x8
+0x0100173114  mov      w21, #1
+0x0100173118  ldrb     w8, [x0]
+0x010017311c  cmp      w8, #0x30
+0x0100173120  b.lo     #0x100173134
+0x0100173124  cmp      w8, w11, uxtb
+0x0100173128  b.hs     #0x100173134
+0x010017312c  mov      w14, #0xd0
+0x0100173130  b        #0x100173164
+0x0100173134  cmp      w8, #0x41
+0x0100173138  b.lo     #0x10017314c
+0x010017313c  cmp      w8, w10, uxtb
+0x0100173140  b.hs     #0x10017314c
+0x0100173144  mov      w14, #0xc9
+0x0100173148  b        #0x100173164
+0x010017314c  mov      x20, #0
+0x0100173150  cmp      w8, #0x61
+0x0100173154  b.lo     #0x10017342c
+0x0100173158  cmp      w8, w9, uxtb
+0x010017315c  b.hs     #0x10017342c
+0x0100173160  mov      w14, #0xa9
+0x0100173164  mul      x15, x12, x19
+0x0100173168  smulh    x12, x12, x19
+0x010017316c  cmp      x12, x15, asr #63
+0x0100173170  b.ne     #0x100173424
+0x0100173174  add      w8, w8, w14
+0x0100173178  adds     x12, x15, w8, uxtb
+0x010017317c  b.vs     #0x100173424
+0x0100173180  add      x0, x0, #1
+0x0100173184  cmp      x0, x13
+0x0100173188  b.ne     #0x100173118
+0x010017318c  mov      w21, #0
+0x0100173190  mov      x20, x12
+0x0100173194  b        #0x10017342c
+0x0100173198  mov      x20, #0
+0x010017319c  mov      w21, #0
+0x01001731a0  b        #0x10017342c
+0x01001731a4  mov      x0, x20
+0x01001731a8  mov      x21, x1
+0x01001731ac  bl       #0x10014aac4
+0x01001731b0  mov      x20, x0
+0x01001731b4  mov      x22, x1
+0x01001731b8  mov      x0, x21
+0x01001731bc  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01001731c0  mov      x1, x22
+0x01001731c4  tbz      x1, #0x3d, #0x100172f30
+0x01001731c8  ubfx     x10, x1, #0x38, #4
+0x01001731cc  and      x8, x1, #0xffffffffffffff
+0x01001731d0  stp      x20, x8, [sp]
+0x01001731d4  and      w8, w20, #0xff
+0x01001731d8  cmp      w8, #0x2b
+0x01001731dc  b.eq     #0x1001732a8
+0x01001731e0  cmp      w8, #0x2d
+0x01001731e4  b.ne     #0x100173368
+0x01001731e8  cbz      x10, #0x10017346c
+0x01001731ec  cmp      x10, #1
+0x01001731f0  b.eq     #0x100173424
+0x01001731f4  mov      x8, #0
+0x01001731f8  add      w11, w19, #0x37
+0x01001731fc  add      w9, w19, #0x57
+0x0100173200  add      w12, w19, #0x30
+0x0100173204  cmp      x19, #0xb
+0x0100173208  mov      w13, #0x61
+0x010017320c  csel     w9, w13, w9, lt
+0x0100173210  mov      w13, #0x41
+0x0100173214  csel     w11, w13, w11, lt
+0x0100173218  mov      w13, #0x3a
+0x010017321c  csel     w12, w12, w13, lt
+0x0100173220  mov      x15, sp
+0x0100173224  orr      x13, x15, #1
+0x0100173228  add      x14, x15, x10
+0x010017322c  mov      w21, #1
+0x0100173230  ldrb     w10, [x13]
+0x0100173234  cmp      w10, #0x30
+0x0100173238  b.lo     #0x10017324c
+0x010017323c  cmp      w10, w12, uxtb
+0x0100173240  b.hs     #0x10017324c
+0x0100173244  mov      w15, #0xd0
+0x0100173248  b        #0x10017327c
+0x010017324c  cmp      w10, #0x41
+0x0100173250  b.lo     #0x100173264
+0x0100173254  cmp      w10, w11, uxtb
+0x0100173258  b.hs     #0x100173264
+0x010017325c  mov      w15, #0xc9
+0x0100173260  b        #0x10017327c
+0x0100173264  mov      x20, #0
+0x0100173268  cmp      w10, #0x61
+0x010017326c  b.lo     #0x10017342c
+0x0100173270  cmp      w10, w9, uxtb
+0x0100173274  b.hs     #0x10017342c
+0x0100173278  mov      w15, #0xa9
+0x010017327c  mul      x16, x8, x19
+0x0100173280  smulh    x8, x8, x19
+0x0100173284  cmp      x8, x16, asr #63
+0x0100173288  b.ne     #0x100173424
+0x010017328c  add      w8, w10, w15
+0x0100173290  subs     x8, x16, w8, uxtb
+0x0100173294  b.vs     #0x100173424
+0x0100173298  add      x13, x13, #1
+0x010017329c  cmp      x13, x14
+0x01001732a0  b.ne     #0x100173230
+0x01001732a4  b        #0x100173418
+0x01001732a8  cbz      x10, #0x100173474
+0x01001732ac  cmp      x10, #1
+0x01001732b0  b.eq     #0x100173424
+0x01001732b4  mov      x8, #0
+0x01001732b8  add      w11, w19, #0x37
+0x01001732bc  add      w9, w19, #0x57
+0x01001732c0  add      w12, w19, #0x30
+0x01001732c4  cmp      x19, #0xb
+0x01001732c8  mov      w13, #0x61
+0x01001732cc  csel     w9, w13, w9, lt
+0x01001732d0  mov      w13, #0x41
+0x01001732d4  csel     w11, w13, w11, lt
+0x01001732d8  mov      w13, #0x3a
+0x01001732dc  csel     w12, w12, w13, lt
+0x01001732e0  mov      x15, sp
+0x01001732e4  orr      x13, x15, #1
+0x01001732e8  add      x14, x15, x10
+0x01001732ec  mov      w21, #1
+0x01001732f0  ldrb     w10, [x13]
+0x01001732f4  cmp      w10, #0x30
+0x01001732f8  b.lo     #0x10017330c
+0x01001732fc  cmp      w10, w12, uxtb
+0x0100173300  b.hs     #0x10017330c
+0x0100173304  mov      w15, #0xd0
+0x0100173308  b        #0x10017333c
+0x010017330c  cmp      w10, #0x41
+0x0100173310  b.lo     #0x100173324
+0x0100173314  cmp      w10, w11, uxtb
+0x0100173318  b.hs     #0x100173324
+0x010017331c  mov      w15, #0xc9
+0x0100173320  b        #0x10017333c
+0x0100173324  mov      x20, #0
+0x0100173328  cmp      w10, #0x61
+0x010017332c  b.lo     #0x10017342c
+0x0100173330  cmp      w10, w9, uxtb
+0x0100173334  b.hs     #0x10017342c
+0x0100173338  mov      w15, #0xa9
+0x010017333c  mul      x16, x8, x19
+0x0100173340  smulh    x8, x8, x19
+0x0100173344  cmp      x8, x16, asr #63
+0x0100173348  b.ne     #0x100173424
+0x010017334c  add      w8, w10, w15
+0x0100173350  adds     x8, x16, w8, uxtb
+0x0100173354  b.vs     #0x100173424
+0x0100173358  add      x13, x13, #1
+0x010017335c  cmp      x13, x14
+0x0100173360  b.ne     #0x1001732f0
+0x0100173364  b        #0x100173418
+0x0100173368  cbz      x10, #0x100173424
+0x010017336c  mov      x8, #0
+0x0100173370  add      w11, w19, #0x37
+0x0100173374  add      w9, w19, #0x57
+0x0100173378  add      w12, w19, #0x30
+0x010017337c  cmp      x19, #0xb
+0x0100173380  mov      w13, #0x61
+0x0100173384  csel     w9, w13, w9, lt
+0x0100173388  mov      w13, #0x41
+0x010017338c  csel     w11, w13, w11, lt
+0x0100173390  mov      w13, #0x3a
+0x0100173394  csel     w12, w12, w13, lt
+0x0100173398  mov      x13, sp
+0x010017339c  add      x14, x13, x10
+0x01001733a0  mov      w21, #1
+0x01001733a4  ldrb     w10, [x13]
+0x01001733a8  cmp      w10, #0x30
+0x01001733ac  b.lo     #0x1001733c0
+0x01001733b0  cmp      w10, w12, uxtb
+0x01001733b4  b.hs     #0x1001733c0
+0x01001733b8  mov      w15, #0xd0
+0x01001733bc  b        #0x1001733f0
+0x01001733c0  cmp      w10, #0x41
+0x01001733c4  b.lo     #0x1001733d8
+0x01001733c8  cmp      w10, w11, uxtb
+0x01001733cc  b.hs     #0x1001733d8
+0x01001733d0  mov      w15, #0xc9
+0x01001733d4  b        #0x1001733f0
+0x01001733d8  mov      x20, #0
+0x01001733dc  cmp      w10, #0x61
+0x01001733e0  b.lo     #0x10017342c
+0x01001733e4  cmp      w10, w9, uxtb
+0x01001733e8  b.hs     #0x10017342c
+0x01001733ec  mov      w15, #0xa9
+0x01001733f0  mul      x16, x8, x19
+0x01001733f4  smulh    x8, x8, x19
+0x01001733f8  cmp      x8, x16, asr #63
+0x01001733fc  b.ne     #0x100173424
+0x0100173400  add      w8, w10, w15
+0x0100173404  adds     x8, x16, w8, uxtb
+0x0100173408  b.vs     #0x100173424
+0x010017340c  add      x13, x13, #1
+0x0100173410  cmp      x13, x14
+0x0100173414  b.ne     #0x1001733a4
+0x0100173418  mov      w21, #0
+0x010017341c  mov      x20, x8
+0x0100173420  b        #0x10017342c
+0x0100173424  mov      x20, #0
+0x0100173428  mov      w21, #1
+0x010017342c  mov      x0, x1
+0x0100173430  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x0100173434  mov      x0, x20
+0x0100173438  mov      x1, x21
+0x010017343c  ldp      x29, x30, [sp, #0x40]
+0x0100173440  ldp      x20, x19, [sp, #0x30]
+0x0100173444  ldp      x22, x21, [sp, #0x20]
+0x0100173448  add      sp, sp, #0x50
+0x010017344c  retab    
+0x0100173450  mov      x0, x20
+0x0100173454  mov      x20, x1
+0x0100173458  bl       #0x1001acdec  ; -> _$ss13_StringObjectV10sharedUTF8SRys5UInt8VGvg
+0x010017345c  mov      x8, x1
+0x0100173460  mov      x1, x20
+0x0100173464  b        #0x100172f40
+0x0100173468  brk      #1
+0x010017346c  brk      #1
+0x0100173470  brk      #1
+0x0100173474  brk      #1
+0x0100173478  pacibsp  
+0x010017347c  sub      sp, sp, #0x50
+0x0100173480  stp      x23, x22, [sp, #0x20]
+0x0100173484  stp      x20, x19, [sp, #0x30]
+0x0100173488  stp      x29, x30, [sp, #0x40]
+0x010017348c  add      x29, sp, #0x40
+0x0100173490  tbnz     x3, #0x3c, #0x100173524
+0x0100173494  mov      x19, x3
+0x0100173498  mov      x20, x2
+0x010017349c  mov      x22, x1
+0x01001734a0  mov      x23, x0
+0x01001734a4  tbnz     x3, #0x3d, #0x1001734cc
+0x01001734a8  tbz      x20, #0x3c, #0x100173530
+0x01001734ac  and      x8, x19, #0xfffffffffffffff
+0x01001734b0  add      x0, x8, #0x20
+0x01001734b4  adrp     x16, #0x100173000
+0x01001734b8  add      x16, x16, #0x548
+0x01001734bc  mov      x17, #0x5fbb
+0x01001734c0  pacia    x16, x17
+0x01001734c4  mov      x5, x16
+0x01001734c8  b        #0x1001734ec
+0x01001734cc  and      x8, x19, #0xffffffffffffff
+0x01001734d0  stp      x20, x8, [sp, #0x10]
+0x01001734d4  adrp     x16, #0x100173000
+0x01001734d8  add      x16, x16, #0x548
+0x01001734dc  mov      x17, #0x5fbb
+0x01001734e0  pacia    x16, x17
+0x01001734e4  mov      x5, x16
+0x01001734e8  add      x0, sp, #0x10
+0x01001734ec  mov      x1, x23
+0x01001734f0  mov      x2, x22
+0x01001734f4  mov      x3, x20
+0x01001734f8  mov      x4, x19
+0x01001734fc  mov      x6, #0
+0x0100173500  bl       #0x1001739c8
+0x0100173504  cbz      x21, #0x10017350c
+0x0100173508  b        #0x100173510
+0x010017350c  and      w1, w1, #0xff
+0x0100173510  ldp      x29, x30, [sp, #0x40]
+0x0100173514  ldp      x20, x19, [sp, #0x30]
+0x0100173518  ldp      x23, x22, [sp, #0x20]
+0x010017351c  add      sp, sp, #0x50
+0x0100173520  retab    
+0x0100173524  mov      x0, #0
+0x0100173528  mov      w1, #0x100
+0x010017352c  b        #0x100173510
+0x0100173530  mov      x0, x20
+0x0100173534  mov      x1, x19
+0x0100173538  str      x21, [sp, #8]
+0x010017353c  bl       #0x1001acdec  ; -> _$ss13_StringObjectV10sharedUTF8SRys5UInt8VGvg
+0x0100173540  ldr      x21, [sp, #8]
+0x0100173544  b        #0x1001734b4  ; -> __objc_empty_cache
+0x0100173548  ldrb     w9, [x0]
+0x010017354c  cmp      w9, #0x2b
+0x0100173550  b.eq     #0x1001735b8
+0x0100173554  cmp      w9, #0x2d
+0x0100173558  b.ne     #0x100173614
+0x010017355c  cmp      x1, #1
+0x0100173560  b.lt     #0x100173680
+0x0100173564  cmp      x1, #1
+0x0100173568  b.eq     #0x100173664
+0x010017356c  mov      x9, #0
+0x0100173570  add      x11, x0, #1
+0x0100173574  mov      w12, #0xa
+0x0100173578  add      x13, x0, x1
+0x010017357c  ldrb     w10, [x11], #1
+0x0100173580  sub      w10, w10, #0x30
+0x0100173584  cmp      w10, #9
+0x0100173588  b.hi     #0x100173664
+0x010017358c  smulh    x14, x9, x12
+0x0100173590  add      x9, x9, x9, lsl #2
+0x0100173594  lsl      x9, x9, #1
+0x0100173598  cmp      x14, x9, asr #63
+0x010017359c  b.ne     #0x100173664
+0x01001735a0  subs     x9, x9, w10, uxtb
+0x01001735a4  b.vs     #0x100173664
+0x01001735a8  mov      w10, #0
+0x01001735ac  cmp      x11, x13
+0x01001735b0  b.ne     #0x10017357c
+0x01001735b4  b        #0x10017366c
+0x01001735b8  cmp      x1, #1
+0x01001735bc  b.lt     #0x100173684
+0x01001735c0  cmp      x1, #1
+0x01001735c4  b.eq     #0x100173664
+0x01001735c8  mov      x9, #0
+0x01001735cc  add      x11, x0, #1
+0x01001735d0  mov      w12, #0xa
+0x01001735d4  add      x13, x0, x1
+0x01001735d8  ldrb     w10, [x11], #1
+0x01001735dc  sub      w10, w10, #0x30
+0x01001735e0  cmp      w10, #9
+0x01001735e4  b.hi     #0x100173664
+0x01001735e8  smulh    x14, x9, x12
+0x01001735ec  add      x9, x9, x9, lsl #2
+0x01001735f0  lsl      x9, x9, #1
+0x01001735f4  cmp      x14, x9, asr #63
+0x01001735f8  b.ne     #0x100173664
+0x01001735fc  adds     x9, x9, w10, uxtb
+0x0100173600  b.vs     #0x100173664
+0x0100173604  mov      w10, #0
+0x0100173608  cmp      x11, x13
+0x010017360c  b.ne     #0x1001735d8
+0x0100173610  b        #0x10017366c
+0x0100173614  cbz      x1, #0x100173664
+0x0100173618  mov      x9, #0
+0x010017361c  cbz      x0, #0x100173678
+0x0100173620  add      x11, x0, x1
+0x0100173624  mov      w12, #0xa
+0x0100173628  ldrb     w10, [x0], #1
+0x010017362c  sub      w10, w10, #0x30
+0x0100173630  cmp      w10, #9
+0x0100173634  b.hi     #0x100173664
+0x0100173638  smulh    x13, x9, x12
+0x010017363c  add      x9, x9, x9, lsl #2
+0x0100173640  lsl      x9, x9, #1
+0x0100173644  cmp      x13, x9, asr #63
+0x0100173648  b.ne     #0x100173664
+0x010017364c  adds     x9, x9, w10, uxtb
+0x0100173650  b.vs     #0x100173664
+0x0100173654  mov      w10, #0
+0x0100173658  cmp      x0, x11
+0x010017365c  b.ne     #0x100173628
+0x0100173660  b        #0x10017366c
+0x0100173664  mov      x9, #0
+0x0100173668  mov      w10, #1
+0x010017366c  str      x9, [x8]
+0x0100173670  strb     w10, [x8, #8]
+0x0100173674  ret      
+0x0100173678  mov      w10, #0
+0x010017367c  b        #0x10017366c
+0x0100173680  brk      #1
+0x0100173684  brk      #1
+0x0100173688  pacibsp  
+0x010017368c  stp      x28, x27, [sp, #-0x60]!
+0x0100173690  stp      x26, x25, [sp, #0x10]
+0x0100173694  stp      x24, x23, [sp, #0x20]
+0x0100173698  stp      x22, x21, [sp, #0x30]
+0x010017369c  stp      x20, x19, [sp, #0x40]
+0x01001736a0  stp      x29, x30, [sp, #0x50]
+0x01001736a4  add      x29, sp, #0x50
+0x01001736a8  ldr      x19, [x0, #0x10]
+0x01001736ac  cbz      x19, #0x10017376c
+0x01001736b0  mov      x21, x0
+0x01001736b4  adrp     x0, #0x100288000
+0x01001736b8  add      x0, x0, #0xaf0
+0x01001736bc  adrp     x1, #0x1001d3000
+0x01001736c0  add      x1, x1, #0xfe0
+0x01001736c4  bl       #0x100007184
+0x01001736c8  mov      x20, x0
+0x01001736cc  mov      x0, x19
+0x01001736d0  bl       #0x1001acedc  ; -> _$ss18_DictionaryStorageC8allocate8capacityAByxq_GSi_tFZ
+0x01001736d4  mov      x20, x0
+0x01001736d8  add      x24, x0, #0x40
+0x01001736dc  add      x25, x21, #0x20
+0x01001736e0  bl       #0x1001af22c  ; -> _swift_retain_x20
+0x01001736e4  mov      x26, #0
+0x01001736e8  mov      w27, #1
+0x01001736ec  add      x8, x26, x26, lsl #1
+0x01001736f0  add      x9, x25, x8, lsl #3
+0x01001736f4  ldp      x21, x22, [x9]
+0x01001736f8  ldr      x23, [x9, #0x10]
+0x01001736fc  mov      x0, x22
+0x0100173700  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x0100173704  bl       #0x1001aeabc  ; -> _objc_retain_x23
+0x0100173708  mov      x23, x0
+0x010017370c  mov      x0, x21
+0x0100173710  mov      x1, x22
+0x0100173714  bl       #0x100129220
+0x0100173718  tbnz     w1, #0, #0x100173794
+0x010017371c  lsr      x8, x0, #3
+0x0100173720  and      x8, x8, #0x1ffffffffffffff8
+0x0100173724  lsl      x9, x27, x0
+0x0100173728  ldr      x10, [x24, x8]
+0x010017372c  orr      x9, x10, x9
+0x0100173730  str      x9, [x24, x8]
+0x0100173734  ldr      x8, [x20, #0x30]
+0x0100173738  add      x9, x8, x0, lsl #4
+0x010017373c  stp      x21, x22, [x9]
+0x0100173740  ldr      x8, [x20, #0x38]
+0x0100173744  str      x23, [x8, x0, lsl #3]
+0x0100173748  ldr      x8, [x20, #0x10]
+0x010017374c  adds     x8, x8, #1
+0x0100173750  b.vs     #0x100173798
+0x0100173754  str      x8, [x20, #0x10]
+0x0100173758  add      x26, x26, #1
+0x010017375c  subs     x19, x19, #1
+0x0100173760  b.ne     #0x1001736ec
+0x0100173764  bl       #0x1001af11c  ; -> _swift_release_x20
+0x0100173768  b        #0x100173774
+0x010017376c  adrp     x20, #0x100266000
+0x0100173770  ldr      x20, [x20, #0x400]
+0x0100173774  mov      x0, x20
+0x0100173778  ldp      x29, x30, [sp, #0x50]
+0x010017377c  ldp      x20, x19, [sp, #0x40]
+0x0100173780  ldp      x22, x21, [sp, #0x30]
+0x0100173784  ldp      x24, x23, [sp, #0x20]
+0x0100173788  ldp      x26, x25, [sp, #0x10]
+0x010017378c  ldp      x28, x27, [sp], #0x60
+0x0100173790  retab    
+0x0100173794  brk      #1
+0x0100173798  brk      #1
+0x010017379c  pacibsp  
+0x01001737a0  orr      x29, x29, #0x1000000000000000
+0x01001737a4  sub      sp, sp, #0x20
+0x01001737a8  stp      x29, x30, [sp, #0x10]
+0x01001737ac  add      x16, sp, #8
+0x01001737b0  movk     x16, #0xc31a, lsl #48
+0x01001737b4  mov      x17, x22
+0x01001737b8  pacdb    x17, x16
+0x01001737bc  str      x17, [sp, #8]
+0x01001737c0  add      x29, sp, #0x10
+0x01001737c4  ldr      x20, [x20, #0x20]
+0x01001737c8  adrp     x8, #0x1001d3000
+0x01001737cc  ldr      w0, [x8, #0xd94]
+0x01001737d0  bl       #0x1001af30c  ; -> _swift_task_alloc
+0x01001737d4  mov      x17, x22
+0x01001737d8  str      x0, [x22, #0x10]
+0x01001737dc  mov      x16, x0
+0x01001737e0  movk     x16, #0xbda2, lsl #48
+0x01001737e4  pacda    x17, x16
+0x01001737e8  str      x17, [x0]
+0x01001737ec  add      x8, x0, #8
+0x01001737f0  adrp     x16, #0x10003f000
+0x01001737f4  add      x16, x16, #0x8f4
+0x01001737f8  mov      x17, x8
+0x01001737fc  movk     x17, #0xd707, lsl #48

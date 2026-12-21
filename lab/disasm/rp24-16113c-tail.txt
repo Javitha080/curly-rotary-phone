@@ -1,0 +1,57 @@
+0x01001613f0  b.vs     #0x1001618f8
+0x01001613f4  cmp      x27, x22
+0x01001613f8  b.ge     #0x100161860
+0x01001613fc  ldr      x24, [x26, x27, lsl #3]
+0x0100161400  cbz      x24, #0x1001613ec
+0x0100161404  rbit     x8, x24
+0x0100161408  clz      x8, x8
+0x010016140c  ldur     x9, [x29, #-0xc8]
+0x0100161410  ldr      x9, [x9, #0x30]
+0x0100161414  lsl      x10, x27, #0xa
+0x0100161418  orr      x8, x10, x8, lsl #4
+0x010016141c  add      x10, x9, x8
+0x0100161420  ldp      x20, x28, [x10]
+0x0100161424  adrp     x8, #0x100283000
+0x0100161428  add      x0, x8, #0x988
+0x010016142c  bl       #0x1001ae8ec  ; -> _objc_opt_self
+0x0100161430  mov      x19, x0
+0x0100161434  mov      x0, x28
+0x0100161438  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x010016143c  stur     x20, [x29, #-0xc0]
+0x0100161440  mov      x0, x20
+0x0100161444  mov      x1, x28
+0x0100161448  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x010016144c  mov      x21, x0
+0x0100161450  mov      x0, x19
+0x0100161454  mov      x2, x21
+0x0100161458  bl       #0x1001b6580  ; [sel baseClientName:]
+0x010016145c  mov      x29, x29
+0x0100161460  bl       #0x1001aea2c  ; -> _objc_retainAutoreleasedReturnValue
+0x0100161464  mov      x20, x0
+0x0100161468  bl       #0x1001ae95c  ; -> _objc_release_x21
+0x010016146c  cbnz     x20, #0x10016148c
+0x0100161470  mov      x0, #0
+0x0100161474  bl       #0x1001ac7ac  ; -> _$sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ
+0x0100161478  mov      x21, x1
+0x010016147c  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x0100161480  mov      x20, x0
+0x0100161484  mov      x0, x21
+0x0100161488  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x010016148c  sub      x8, x24, #1
+0x0100161490  and      x24, x8, x24
+0x0100161494  bl       #0x10001e75c  ; -> _CFArrayGetValueAtIndex
+0x0100161498  ldp      x21, x23, [x0]
+0x010016149c  mov      x0, x23
+0x01001614a0  bl       #0x1001aee5c  ; -> _swift_bridgeObjectRetain
+0x01001614a4  mov      x0, x21
+0x01001614a8  mov      x1, x23
+0x01001614ac  bl       #0x1001ac79c  ; -> _$sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+0x01001614b0  mov      x21, x0
+0x01001614b4  mov      x0, x23
+0x01001614b8  bl       #0x1001aee3c  ; -> _swift_bridgeObjectRelease
+0x01001614bc  stur     xzr, [x29, #-0xa8]
+0x01001614c0  sub      x4, x29, #0xa8
+0x01001614c4  mov      x0, x19
+0x01001614c8  mov      x2, x20
+0x01001614cc  mov      x3, x21
+0x01001614d0  bl       #0x1001c3160  ; [sel unregisterClient:forService:error:]

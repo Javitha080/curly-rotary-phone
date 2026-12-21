@@ -1,0 +1,18 @@
+0x010001e748  blraa    x8, x16
+0x010001e74c  mov      x0, x19
+0x010001e750  ldp      x29, x30, [sp, #0x10]
+0x010001e754  ldp      x20, x19, [sp], #0x20
+0x010001e758  retab    
+0x010001e75c  adrp     x0, #0x100258000
+0x010001e760  add      x0, x0, #0x218
+0x010001e764  ret      
+0x010001e768  adrp     x0, #0x100258000
+0x010001e76c  add      x0, x0, #0x228
+0x010001e770  ret      
+0x010001e774  pacibsp  
+0x010001e778  stp      x28, x27, [sp, #-0x60]!
+0x010001e77c  stp      x26, x25, [sp, #0x10]
+0x010001e780  stp      x24, x23, [sp, #0x20]
+0x010001e784  stp      x22, x21, [sp, #0x30]
+0x010001e788  stp      x20, x19, [sp, #0x40]
+0x010001e78c  stp      x29, x30, [sp, #0x50]

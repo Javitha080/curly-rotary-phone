@@ -1,0 +1,119 @@
+{
+ "AAPL,phandle": "b'W\\x00\\x00\\x00'",
+ "IODeviceMemory": [
+  [
+   {
+    "address": 9701425152,
+    "length": 442368
+   }
+  ],
+  [
+   {
+    "address": 9697558528,
+    "length": 393216
+   }
+  ]
+ ],
+ "IOInterruptControllers": [
+  "IOInterruptController00000023",
+  "IOInterruptController00000023",
+  "IOInterruptController00000023",
+  "IOInterruptController00000023"
+ ],
+ "IOInterruptSpecifiers": [
+  "b'\\xd5\\x00\\x00\\x00'",
+  "b'\\xd4\\x00\\x00\\x00'",
+  "b'\\xd7\\x00\\x00\\x00'",
+  "b'\\xd6\\x00\\x00\\x00'"
+ ],
+ "IOReportLegend": [
+  {
+   "IOReportChannelInfo": {
+    "IOReportChannelUnit": 0
+   },
+   "IOReportChannels": [
+    [
+     5291294645182136320,
+     4295098369,
+     "               First Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182136321,
+     4295098369,
+     "              Second Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182136322,
+     4295098369,
+     "        First Level Interrupt Handler Time (MATUs)"
+    ],
+    [
+     5291294645182136323,
+     4295098369,
+     "   Second Level Interrupt Handler CPU Time (MATUs)"
+    ],
+    [
+     5291294645182136324,
+     4295098369,
+     "Second Level Interrupt Handler System Time (MATUs)"
+    ]
+   ],
+   "IOReportGroupName": "Interrupt Statistics (by index)",
+   "IOReportSubGroupName": "sep 2"
+  },
+  {
+   "IOReportChannelInfo": {
+    "IOReportChannelUnit": 0
+   },
+   "IOReportChannels": [
+    [
+     5291294645182070784,
+     4295098369,
+     "               First Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182070785,
+     4295098369,
+     "              Second Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182070786,
+     4295098369,
+     "        First Level Interrupt Handler Time (MATUs)"
+    ],
+    [
+     5291294645182070787,
+     4295098369,
+     "   Second Level Interrupt Handler CPU Time (MATUs)"
+    ],
+    [
+     5291294645182070788,
+     4295098369,
+     "Second Level Interrupt Handler System Time (MATUs)"
+    ]
+   ],
+   "IOReportGroupName": "Interrupt Statistics (by index)",
+   "IOReportSubGroupName": "sep 1"
+  }
+ ],
+ "IOReportLegendPublic": true,
+ "aarch64": "b''",
+ "aot-power": "b'\\x01\\x00\\x00\\x00'",
+ "clock-gates": "b''",
+ "clock-ids": "b'r\\x01\\x00\\x00'",
+ "compatible": "b'iop-sep,ascwrap-v4\\x00'",
+ "cpu-ctrl-filtered": "b''",
+ "cpu-run-timestamp": 178667650,
+ "device_type": "b'sep\\x00'",
+ "interrupt-parent": "b'#\\x00\\x00\\x00'",
+ "interrupts": "b'\\xd5\\x00\\x00\\x00\\xd4\\x00\\x00\\x00\\xd7\\x00\\x00\\x00\\xd6\\x00\\x00\\x00'",
+ "iommu-parent": "b'\\\\\\x00\\x00\\x00'",
+ "iop-version": "b'\\x01\\x00\\x00\\x00'",
+ "name": "b'sep\\x00'",
+ "power-gates": "b''",
+ "reg": "b'\\x00\\x00@B\\x00\\x00\\x00\\x00\\x00\\xc0\\x06\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x05B\\x00\\x00\\x00\\x00\\x00\\x00\\x06\\x00\\x00\\x00\\x00\\x00'",
+ "role": "b'SEP\\x00'",
+ "self-power-gate": "b''",
+ "sepfw-loaded": "b'\\x01\\x00\\x00\\x00'",
+ "sika-support": "b'\\x01\\x00\\x00\\x00'"
+}

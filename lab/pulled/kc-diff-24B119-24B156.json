@@ -1,0 +1,53 @@
+{
+ "old": "lab\\pulled\\kernelcache.24B119.bin",
+ "new": "lab\\pulled\\kernelcache.24B156.bin",
+ "old_sha256": "5edba8bacade83ea29c67cc1b3e44793694a93ef2473d78ce610237b553f0f41",
+ "new_sha256": "2f50ac8d8c1f846e0e856c6034a397ecf8b337921d25e956c90026de2ed0e591",
+ "diff_bytes": 1826,
+ "runs": 122,
+ "changed_sections": [
+  {
+   "kext": "<unmapped>",
+   "segment": "",
+   "section": "",
+   "bytes": 1752,
+   "runs": 110,
+   "first": 40,
+   "last": 63483629
+  },
+  {
+   "kext": "com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
+   "segment": "__TEXT",
+   "section": "__cstring",
+   "bytes": 74,
+   "runs": 12,
+   "first": 4356817,
+   "last": 4357087
+  }
+ ],
+ "kext_changes": [
+  {
+   "name": "com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
+   "status": "modified",
+   "text_blob": true,
+   "sections": {
+    "__TEXT,__cstring": {
+     "old": "b139824eb79ef0104e0c71da46e25f73aa061df4e3bd9ddee8714f369a4a2576",
+     "new": "df60a01510e4a0a989238582707e9a671e51125b9cea6d423b36afda51c02985"
+    }
+   }
+  },
+  {
+   "name": "com.apple.filesystems.tmpfs",
+   "status": "modified",
+   "text_blob": true,
+   "sections": {}
+  },
+  {
+   "name": "com.apple.kec.Compression",
+   "status": "modified",
+   "text_blob": true,
+   "sections": {}
+  }
+ ]
+}

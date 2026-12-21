@@ -1,0 +1,2378 @@
+{
+ "changed": [
+  {
+   "name": "com.apple.AGXFirmwareKextG13PRTBuddy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.AGXFirmwareKextRTBuddy64",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": false
+  },
+  {
+   "name": "com.apple.AGXG13P",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.AUC",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.EXBrightCalibrationConsumer",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.IOTextEncryptionFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AFKHIDTBDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AOPTouchKext",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ASIOKit",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleA7IOP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleA7IOP-ASCWrap-v4",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleALSColorSensor",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAOPAD5860",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAOPAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAOPHaptics",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAOPVoiceTrigger",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleARMPMU",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleARMPlatform",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleARMWatchdogTimer",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAVD",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAVE2",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAcornDisplayPMU",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleActuatorDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAstrisGpioProbe",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAudioClockLibs",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleAuthCP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBSDKextStarter",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandM20",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCIMAVControl",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCIMAVPDP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothDebug",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothDebugService",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothModule",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleC26Charger",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleCS35L27Amp",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleCS42L77Audio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleCSEmbeddedAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleCallbackPowerSource",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleConvergedIPCOLYBTControl",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleConvergedPCI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDAPF",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDCP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDCPDPTXProxy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDiagnosticDataAccessReadOnly",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDialogPMU",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDiskImages2",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleDockChannel",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEffaceableBlockDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEffaceableStorage",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudioLibs",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudioResourceManager",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedGPS",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedLightSensor",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedMikeyBus",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedPCIE",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedTempSensor",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedTouchEEPROM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedUSB",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedUSBHost",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleEventLogHandler",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleFAN53740",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleFireStormErrorHandler",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleFirmwareKit",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleFirmwareUpdateKext",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleGPIOCanary",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleGPIOICController",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleGameControllerPersonality",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleGenericMultitouch",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleH10PearlCameraInterface",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleH11ANEInterface",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleH13CameraInterface",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDKeyboard",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransport",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportFIFO",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportMailbox",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportSCMCommon",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportSPI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHapticsSupportLEAP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleHapticsSupportNVM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleIDAMInterface",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleIDV",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleIISController",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleIPAppender",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleInputDeviceSupport",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleInterruptController",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleJPEGDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleLockdownMode",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleM2ScalerCSCDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleM68Buttons",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMCA2-T8101",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMikeyBusAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMobileApNonce",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMobileDispH13P-DCP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMobileFileIntegrity",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMultiFunctionManager",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMultitouchDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleMultitouchSPI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleNANDConfigAccess",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleOLYHAL",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleOnboardSerial",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleOrion",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePIODMA",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePMGR",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePMP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePMPFirmware",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePPMCPMS",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleParrot",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePearlSEPDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ApplePhoneBTM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleProxDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8920XPWM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8940XI2C",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8960XNCO",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleS8000AES",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleS8000DWI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSART",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSEPCredentialManager",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSEPKeyStore",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSEPManager",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSMC",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSMCWirelessCharger",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPIMC",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPMI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPMIPMU",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPU",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPURose",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSPUSphere",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSSE",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSamsungSerial",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSerialShim",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSmartBatteryManagerEmbedded",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleSmartIO2",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleStockholmControl",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT7000USBOTGDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8020DART",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8030SOCTuner",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8101",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8101CLPCv3",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8101PCIe",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8101PMGR",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleT8101TypeCPhy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleTemperatureSensor",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleTopCaseHIDEventDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleTriStar",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleTypeCPhy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBCardReader",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceAudioController",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceMux",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceNCM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBEthernetDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBEthernetHost",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBHostMergeProperties",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBMike",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBTopCaseDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBXDCI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AppleUSBXDCIARM",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.AudioDMAController-T8101",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DCPAVFamilyProxy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DCPDPFamilyProxy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages.FileBackingStore",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages.KernelBacked",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages.RAMBackingStore",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages.ReadWriteDiskImage",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.DiskImages.UDIFDiskImage",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.ExclavesAudioKext",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.FairPlayIOKit",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.IISAudioIsolatedStreamECProxy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.IOAudioCodecs",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.IODARTFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.IOHIDPowerSource",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.IOSlaveProcessor",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.RTBuddy",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.VideoProcessing",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.corecapture",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.mDNSOffloadUserClient-Embedded",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleSynopsysUSBXHCI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBCommon",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostCompositeDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostDeviceSupport",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostPacketFilter",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostiOSDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHub",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBXHCI",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.IOUSBHostHIDDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.cdc",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.cdc.ecm",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.cdc.ncm",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.ethernet.asix",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.driver.usb.networking",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.filesystems.apfs",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.filesystems.lifs",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.filesystems.tmpfs",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.AppleARMIISAudio",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.AppleSEPGenericTransfer",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.CoreAnalyticsFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOAVFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOAccessoryManager",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOAccessoryPortUSB",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOAudio2Family",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOBiometricFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOCECFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOCryptoAcceleratorFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IODisplayPortFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOGPUFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOGameControllerFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOHDCPFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOHIDFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOMIPIFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOMikeyBusFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOMobileGraphicsFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOMobileGraphicsFamily-DCP",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IONVMeFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IONetworkFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IONetworkingFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOPCIFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOPortFamily",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": false
+  },
+  {
+   "name": "com.apple.iokit.IOReportFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSCSIArchitectureModelFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSCSIBlockCommandsDevice",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSerialFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSkywalkFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSlowAdaptiveClockingFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOStorageFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOStreamFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOSurface",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOTimeSyncFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOUSBDeviceFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOUSBHostFamily",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOUSBMassStorageDriver",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.iokit.IOUserEthernet",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kec.Compression",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kec.Libm",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kec.corecrypto",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kec.pthread",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kernel",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kext.AppleMatch",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.kext.CoreTrust",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.nke.l2tp",
+   "status": "modified",
+   "sections": [
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.nke.ppp",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.plugin.IOgPTPPlugin",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.security.AKSAnalytics",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.security.AppleImage4",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.security.Image4",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  },
+  {
+   "name": "com.apple.security.sandbox",
+   "status": "modified",
+   "sections": [
+    "__DATA_CONST,__const",
+    "__TEXT,__const",
+    "__TEXT,__cstring",
+    "__TEXT_EXEC,__text"
+   ],
+   "text_blob": true
+  }
+ ]
+}

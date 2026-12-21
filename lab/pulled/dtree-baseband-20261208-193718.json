@@ -1,0 +1,104 @@
+{
+ "AAPL,phandle": "b'\\x04\\x01\\x00\\x00'",
+ "IOInterruptControllers": [
+  "IOInterruptController0000002B",
+  "IOInterruptController00000069"
+ ],
+ "IOInterruptSpecifiers": [
+  "b'\\x8b\\x00\\x00\\x00\\x04\\x00\\x00\\x00'",
+  "b'\\x10\\x00\\x00\\x00'"
+ ],
+ "IOReportLegend": [
+  {
+   "IOReportChannelInfo": {
+    "IOReportChannelUnit": 0
+   },
+   "IOReportChannels": [
+    [
+     5291294645182005248,
+     4295098369,
+     "               First Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182005249,
+     4295098369,
+     "              Second Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182005250,
+     4295098369,
+     "        First Level Interrupt Handler Time (MATUs)"
+    ],
+    [
+     5291294645182005251,
+     4295098369,
+     "   Second Level Interrupt Handler CPU Time (MATUs)"
+    ],
+    [
+     5291294645182005252,
+     4295098369,
+     "Second Level Interrupt Handler System Time (MATUs)"
+    ]
+   ],
+   "IOReportGroupName": "Interrupt Statistics (by index)",
+   "IOReportSubGroupName": "baseband 0"
+  },
+  {
+   "IOReportChannelInfo": {
+    "IOReportChannelUnit": 0
+   },
+   "IOReportChannels": [
+    [
+     5291294645182070784,
+     4295098369,
+     "               First Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182070785,
+     4295098369,
+     "              Second Level Interrupt Handler Count"
+    ],
+    [
+     5291294645182070786,
+     4295098369,
+     "        First Level Interrupt Handler Time (MATUs)"
+    ],
+    [
+     5291294645182070787,
+     4295098369,
+     "   Second Level Interrupt Handler CPU Time (MATUs)"
+    ],
+    [
+     5291294645182070788,
+     4295098369,
+     "Second Level Interrupt Handler System Time (MATUs)"
+    ]
+   ],
+   "IOReportGroupName": "Interrupt Statistics (by index)",
+   "IOReportSubGroupName": "baseband 1"
+  }
+ ],
+ "IOReportLegendPublic": true,
+ "backpowering-alias-count": "b'\\x01\\x00\\x00\\x00'",
+ "backpowering-alias0": "b'function-coredump\\x00'",
+ "backpowering-pin-count": "b'\\x00\\x00\\x00\\x00'",
+ "class": "b'\\x03\\x00\\x00\\x00'",
+ "compatible": "b'baseband,n41\\x00'",
+ "config": "b'\\xfa\\x00\\x00\\x00\\xf4\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\xe8\\x03\\x00\\x00d\\x00\\x00\\x00d\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00d\\x00\\x00\\x00'",
+ "default-options": "b'\\x04\\x00\\x00\\x00'",
+ "device-imei": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+ "device_type": "b'baseband\\x00'",
+ "function-bb_ap_time_sync": "b'+\\x00\\x00\\x00OIPG\\xc1\\x00\\x00\\x00\\x00\\x01\\x00\\x00'",
+ "function-bb_on": "b'i\\x00\\x00\\x004WKp51Pg\\x00\\x00\\x80\\x00'",
+ "function-coredump": "b'+\\x00\\x00\\x00OIPG\\x8a\\x00\\x00\\x00\\x01\\x01\\x00\\x00'",
+ "function-pcie_port_control": "b'\\xd6\\x00\\x00\\x00CtrP\\xda\\x00\\x00\\x00'",
+ "function-pmu_exton": "b'i\\x00\\x00\\x004RKp90Pg\\x00\\x00\\x00\\x02'",
+ "function-pmu_exton_config": "b'i\\x00\\x00\\x004WKp90Pg\\x00\\x00\\x00\\x07'",
+ "function-reset_det": "b'+\\x00\\x00\\x00OIPG\\x8b\\x00\\x00\\x00\\x00\\x00\\x00\\x00'",
+ "function-sac": "b'\\x07\\x01\\x00\\x00CCAS0dcl1dcl0mac1mac2mac3mac4mac5mac6mac7mac8mac9macAmacBmacCmacDmacEmacFmacGmacxorp'",
+ "imeisv": "b'7\\x00\\x00\\x00'",
+ "interrupt-parent": "b'+\\x00\\x00\\x00i\\x00\\x00\\x00'",
+ "interrupts": "b'\\x8b\\x00\\x00\\x00\\x04\\x00\\x00\\x00\\x10\\x00\\x00\\x00'",
+ "name": "b'baseband\\x00'",
+ "region-sku": "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+}

@@ -1,0 +1,5205 @@
+{
+ "info": {
+  "path": "lab\\pulled\\kernelcache.24B156.research.bin",
+  "bytes": 66813952,
+  "cputype": 16777228,
+  "cpusubtype": -1073741822,
+  "filetype": 12,
+  "ncmds": 263,
+  "kexts": 250
+ },
+ "kexts": [
+  {
+   "name": "com.apple.kernel",
+   "vmaddr": 18446744005107564544,
+   "fileoff": 32768,
+   "text_end": 1043032,
+   "sections": 45,
+   "segment_names": [
+    "__TEXT",
+    "__DATA_CONST",
+    "__DATA_SPTM",
+    "__TEXT_EXEC",
+    "__TEXT_BOOT_EXEC",
+    "__KLD",
+    "__LASTDATA_CONST",
+    "__LAST",
+    "__KLDDATA",
+    "__DATA",
+    "__BOOTDATA",
+    "__PRELINK_TEXT",
+    "__PRELINK_INFO",
+    "__PLK_TEXT_EXEC",
+    "__PRELINK_DATA",
+    "__PLK_DATA_CONST",
+    "__PLK_LLVM_COV",
+    "__PLK_LINKEDIT",
+    "__LINKINFO",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "db29a3debdd2aa51d79dc5d74b3d0af5203920c801fb42a9627e9f4527393201",
+    "__TEXT,__cstring": "f48f68b2205645d4d97a430765eaaf03aee366c6ccf7c372e4f6345e8345494a",
+    "__DATA_CONST,__const": "950a295d3a6a43794b61eba34a00397e40e38ac3ef0d132e9519e57d6dcadd81",
+    "__TEXT_EXEC,__text": "6fb51c87c94a065ea7b85fe1f48ec91d5c8c88e06634f64e2d194b6fa707d9fc"
+   },
+   "sha256_text": "a33ae2324933420eaa3b0200f9c188f621a901ee6612aa91611acf4a99af664d"
+  },
+  {
+   "name": "com.apple.kec.Libm",
+   "vmaddr": 18446744005108580352,
+   "fileoff": 1048576,
+   "text_end": 1077400,
+   "sections": 3,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "2651db8073a0a772ac5cedd420577c11322fc2b022f56700398c26e81ca8f848",
+    "__TEXT_EXEC,__text": "9ee87076a6fb1257cdc50f12ec95843732ceb55d54a1322e4fd1d2afe725576e"
+   },
+   "sha256_text": "b243011050218dcc1e7e31c9e542dec5602738978a0314b9fd2943a6d34ed5d8"
+  },
+  {
+   "name": "com.apple.kec.pthread",
+   "vmaddr": 18446744005108609184,
+   "fileoff": 1077408,
+   "text_end": 1080925,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "653b95902c56168eb5d11cee69cfc7f0bd5e92194b09e216277b9dcc3917b6a3",
+    "__TEXT,__cstring": "7d8ccfb8101d1b0ce701e4a491856d1fbcd49d78221673a24272c5a031975bc9",
+    "__TEXT_EXEC,__text": "e37dc21a722d2bc6709c9c7b20215c59b6b7fcd94631b1ea0a1491154de49de7",
+    "__DATA_CONST,__const": "0fdb9727f76f7e40f7b30a57604838316127abebd6cb1e691d1d66d995a3ddc3"
+   },
+   "sha256_text": "5a0844b702570714d30f8219bc2d15866a161c1513b14601fd31c5f06c07088e"
+  },
+  {
+   "name": "com.apple.driver.AFKHIDTBDevice",
+   "vmaddr": 18446744005108612704,
+   "fileoff": 1080928,
+   "text_end": 1089846,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d9f0f29caf7e11d0e886f92c6407427a9cdc88e0f812d0b4edf758e62f2a049d",
+    "__TEXT,__cstring": "8ed2e2e5e793168c870200e76e5538f97e3df6c285062c5ba8eaf3ce08627587",
+    "__TEXT_EXEC,__text": "3a1ecbba7b1ec85c3de33336a19624f6521249469fe346512c7a504b609a3e88",
+    "__DATA_CONST,__const": "9f6a7b8761d48ebb31d45eb539bbf42c6e1791818d47f2298b3bc0b6c807497d"
+   },
+   "sha256_text": "3e6ca25c4404de2f0c93e0348970d481e9847adc3cd6f8793708f48cf68a176e"
+  },
+  {
+   "name": "com.apple.AGXFirmwareKextG13PRTBuddy",
+   "vmaddr": 18446744005108621632,
+   "fileoff": 1089856,
+   "text_end": 1093411,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "dea3793dd9e9e2ed701ae6cfa58b38b413a94679a4f2f3f178854e4bef8d6125",
+    "__TEXT,__cstring": "9a33b29ff36a4340e71de9377f62a08750cb51a5928f8a3394eee481cabd5abf",
+    "__TEXT_EXEC,__text": "c2e54ac87b77cbb48e04627c9c5992c56d1b35e7d8086a58ef08e41d6218ef24",
+    "__DATA_CONST,__const": "0a82f671a73e985fb0b514cb645bbe513667319598c631dc4d631a5d9084dc02"
+   },
+   "sha256_text": "8c39bd1d71c76b5280bb105749854a188c4a278b3305b6a4e4ab0116f3d1ecc5"
+  },
+  {
+   "name": "com.apple.AGXFirmwareKextRTBuddy64",
+   "vmaddr": 18446744005108625200,
+   "fileoff": 1093424,
+   "text_end": 1093424,
+   "sections": 3,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT_EXEC,__text": "2762d9da74e64faff3215c87a1d0cae10a307a69db1c8b5c867314082ecf3e73"
+   },
+   "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "name": "com.apple.AGXG13P",
+   "vmaddr": 18446744005108641584,
+   "fileoff": 1109808,
+   "text_end": 1182568,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d8782418df3658451f93050252ed6dc750e42bddbd74653598d91ec0ed22072f",
+    "__TEXT,__cstring": "f1f732617bc38c74b717d4742f5a0ee0c32c02d6fb9684b1f05dd002d0a6cb74",
+    "__TEXT_EXEC,__text": "c37974dc2def16bd1b45d121fa13a859272161a80f87afe6de04e82e85a73ab4",
+    "__DATA_CONST,__const": "958204ed55a56596bfa108c1df2f51ab945483110085c37e05a5e21355a9b9ea"
+   },
+   "sha256_text": "e30a65d075b40751266791e2a9292d07966fadbeb594aba421b3816429a06065"
+  },
+  {
+   "name": "com.apple.security.AKSAnalytics",
+   "vmaddr": 18446744005108714352,
+   "fileoff": 1182576,
+   "text_end": 1225682,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "abe83ccaf4b3853859bd339b08fcd18632214b60632547b68a1947755af9527d",
+    "__TEXT,__cstring": "2a10e9d747d64076801f3822040180331acd007d1a826007456592171923d1b6",
+    "__TEXT_EXEC,__text": "d62f7d00e09a40b54bd0ec9c004d5d83030fbf434e416e4c4cc008318566f10b",
+    "__DATA_CONST,__const": "24f602ff220fb980d768ef4a27f855e9bbc0304044ccedc3f7f0f36f296d7ee4"
+   },
+   "sha256_text": "69d3e689b141ecd24983d303791ccb4690a41b5952b8b9f70c7e22f9200ed0ae"
+  },
+  {
+   "name": "com.apple.driver.AOPTouchKext",
+   "vmaddr": 18446744005108757472,
+   "fileoff": 1225696,
+   "text_end": 1228080,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "537be36814632d8416c41d17c78f3a51b2758cfab0c9472b0e0a0511aa901848",
+    "__TEXT,__cstring": "4f1f55a2778868afc5700ae798e962d3c2331d21ce692acf5f75a088d1c82d8f",
+    "__TEXT_EXEC,__text": "191f6601b26900ed4475518e4b6d6412cfc1c2083be5029d0eeedefe450d384d",
+    "__DATA_CONST,__const": "11d8fb3d0fc247b40afa02e53b9363d64fbf848f7b84cc925de1f503cd583090"
+   },
+   "sha256_text": "5dc1982bd4047188197500b5f39bb2c0ca82f9a8dfaaf173e3dd32b34dbb19d7"
+  },
+  {
+   "name": "com.apple.driver.ASIOKit",
+   "vmaddr": 18446744005108759856,
+   "fileoff": 1228080,
+   "text_end": 1267200,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "025b83b0646f4521bf707384fee56c67a2799a775a39931cba934eeec76974c2",
+    "__TEXT,__const": "7ecfc2ebda0e192f23d53920dea21c828a204ba8fc9f38abfdb9f981280d1456",
+    "__TEXT_EXEC,__text": "796e115b9695e78a0d68c2a539233a1bbbc609551e21d8241f7bc707908a0ca6",
+    "__DATA_CONST,__const": "b7700c64a8e038bede078c003e5ea1876689c58e84959f0bd9c4980ceb206c14"
+   },
+   "sha256_text": "ecce376537715ac1aa94cfc44a2d8e0b4b019ad61159ca3b99fed4de36e5a1f9"
+  },
+  {
+   "name": "com.apple.AUC",
+   "vmaddr": 18446744005108798976,
+   "fileoff": 1267200,
+   "text_end": 1278704,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5a3aeefedbe6fff56f9fc8debb836f75ae722a4fcf7702d3c0bff2b00e5e3992",
+    "__TEXT,__const": "cd066d34722c5934560cbb5bbf17771a591656a3c5667985c1ae2730b20d39f5",
+    "__TEXT_EXEC,__text": "22e2eecfbd28c7911c6697d050e3d8630ec6a7727cd71dd8f18b1bb79dc5e9cc",
+    "__DATA_CONST,__const": "2f123ee8ffa51c2847c7deecce885f32a2afa0f0ae669eb61c8f9b56e77a90c6"
+   },
+   "sha256_text": "5bc0e67d86ab3b10adb4ea4c3cdf7c8408bc7797e5237f2b0152e79559edca3e"
+  },
+  {
+   "name": "com.apple.driver.AppleA7IOP-ASCWrap-v4",
+   "vmaddr": 18446744005108810480,
+   "fileoff": 1278704,
+   "text_end": 1280989,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2b1b8fe3d34558cd79f6cfb58ee59e6a3f20e7b8a3218cffd4b7f4340cad80e1",
+    "__TEXT_EXEC,__text": "e90c438b0d24ce02083e1d48ef60c6fceedad46a6e4efd610796da1e76b660ca",
+    "__DATA_CONST,__const": "ac434f74a0d4dc9c3ba8f4c42769151fa3f33e6f246d34ab700e081287a9c0fe"
+   },
+   "sha256_text": "dedafe45320d5515f359be6509aeea5bb9b0a4932fa824a7eb367b152cd016f7"
+  },
+  {
+   "name": "com.apple.driver.AppleA7IOP",
+   "vmaddr": 18446744005108812768,
+   "fileoff": 1280992,
+   "text_end": 1286499,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "d37ad661b7e579ff123bb910aff85fb2e6a3951d26a08d6e6c858b6893a7a0ae",
+    "__TEXT_EXEC,__text": "c7b6f4fd95b4914b6766fa6b31789cc4aa3b4a4ce457c81e542cb0bd3261ccbb",
+    "__DATA_CONST,__const": "f593778be7580b43e3acb95505283903ae9ea74dee4c6c8973ac79830f1a50fa"
+   },
+   "sha256_text": "b8f77aa3f3e0ff32a83cd2f1d65a41aa74245e26242cbceeb3495655a26d1cab"
+  },
+  {
+   "name": "com.apple.driver.AppleALSColorSensor",
+   "vmaddr": 18446744005108818288,
+   "fileoff": 1286512,
+   "text_end": 1307352,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "e80dbf8d2bc06f1a942de729de500b3f4a4cda80a2ed08980a70080fb8f83bfa",
+    "__TEXT,__cstring": "6e004841324c82ca2d491fbf1b4c8a0b82ae828a5e7facc75eb75e81bdcad982",
+    "__TEXT_EXEC,__text": "862e36539ca1405aadd0d7a38936cad9eeee07b9cb143985c65d29c03db6e0d9",
+    "__DATA_CONST,__const": "1761a95369252472f674770288f8a105290922fa47da510b962617ffbe5d2811"
+   },
+   "sha256_text": "ab4dca23b7b273f547482e4bc6bb9974959e5f66d5997bef8df9601fd851c340"
+  },
+  {
+   "name": "com.apple.driver.AppleAOPAudio",
+   "vmaddr": 18446744005108839136,
+   "fileoff": 1307360,
+   "text_end": 1360085,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3708c299adfc8b75327a0988843579ec5c32a73a1bb70b88980505c75230928a",
+    "__TEXT,__const": "91dc7b39146cf248bd5e63122805db588307cedf8063536fd7e4a6f7269cfbd4",
+    "__TEXT_EXEC,__text": "f2803793a345eae4b3f43c10e40a5f037a0a787d4e3e87052d44e7e751381ce7",
+    "__DATA_CONST,__const": "2a409858a1cf45d01003cc6174bff2121ad5528e81402c0d11698f63d69533c4"
+   },
+   "sha256_text": "edf557dd7bad13c045ba0a1e1c219d8444249717de30d6a4a308ab125bc7526e"
+  },
+  {
+   "name": "com.apple.driver.AppleAOPVoiceTrigger",
+   "vmaddr": 18446744005108891872,
+   "fileoff": 1360096,
+   "text_end": 1375589,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "36d3446663800dd5bef102287f98829011995c22f1a6925a10a5565b41057aad",
+    "__TEXT_EXEC,__text": "820291446020f81a3157bf827f79b04c071e70ab43460ad6a7b29933db32ee1c",
+    "__DATA_CONST,__const": "7edf397a148cfec6da5a8dd4f808e7626ae0155930e7acfb8075a2540f6c3dbf"
+   },
+   "sha256_text": "49291cbc85ecdffda7b30505c8a8c3d9cf1bff55bdf11a9648b5d968a186fdf8"
+  },
+  {
+   "name": "com.apple.iokit.AppleARMIISAudio",
+   "vmaddr": 18446744005108907376,
+   "fileoff": 1375600,
+   "text_end": 1401128,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5f23d7c6982da3de7a990be4035df5bc1f2a22b2274b533f0fcc4819e13e19b9",
+    "__TEXT,__const": "4b148c1fe461a47498f3c2b7789ec4c39e4666c1c1525b342f09336199ffacf7",
+    "__TEXT_EXEC,__text": "544333b4e4974e1defe32f4a45f1e4c40da582112c048f26af9307685d24ea88",
+    "__DATA_CONST,__const": "319c5d55f0f52c9b56bed1d98287a308e5ee3b95deed0f8d0df71500d73fad3a"
+   },
+   "sha256_text": "2ae3c35b59b24a563ed472c6c44e4ac1b5d199ea2a9d0a62429cf3ec376645ac"
+  },
+  {
+   "name": "com.apple.driver.AppleARMPMU",
+   "vmaddr": 18446744005108932912,
+   "fileoff": 1401136,
+   "text_end": 1414537,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "9f3b530c131f44c8e5fbecd9fe499644a708f04fda2525f558f5388e9f6b2a8f",
+    "__TEXT,__cstring": "a8abbe81e422550fd967321e214fa05c6207cb25b226fe555cd8c16ef6375741",
+    "__TEXT_EXEC,__text": "29a464c585b5ab252861435a95222d1cb4f53699274a67fedbd4dd60e3ffdb99",
+    "__DATA_CONST,__const": "3c4fe73161e061bf39880294d2cfa333757e73bf7b2d9ba6d475c3c59103b2c5"
+   },
+   "sha256_text": "98bffa55825a966445d94552af2d33a604deca264d4a03a9f61a78eea36be13f"
+  },
+  {
+   "name": "com.apple.driver.AppleARMPlatform",
+   "vmaddr": 18446744005108946320,
+   "fileoff": 1414544,
+   "text_end": 1482631,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "93d5ef3e759baa2213d72fd3d1d1402885193c3e25454a1033919d21690dd294",
+    "__TEXT,__cstring": "4f2a759bd34df1c33466acaf86505e9c609374e3f18705dc93c1cbbc7bc8a906",
+    "__TEXT_EXEC,__text": "0e761e25af92f4a656ad385ad0e5a218cf351d98e8a98e9409bf47a803c8df13",
+    "__DATA_CONST,__const": "4144353e0a4322a52c4b81521e9f99d3433b40e84bb1781279a07ee8bb82cdf2"
+   },
+   "sha256_text": "c39655264073bbc20c8dda326b229d3a98446e62fd811a128ac6e514577df08b"
+  },
+  {
+   "name": "com.apple.driver.AppleARMWatchdogTimer",
+   "vmaddr": 18446744005109014416,
+   "fileoff": 1482640,
+   "text_end": 1489415,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "4e5fdca99ebf48dbb017dbcaf3e0096dc3563992b8aba34f3a2c65675d24da8f",
+    "__TEXT_EXEC,__text": "b1d6d1f59a4942ac2f9fa53a039ae229ea022f3f2eecd0e34ca8eb1c4d5707b6",
+    "__DATA_CONST,__const": "653327364ce85b3dabbae21eadba67e37ff2ddce660d162c2541d5eec93e0a57"
+   },
+   "sha256_text": "24935da1b7c24859c3e7352e8393f4ddcdc1f08a23de7a7242f24a9cc82ed3ae"
+  },
+  {
+   "name": "com.apple.driver.AppleAVD",
+   "vmaddr": 18446744005109021248,
+   "fileoff": 1489472,
+   "text_end": 2649676,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b072c3611ec2dbc2cb9b2c6ee996aabcff90e7ed114dd5768eb8a09b5c3f5065",
+    "__TEXT,__const": "5adacf9e7b37991cd042576814b9a14795bbc8c0ade09797147edd2381fa17fd",
+    "__TEXT_EXEC,__text": "dccc0faaaa56dd9170710f038fd865e8f8579140082ba4772e5e9a633d9a96ee",
+    "__DATA_CONST,__const": "0c6bd9ea4e82a9ff994535b4bcc5105d8564ec719797cc31617452c4faa2e6e6"
+   },
+   "sha256_text": "de48e06ea323c5e6e20fb562370db7af260a74264bc4b42e01a8a3ed46ef65b3"
+  },
+  {
+   "name": "com.apple.driver.AppleAVE2",
+   "vmaddr": 18446744005110181456,
+   "fileoff": 2649680,
+   "text_end": 3645226,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d649174584d619aa94192505ab65ca70d175eaf48cbd4e836667ade0ba984358",
+    "__TEXT,__cstring": "b0ad0eb77d54a07fbde75ec50fd7af429c282fe9deb3b7b95749c9ea91bed8c5",
+    "__TEXT_EXEC,__text": "664a2cf77b664ac429e82e758d1e3283f7409ad395fb630f45245402aef10afc",
+    "__DATA_CONST,__const": "f38daea1688a7d859494a4279f3d17394b9dd3ae70e58f301616f513961cd18c"
+   },
+   "sha256_text": "fb3f6bee09bbc513176552f6e3af771ed4b910abfcf9ebc84200250629425a9d"
+  },
+  {
+   "name": "com.apple.driver.AppleAcornDisplayPMU",
+   "vmaddr": 18446744005111177008,
+   "fileoff": 3645232,
+   "text_end": 3647729,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "4ee6f6df8358d6724d088eff79ca8c91cdf044845601299fcd691ce129ffa826",
+    "__TEXT_EXEC,__text": "e4934ea77c186fe38a65f9d79ffbfdbfa5067cf8313f8c146517c8615500062f",
+    "__DATA_CONST,__const": "47ed46bbf42021a2358da722d019ca84071dbb8f12dc814029da5b2bde486f9f"
+   },
+   "sha256_text": "ed85bce6ae6c23c0e5bc284f2ae0c15fdb43febbb1b3a97b9230bbdd35f71298"
+  },
+  {
+   "name": "com.apple.driver.AppleActuatorDriver",
+   "vmaddr": 18446744005111179520,
+   "fileoff": 3647744,
+   "text_end": 3655455,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ecd25d6eaf3e671d8937944c3e6895275b7d85bf8ae012debc99cfbf6977307d",
+    "__TEXT,__cstring": "fe2b88aeafe526351522bc7a0b1665aebff1f90018ba1a09d2e8ce4946b55c63",
+    "__TEXT_EXEC,__text": "e2d7e648c7a1a0d59206239e9fb13bdb4bfc75099ef161bb938cd833bcb38e1a",
+    "__DATA_CONST,__const": "5a5ad500e9c727dc6edc9c3687edaef534aeb7fd93b046f235d10f81abf4e3f5"
+   },
+   "sha256_text": "4dac5063cd5d0d74c74982346e0d0eb5cec7cedc2d8a564a53200a4e72c59508"
+  },
+  {
+   "name": "com.apple.driver.AppleAstrisGpioProbe",
+   "vmaddr": 18446744005111187232,
+   "fileoff": 3655456,
+   "text_end": 3659089,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "4d84bbad9cd7d213368a240600363fa07149d0a92e4289297c4f3adc3b217f07",
+    "__TEXT,__cstring": "dfca33c98e2833e43ef22e98325595cda565862d55c2aa1cdfdd2ee6f4652461",
+    "__TEXT_EXEC,__text": "5e24e2e252c2d316191561cc244a46843c500162c2000506baebe36df02715d3",
+    "__DATA_CONST,__const": "44746053635a8e887384e149400f16024aff4dbe99a5caed9a71abc67c2e640b"
+   },
+   "sha256_text": "b8f10fefa6c607e636226fee3afbb1ad1181da41d22047a26e6bae06eb872265"
+  },
+  {
+   "name": "com.apple.driver.AppleAudioClockLibs",
+   "vmaddr": 18446744005111190880,
+   "fileoff": 3659104,
+   "text_end": 3661211,
+   "sections": 9,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "6ab2575301e063a81e5fc2727569c1ff550eb6fc6b19f881dd4ff908832ef102",
+    "__TEXT_EXEC,__text": "3f8f3858ca6e0b7b98056c042aecac1defafb794b0e12afb5e08ee0a43db084b"
+   },
+   "sha256_text": "257250805e0712802990d549c814eeb4301ea1b9ca6cbd963419fd71148b2f4e"
+  },
+  {
+   "name": "com.apple.driver.AppleAuthCP",
+   "vmaddr": 18446744005111192992,
+   "fileoff": 3661216,
+   "text_end": 3680464,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "15dfa319a217f87107df3353daab83527f3fafcb31756297cf1da761af150326",
+    "__TEXT,__cstring": "16aa4f52351f552426e809b8966a786e1685d0d56c0e98ad3f75e0ab8ba97fd3",
+    "__TEXT_EXEC,__text": "7a63e0ba80467a561b52e1d97ea24cacbec49f95441409e57efbb0cfdd33d607",
+    "__DATA_CONST,__const": "eaec97b67aa2692a8701e5a01e6d236f528c7ecdae3073e794d1af2d311e0d59"
+   },
+   "sha256_text": "b829ca81a93dea60551afd28b6cddeb8dc093a430e7528d84a4f293e91b15756"
+  },
+  {
+   "name": "com.apple.driver.AppleBSDKextStarter",
+   "vmaddr": 18446744005111212240,
+   "fileoff": 3680464,
+   "text_end": 3682138,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "da1e663ce92d66e653a64ec64c693e093c833fc55f77cf5991dbb876612c13b6",
+    "__TEXT_EXEC,__text": "0c85a3f475ffb359ab083fda0e7cbbe1e95f2c908435c78630803be462c0cf28",
+    "__DATA_CONST,__const": "04b2a896aa887fec128bdf06975b4e8e7e33f38cf9daee912157f573c5de780f"
+   },
+   "sha256_text": "719226e71971e57445273e2f4254fc2ca775526b04198a93b0c04bcc337a6d94"
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandM20",
+   "vmaddr": 18446744005111213920,
+   "fileoff": 3682144,
+   "text_end": 3767220,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "39515daf3ac3cb9808d25c373e1b6a4ae04ae009233ff4d14252ffaf430fb65a",
+    "__TEXT,__cstring": "448571b99a01dbf4e45fd30dec12f7e942b5f1e0ce2e71ad321868a753e70462",
+    "__TEXT_EXEC,__text": "36d377b8ada5df1c459ae534b0857cf5b2d228e4fb02cf27ac4a5f823e7a2147",
+    "__DATA_CONST,__const": "efbcb212afcc0b0b2dd8673da1425a868b57a5e898474180e2452facc6e88bdc"
+   },
+   "sha256_text": "3f93b0eec8a6035f5eac3c3ef2bfdeef94fdf64e39eda0be125c5a020f0c5807"
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCI",
+   "vmaddr": 18446744005111299008,
+   "fileoff": 3767232,
+   "text_end": 3808695,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "61e7a7a43b8d794b110f19361824e7df84fd26902d95e7e9b47f2a600f4bba59",
+    "__TEXT,__const": "b91967eeec0a4cb5c45d293dcb28c5e68b329f7c1d3f701e7f658afe74dba7db",
+    "__TEXT_EXEC,__text": "c7ea3e011cade4b1818dbae76344368cc00ce6c11ecc724b260bbf2c7fd1a257",
+    "__DATA_CONST,__const": "9d4b35dbfe6141b02f8c6ee7dd4303689ad55a481a9d2ad397447b3dee8fdda7"
+   },
+   "sha256_text": "aa2cdcf3b7a3aa627ddcb55fa139c73c0dccf2942149e7da4755a763710f2b10"
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCIMAVControl",
+   "vmaddr": 18446744005111340480,
+   "fileoff": 3808704,
+   "text_end": 3827103,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "332543a92f3b58da88a58a26768a65cc5e0e2cefbe0071c172838bfa6518a9bf",
+    "__TEXT,__cstring": "2367c3849886f2938cf029d2061a7e9b25a10b7ff1e51d0613f0c0ce1d099ad3",
+    "__TEXT_EXEC,__text": "499d2b7cd894cf78a3dde69e7dab7aa454232c58d578c3d50441e90a50805775",
+    "__DATA_CONST,__const": "6da138895f5cf7db6026af1def00dbed81077d8276343fc0b39004350247adae"
+   },
+   "sha256_text": "63ac6633bebfa2e3f25cbb3cf8b910db8b886d28a2d285e92289428d42c3b427"
+  },
+  {
+   "name": "com.apple.driver.AppleBasebandPCIMAVPDP",
+   "vmaddr": 18446744005111358880,
+   "fileoff": 3827104,
+   "text_end": 3833980,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "820d5efdc07aea259acef6c5bb0df77d62ba36c570408fc7bdc6a198d72d3fd8",
+    "__TEXT,__cstring": "076b0b3dc7f540554717e3eee7e8e3b6387926196dd76759f1360666da90af7d",
+    "__TEXT_EXEC,__text": "dc199701dacb93608a564eb1cf3da090e667b90be572e3c2bbc4cbb13a8836e8",
+    "__DATA_CONST,__const": "938c40f70921dbc50a37fed203b045c407d18b946d4dbbd3b1e3d8ca25eb0f1b"
+   },
+   "sha256_text": "5f861e9482e6b7286266b2bdcdd0b53680fde91ad2c3163c4bef2c1bd84770f0"
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothDebug",
+   "vmaddr": 18446744005111365760,
+   "fileoff": 3833984,
+   "text_end": 3842001,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "897c83d9d359911cf5d084035193e06e503379173482665b48e4caee12d1bfa8",
+    "__TEXT,__cstring": "61b942a95930df14673c5425ba38d88da6a9ac40dd4dab9f073f9631692c600c",
+    "__TEXT_EXEC,__text": "438b626d583dfadeb005489279ec693a14077912dd4a320a91a7e6c48ec993cd",
+    "__DATA_CONST,__const": "965fe42a83a3498b0f2e55a17baccab9f86011a66b85382f6d084384486aca12"
+   },
+   "sha256_text": "862b00b509f87f27b98d0d38fdfb2f02e2a7b96a72828b8d317f388c321059c0"
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothDebugService",
+   "vmaddr": 18446744005111373792,
+   "fileoff": 3842016,
+   "text_end": 3843565,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5429ae23ab50ec599268bb5952a95ad41239d68b422675ad459d0fd3938ae0d7",
+    "__TEXT_EXEC,__text": "3505ae1122b90328864a4b2a2f62c6d2ff51f7d5d087c8e20a313491f52e8f3c",
+    "__DATA_CONST,__const": "5d5c6c9fbe1e513ce00d793304c60392d194de07e8685efeb23b2fc872cf1769"
+   },
+   "sha256_text": "ba85216d174407a1a7de48e3ae41e434c91498df9239a6e316e2e66a6a3c807d"
+  },
+  {
+   "name": "com.apple.driver.AppleBluetoothModule",
+   "vmaddr": 18446744005111375344,
+   "fileoff": 3843568,
+   "text_end": 3855076,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "fa26c2b653e71c2a7170bab62323250027c98d3d9c4b332bd99dd8ccf489e719",
+    "__TEXT,__cstring": "8f9b74cfb9c884a768b3eff859e238926dd18e11a2aea41dfd2e7c63e232005e",
+    "__TEXT_EXEC,__text": "088058dd9c0b21b171c2543e79c31fcf836530617ad3e9e6e4156c19366a2e3f",
+    "__DATA_CONST,__const": "e5ff9d38040c24466b3547b0fa13fdc202cc96a352715446868f5b0bb9f9d10c"
+   },
+   "sha256_text": "99970e57c659245bf1e6b10ddb6bdc3c1a6c6100232c9fb11d4635a3b411fc54"
+  },
+  {
+   "name": "com.apple.driver.AppleC26Charger",
+   "vmaddr": 18446744005111386864,
+   "fileoff": 3855088,
+   "text_end": 3867400,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a58d7a77d9fb81945b6faa322c43a81456e5fd5e22811e1bcd1d3cf74a3e54bc",
+    "__TEXT,__const": "3753e7b05be6567d2e3e1988f8f27ca58b1d9c843fc7b2aa3b2f402bf5c6caec",
+    "__TEXT_EXEC,__text": "cdc879f70a5c550cf8d6af3a849d704e5a931e2d75b1dca33f9a70aa4c5c318b",
+    "__DATA_CONST,__const": "3038d61eb738cf88285fa9a05feecddd500b820e1f8acb01492d3046483e6cdf"
+   },
+   "sha256_text": "28028e34f6fce9c3a574bcaaa7822c726eb489b29b161a42b53993d0850a811c"
+  },
+  {
+   "name": "com.apple.driver.AppleCSEmbeddedAudio",
+   "vmaddr": 18446744005111399184,
+   "fileoff": 3867408,
+   "text_end": 3871136,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a8b5fc50ad4523edced17722caa100da20493a1d80e327e432fa8ff309783ac4",
+    "__TEXT,__const": "f7d1e468a06f4e6e3c3e628fad2e7746e8d7fecd93074557ea8ef2f66f06362c",
+    "__TEXT_EXEC,__text": "9e793ddfde34df614d1cdfb979543179b5d5b39c48c86e501ca08ba2120002a1",
+    "__DATA_CONST,__const": "b1c46c90ec0436231785faed509e6ef03847ae6712e6c9f356f76610f7b9eede"
+   },
+   "sha256_text": "f984a38a6aa7228611ff0f64ff2ea454aa4266ce3a74e17825db40c13038f1ee"
+  },
+  {
+   "name": "com.apple.driver.AppleCallbackPowerSource",
+   "vmaddr": 18446744005111402912,
+   "fileoff": 3871136,
+   "text_end": 3877244,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7d55e44458d36787f3280c6457fc0c2eb505d9015e4017f6fef321eca25c018c",
+    "__TEXT_EXEC,__text": "f0f39d615655d38f397380e08c070e61018331d591b6939a378679531b26a1ae",
+    "__DATA_CONST,__const": "e4a4f6009602a0011d8be424f974dc977d35e7624b5d09a4f009a2aa93d24e2b"
+   },
+   "sha256_text": "5ee80824ffa06a00505583b97f4713cc70d8095c2bda1c413dc56beb65a68e1d"
+  },
+  {
+   "name": "com.apple.driver.AppleConvergedIPCOLYBTControl",
+   "vmaddr": 18446744005111409024,
+   "fileoff": 3877248,
+   "text_end": 3911096,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "82a5745edd71f6a1e805aaea22f6327825c62c251631d745c5efb8466321d023",
+    "__TEXT,__const": "f6e9be4845ddaf38cc6e844d196659e52d7585b4d40c4b4c195944d2acf20a2a",
+    "__TEXT_EXEC,__text": "cff07814c938076a6e5133fe6eaf60730162d4d6bbb97bd20a76264962b81a61",
+    "__DATA_CONST,__const": "a3af68c975e47d58ab36faa8e7987ee16acfdb64590fcb3b62ccb022091623df"
+   },
+   "sha256_text": "89466c7b4fc80c8de0591347e5465f210f5b6fca414728da9e4798f7edd2886b"
+  },
+  {
+   "name": "com.apple.driver.AppleConvergedPCI",
+   "vmaddr": 18446744005111442880,
+   "fileoff": 3911104,
+   "text_end": 3939917,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "318f2413f555f51a595ffc6a1aca49398b61bd3d0d072f2893e20fb5d0f7be9f",
+    "__TEXT,__cstring": "1d4d4446b2f3d0dc1cf1f97ff891f7f16c2df797923abb579987daa6d5a34c4e",
+    "__TEXT_EXEC,__text": "745c4fec74ed5fda709a2cf2ebad0a4d9b1ddc3f751f7a320fe9a0f2da7a3acd",
+    "__DATA_CONST,__const": "559730bee80c423514b2c0d72faead0e4a2d2f73a2cea182c039039be3bf3e73"
+   },
+   "sha256_text": "066f0d840ac9b4884c4679e92120818ac6dfeeb33ad8aab1b0c41220faae2638"
+  },
+  {
+   "name": "com.apple.driver.AppleDAPF",
+   "vmaddr": 18446744005111471696,
+   "fileoff": 3939920,
+   "text_end": 3942335,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "86e43de38bcfd7bbef2f7bdc8fcc56cd8767809108dc9ed5a93faf27e3f9eec2",
+    "__TEXT,__cstring": "d54673f694046387a3f271eac18adc9f499ba7c544407d3baae778cbe6fd6f5e",
+    "__TEXT_EXEC,__text": "2658b83435a37fb185c159053d9535322e3508dbbe96178da91760d3c51014da",
+    "__DATA_CONST,__const": "46b5724529f657233e94732cd47c4b8a0b9437e0f7db957c34d1e9ea0dacc503"
+   },
+   "sha256_text": "1fb517de20c68774cb1042defe81919fc7081feeffec147945035c8df722fdfa"
+  },
+  {
+   "name": "com.apple.driver.AppleDCP",
+   "vmaddr": 18446744005111474112,
+   "fileoff": 3942336,
+   "text_end": 3951805,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "ba86385327b3a8c0b973393b2f605f61d4b22de51ea6aa68741ffb13d0b70496",
+    "__TEXT,__const": "bbbd4ab263413d14b1ce9ee04e72f52bf294228a092ccdb90c76522e4472fe0d",
+    "__TEXT_EXEC,__text": "84fee5e4fbcbc016ae3ccec3f26b2f8bcafed84100c399812334aae33d5e3b45",
+    "__DATA_CONST,__const": "26cb869c3abe54ddfc6502fdada2b7d0f0dbdb079febc01d0b2167169425081a"
+   },
+   "sha256_text": "e85afa20ec40dbfccb250164e21583679f627720230dc517cc891c3b582428dd"
+  },
+  {
+   "name": "com.apple.driver.AppleDCPDPTXProxy",
+   "vmaddr": 18446744005111483584,
+   "fileoff": 3951808,
+   "text_end": 3960242,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "58366230904a287f8d69533e7981780f00dee4071d655b8bfba562628843f14a",
+    "__TEXT,__cstring": "a46b3bd401e4e54f442f784a8d52201185cbd6dc589c9e087c3f77d1193b7414",
+    "__TEXT_EXEC,__text": "833efbcb8d1276f108675fca58a0e58786687d98c2b8d9727913c5be3650ad7d",
+    "__DATA_CONST,__const": "65d682933cde7bf0a1cc5bba3ae55b27b2dd29829b7459e0838db4d801d584cf"
+   },
+   "sha256_text": "7ac0defc53f21fc3d011eeb15d76fa079896b21ee82fab1ad0da005fb783ba12"
+  },
+  {
+   "name": "com.apple.driver.AppleDiagnosticDataAccessReadOnly",
+   "vmaddr": 18446744005111492032,
+   "fileoff": 3960256,
+   "text_end": 3962544,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "086b91e0d5968969bee11ab0330e39ea036815736bc10fe57afc700aed0584b8",
+    "__TEXT,__const": "01acecb507abfe1a354aa8064f4af5d3f1acd019e37db3c11c97523b71c76e9d",
+    "__TEXT_EXEC,__text": "21c3546c0270be5f0ee7b29daf0602aa538f8bd7272f3335379401f44766ff0f",
+    "__DATA_CONST,__const": "672642a3a73ac0bc2fbc6e3e05465d009a8a4b0382d563b430ea87ff85cf6a93"
+   },
+   "sha256_text": "27ad994f33a3895ab5cb8d82ccbcd435200e9ff0eb57b5badf0fab3ecf14d6f2"
+  },
+  {
+   "name": "com.apple.driver.AppleDialogPMU",
+   "vmaddr": 18446744005111494320,
+   "fileoff": 3962544,
+   "text_end": 3965638,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "94a0e69ff449d8c41de7323cdcf78ab3bf844bbcea7598957bcd58188728c574",
+    "__TEXT_EXEC,__text": "925704a3caf277bce4c780f72112792a1922aadc2a95df38852e65cb43912038",
+    "__DATA_CONST,__const": "e99b1166a231b776f9ef2d97bcb9e6d9881b3bd07a4bcdeeb49380ec66b46bd2"
+   },
+   "sha256_text": "7d35426cc01c21be1d79093639466d050fe75fa29505f36dc9e2d77442c6c938"
+  },
+  {
+   "name": "com.apple.driver.AppleDiskImages2",
+   "vmaddr": 18446744005111497424,
+   "fileoff": 3965648,
+   "text_end": 3991944,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "64647b839f2dc569efe6a1d3ec59477b10e7b250e164c9911d67b585c0094007",
+    "__TEXT,__const": "feee68a7f503cf5e4bb6c0800fcf0690be0b9a0588ff523d4ffeeb2af17f8ad9",
+    "__TEXT_EXEC,__text": "579d6c2bd4bf6e28a89ea85f2996e83173cfcdc0603da6a797399238d149541d",
+    "__DATA_CONST,__const": "cde46bc97bf079febf5599c9359604b3a1c3000edc078cc2c7da31af8d81e156"
+   },
+   "sha256_text": "144de8b07ff859984b51d6cbc45ac1476ebe2a2c806f592c8edbf1bb6cb6d6ab"
+  },
+  {
+   "name": "com.apple.driver.AppleDockChannel",
+   "vmaddr": 18446744005111523728,
+   "fileoff": 3991952,
+   "text_end": 3999019,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "d69e0a1260bb85989236bd450b0cba1d25a177e3d895ada1c857b465b715b2cc",
+    "__TEXT_EXEC,__text": "afedd1ad16b00d7c1d72970bb6e4d9a360e477f942a831a185e05d2986c60f28",
+    "__DATA_CONST,__const": "33cf7719b2f89c11083c04bfa03957159ec7052b04a0a6370e14fa214809c9dc"
+   },
+   "sha256_text": "fe3d676e36bfed03928e2dd07bc3a9a08963919a2fa88ed68f1a7e93b524ca29"
+  },
+  {
+   "name": "com.apple.driver.AppleEffaceableBlockDevice",
+   "vmaddr": 18446744005111530800,
+   "fileoff": 3999024,
+   "text_end": 4000878,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5c7a27ae3d472c5bc9c476133849626b01b55bf9e28ae15f586871c29f749d12",
+    "__TEXT_EXEC,__text": "0b88f424261ae1e6a1990e3c1bbcb00afbe60d4c894d288a110500c2c0355d3b",
+    "__DATA_CONST,__const": "e65b00e00ac82451ca030bd52637fd855e070396c39821f9c5da68111215af05"
+   },
+   "sha256_text": "c4b00eb8a946f00a5fa14b1729d3511d0c176c2d2334b4ed150de3ae9fe03915"
+  },
+  {
+   "name": "com.apple.driver.AppleEffaceableStorage",
+   "vmaddr": 18446744005111532656,
+   "fileoff": 4000880,
+   "text_end": 4007796,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7150a57e4c17096bd1e9ec49e1f45823b6911dbd740a6c7c390ae763656da1b8",
+    "__TEXT,__const": "05fa45b88dbd8291923b14dcf42690aeaa56bbbc29e88052f7276cb1c3ed7e30",
+    "__TEXT_EXEC,__text": "f336ab0b96df16c242b1f0e4ab31a615974a5e0866bbcba171c8b7bc32f001b4",
+    "__DATA_CONST,__const": "765b650f1e42580a569d236db6dea542f8c5233739382c402ee10ecf6eb5bc99"
+   },
+   "sha256_text": "d9ebe23c68cd818e1e06725ea051b8e9693c9263565165ae193342a50dc34058"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudio",
+   "vmaddr": 18446744005111539584,
+   "fileoff": 4007808,
+   "text_end": 4040356,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3d94dd25c54c237e0a87a6da3f7cd836d24e6d20a3302165aef4557326cbca85",
+    "__TEXT,__const": "9f7a303efd816f0ae04f3c0a64c028c0e21d84c603a779b4df4ee9d9610468e8",
+    "__TEXT_EXEC,__text": "5c2d284e797dde6b16e9d912ab88b472cbfd51f0bd65be9d7af89b7b8a9c052d",
+    "__DATA_CONST,__const": "bfcd55fa8ab2b31f95655a2389df3817a0890fec9c7faa9a995c234e62651914"
+   },
+   "sha256_text": "00d035287a5a1e13e8ed43e5547fcde8f33478bd61a574a3d0b9da247b800ea2"
+  },
+  {
+   "name": "com.apple.driver.AppleAOPAD5860",
+   "vmaddr": 18446744005111572144,
+   "fileoff": 4040368,
+   "text_end": 4048019,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "e5155a4bac6692d7610dad282823b64e613364cc27b511e1986d6ad58616dccd",
+    "__TEXT,__cstring": "bd5145ec1c5d4d42d6cfb561bc80cff6c73a3e5896662a28ae96b30244f3b8c5",
+    "__TEXT_EXEC,__text": "4676d714160b44db6efc70a5b2d151b704bec2c9c8aba71d6ad70d46c8da1f87",
+    "__DATA_CONST,__const": "41035c67c1c69dbf486bc9bd1f1e5a0dc6a72d94b76e8afda3d35d282152c0c1"
+   },
+   "sha256_text": "72741261badccfa51a98b05f62a2fb205039bc31bb8bc3c9b4284d88915af872"
+  },
+  {
+   "name": "com.apple.driver.AppleAOPHaptics",
+   "vmaddr": 18446744005111579808,
+   "fileoff": 4048032,
+   "text_end": 4052673,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5aac90632ecce8d0535fc9970c53f5568a6986c0343ae2012415d4fc79f33a8b",
+    "__TEXT,__const": "1643c421f7cd02205265f8238ebf13299aca42a23244f4e0c46867c33632d035",
+    "__TEXT_EXEC,__text": "86d6d331be420364efbd16c7b1a1e69e4813e559937879957baabec9df187920",
+    "__DATA_CONST,__const": "62dc7758fb25ce740d4942776b491240fb50a7d21c131e77b781d4a08530aef0"
+   },
+   "sha256_text": "6157353355180c1552dd64d317ce520c371bfbf61f279336141d9ded2168b8aa"
+  },
+  {
+   "name": "com.apple.driver.AppleCS35L27Amp",
+   "vmaddr": 18446744005111584464,
+   "fileoff": 4052688,
+   "text_end": 4101796,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "2437bc5a2ba575e55c7bba3b2d3ae28cb2453b264b273ef268145f404279de6e",
+    "__TEXT,__cstring": "713ecf050a8340640d2bc76bf7423a477edc7b40f45703600e632830c630271e",
+    "__TEXT_EXEC,__text": "884da5846e848f817abf6d36f19aa0b93cde8e0aebb3a2e69e72006068b2a871",
+    "__DATA_CONST,__const": "db422bff3b10860877ee3efbc91a62d83521d44b75766f4d99b1aa6911e32ba5"
+   },
+   "sha256_text": "fb613ba20795f2e57618374323de1fd68eab86f53c30c2f8934b3c47a1aa6938"
+  },
+  {
+   "name": "com.apple.driver.AppleCS42L77Audio",
+   "vmaddr": 18446744005111633584,
+   "fileoff": 4101808,
+   "text_end": 4186127,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "1bd28728007177631143cee31e299235919ba19184da334bb1cbf57e27f62d0b",
+    "__TEXT,__const": "985f82dd574853326b32453546ba99462946fae97a67f85548dac27e046f1da8",
+    "__TEXT_EXEC,__text": "9e75dad15bce2980137449b5228f8fc33039d98e24c02318d4904680e7f806df",
+    "__DATA_CONST,__const": "4b30b9d87a0cddd3aa86b205eed4853fce4c660e8928c97a50b4967389e55ae7"
+   },
+   "sha256_text": "fc003a1921b1ec56532c5a37b3bfa7d651d0ea2687bf1504c5ec37632f95d26d"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudioLibs",
+   "vmaddr": 18446744005111717904,
+   "fileoff": 4186128,
+   "text_end": 4209306,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "66558903cf31b8b2cb52be82757e04a456cad68177d97d1f499ad0cf5235caf2",
+    "__TEXT,__cstring": "ca8bdcf2ad12f8bc6f65065109a5c35db8dfa23eeadac17633ed0639e5bed2f3",
+    "__TEXT_EXEC,__text": "a46d60eba884842b7b377623b788c9ba71bd96191ae27f804b5fdefbdec28cb4",
+    "__DATA_CONST,__const": "ddbd239b9d464bc09c5dfdb84bc55a7cfad87aa8b6fd67517bfceec36d016a08"
+   },
+   "sha256_text": "cbc423e60809781c2a529c6bfd90435ddb7a1818c771076733b67b346de7fb48"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedAudioResourceManager",
+   "vmaddr": 18446744005111741088,
+   "fileoff": 4209312,
+   "text_end": 4220868,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "09ba74d94de6a0e9a01f3847a29dd047efef44e0bd3ce96d73dbce23f340865a",
+    "__TEXT,__cstring": "dd392ce2aa7664e261900fbaed37c777ecfcaff36df7a07558cfdc9ce7ad8b56",
+    "__TEXT_EXEC,__text": "dc35cb2ed73f79b101d73c5a2273b63b74cbeda3995a439e956afbab61719402",
+    "__DATA_CONST,__const": "1ce224872609d1306445d94a97c6f47082e97080e7d0aaa8a224c9d045722dc2"
+   },
+   "sha256_text": "666396ab6b87b317e19a2358c36567ac9c4a097900a210dbccbb45af537f1615"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedGPS",
+   "vmaddr": 18446744005111752656,
+   "fileoff": 4220880,
+   "text_end": 4223497,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a7bf7afa3b42c6c715cccfce47f1b7cbe7ae4ec6895ac5410c50e4627a7c70ea",
+    "__TEXT_EXEC,__text": "46c85794cb68cb63a91c4d0900fe414e282712fef74925d6633539b1b3e64abf",
+    "__DATA_CONST,__const": "017532be083058be1301baabf593145fa6dc47c6eb9e51813eb69462447fd1f2"
+   },
+   "sha256_text": "f25e682ca37820b5e0deb5fc9183f7ad4ec6675a423ee984706a92d89d3ba328"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedLightSensor",
+   "vmaddr": 18446744005111755280,
+   "fileoff": 4223504,
+   "text_end": 4247459,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "f773f75d7b2fa15c86a4fc75a90d679f8bb22a637c75c19b3c3761bd2d7e41ae",
+    "__TEXT,__cstring": "6054214646324dcef4cd2286abbf1a9456034f044ba53a7af8617dad7c1f02f7",
+    "__TEXT_EXEC,__text": "2c5b35196e47c0c40d172457e115b4b3834247e7c8b4ed52323ff2b7cc55d40b",
+    "__DATA_CONST,__const": "a6884e11d7dc7612aba97b08cd610b6a2c2fdccd5878fc2de804a32f58e932e6"
+   },
+   "sha256_text": "b6f509b08fbe7414e778eae30790e07ee3a5a5c6ab564bca2be0369a9452be4e"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedMikeyBus",
+   "vmaddr": 18446744005111779248,
+   "fileoff": 4247472,
+   "text_end": 4257552,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5f42c78e80851d8cae3273a12da922e0ea0c68d67801eb1ed2e7343249f83755",
+    "__TEXT,__const": "7e832e0e83720779b3842f2447ad4d69f518eb8797bb0bc61254b3e1b92597d7",
+    "__TEXT_EXEC,__text": "538798ac565c11937d64853125490570a19cb066816016456b9e68ddb62bdfe8",
+    "__DATA_CONST,__const": "7c125fd68c09e06024abcb6a13663a70e9035121f320e6f42c795884b4d986e6"
+   },
+   "sha256_text": "be2b1927fb22341fa1076cb46fc1c0b9e5f64c678ba836f14685758a39ba291b"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedPCIE",
+   "vmaddr": 18446744005111789328,
+   "fileoff": 4257552,
+   "text_end": 4302072,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b2b3d7ff7103325f4887f427ab94854104d9958bd52dee6b98a5c97b7d292d34",
+    "__TEXT,__const": "2647ec82fe57ca85a37a265c8559553ab768dd9574416e30857e1ba7ef8ffe06",
+    "__TEXT_EXEC,__text": "a73b810a28e485a9f496f54b445b34e9eb1e75663ce60bfb51585d4d4546b888",
+    "__DATA_CONST,__const": "b9b17f22c33d11c36f06b1835f898040507d3f57eb019d59f6c1c6e592aa7c5f"
+   },
+   "sha256_text": "13de4def33d000776412c75815a28573b5b00ca0b488a482e725bd90ae26078c"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedTempSensor",
+   "vmaddr": 18446744005111833856,
+   "fileoff": 4302080,
+   "text_end": 4315120,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3262efa9edbff13014bea56098bc775b08a1b45940430f58538878716b555333",
+    "__TEXT,__const": "314820e35bf129bfec97b9867c3b3ab0298069d909006003ed23b75b188c8e5a",
+    "__TEXT_EXEC,__text": "a82def1cd0825eb4b26ab714ae4b70e3b45cfe49ba5cdbf02a25bd897e47b7a5",
+    "__DATA_CONST,__const": "95e73209cdf940c697ed69e89f2af35e291dcc8e45afe22c6dea95e5062c034f"
+   },
+   "sha256_text": "71eb592ccae794584c46f0620e9d831d7b38655936dfea9b56f803f6809f48c5"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedTouchEEPROM",
+   "vmaddr": 18446744005111846896,
+   "fileoff": 4315120,
+   "text_end": 4324834,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c47b3827896ae1582a930007ac7e1fef4358672bddf73bb599d18a9bcb7c3cd0",
+    "__TEXT_EXEC,__text": "dbe26e41527e5797b84f653941e8e0b4a1d689e126b774a8dcd607de1cc6ed65",
+    "__DATA_CONST,__const": "8e1059cdd57456ebc760e4f7cc4b0839295612866cd14dd5361e62bef9e559a3"
+   },
+   "sha256_text": "b4c09a44db6dac1417f69fd27222b6fc771565c483a3b1b589674c2d998a1e0c"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedUSB",
+   "vmaddr": 18446744005111856624,
+   "fileoff": 4324848,
+   "text_end": 4330736,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "d0736f464bb02523722084aa650f8e14ebf5635ea4431f4f739921401221f532",
+    "__TEXT,__const": "73b133cc86c1e851077c9a87eee8f591c0b01c29857ab15241881b4148c531c7",
+    "__TEXT_EXEC,__text": "27b3748c5293b1cc39f494c909e3e33b7258b039832ed89151dfba0ecd297090",
+    "__DATA_CONST,__const": "c390f19392a8129a81dc62e2c9c993f631dfa13b6f88b9de04c7b9876da2b72d"
+   },
+   "sha256_text": "78dc2434b57cdc9c31c7378a6fb4cd6c5431649395391c6698e9f6b88a3faa86"
+  },
+  {
+   "name": "com.apple.driver.AppleEmbeddedUSBHost",
+   "vmaddr": 18446744005111862512,
+   "fileoff": 4330736,
+   "text_end": 4336832,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "300c919e61f9ded24610f43ff1210cd98d603e65124108c531e1bab0342cefe4",
+    "__TEXT,__const": "6eb8f87b911c9b9da6d0786b42251b0af0b4a38a948182eef512c461718c9219",
+    "__TEXT_EXEC,__text": "b5cffd7eedf2429126844e60bbfefb24742623a7b4e2d1d01ca7ae586c6ca53b",
+    "__DATA_CONST,__const": "a10a56924a5d515ec4a3143ac672ebfaf03d1ef164c102ce35483858731f074d"
+   },
+   "sha256_text": "1c32f6d846984b83f7105f12a95cfe55358ba248ebaac30e87b60131f4b8edd9"
+  },
+  {
+   "name": "com.apple.driver.AppleEventLogHandler",
+   "vmaddr": 18446744005111868608,
+   "fileoff": 4336832,
+   "text_end": 4340083,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b4dd2c34907b1b3486dd754e8a12ec9e54e3285ede24de332673fad9f92bb1bc",
+    "__TEXT_EXEC,__text": "e40fb55d16bdbc022ba01572c9159fadffcbecb450cb3785e159d6674c844ec1",
+    "__DATA_CONST,__const": "a4106d3a35e0028d6e0c29e44450af5c8dd72ac78c654ff7d2afb619c2f8a40c"
+   },
+   "sha256_text": "c05488627ee57e4e3f1fe2037d4009d95c1ab32c5d7a4a59ac2920b861774a99"
+  },
+  {
+   "name": "com.apple.driver.AppleFAN53740",
+   "vmaddr": 18446744005111871872,
+   "fileoff": 4340096,
+   "text_end": 4342062,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7cb6b74efd84800b8fb96c1ab681ed69341ac7b99c4775c6aa1c83759091f8ef",
+    "__TEXT_EXEC,__text": "c6fa89d0e0e54c34fb4f19e9e4a5e4cba28e62188dcc57b7be7bbc4a168428ad",
+    "__DATA_CONST,__const": "34709c843f6529755ba14403a745823c5443e80cd36c70ef05c36f6c2dfe09a4"
+   },
+   "sha256_text": "f5bcb631a57967134addbbc2fb25361fb827088578f724ced0cab13040dfebc0"
+  },
+  {
+   "name": "com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
+   "vmaddr": 18446744005111873840,
+   "fileoff": 4342064,
+   "text_end": 4358493,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "5e6d37038ffa33cdbded676c02113c14e312512c184ff157f5228564010de458",
+    "__TEXT,__cstring": "df60a01510e4a0a989238582707e9a671e51125b9cea6d423b36afda51c02985",
+    "__TEXT_EXEC,__text": "6820ecd170bb3200d4636e9304be304650e1e2b146bd9c820eee2751eb6e38b9",
+    "__DATA_CONST,__const": "4225f1c810d0f095c268e4dd77f0b12ff65f46ac00a4ab3c7f3c47507b523206"
+   },
+   "sha256_text": "9be630cc153cde26fe8df5ad8c51bf12b1fba9859094252798283dbea0201f29"
+  },
+  {
+   "name": "com.apple.driver.AppleFireStormErrorHandler",
+   "vmaddr": 18446744005111890272,
+   "fileoff": 4358496,
+   "text_end": 4363427,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "6d6955e5dce6c95cb6dd16b7b8f4e4b861e10b2e76bd9a27a6754377d8d401a6",
+    "__TEXT_EXEC,__text": "f915bb685a99b02fa06107a2d963639252cc7e3bf480ad6ec9ecb31654aeea58",
+    "__DATA_CONST,__const": "f0ff0fb5b8cbb3bfff07ea61db30b0d22c5196c8738f6307f59b4a1f7ef3cd73"
+   },
+   "sha256_text": "d79991c5a5957bcccdc1d1b0d453df30189cdf683a9b1baf9a0f2539135cce03"
+  },
+  {
+   "name": "com.apple.driver.AppleFirmwareKit",
+   "vmaddr": 18446744005111895216,
+   "fileoff": 4363440,
+   "text_end": 4394342,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c777c3f6057787867ed4505ce1dab723a9ff5cd92bb549d5ba3b57c3fe38d1ca",
+    "__TEXT,__cstring": "d8a9f1819cb5e76fdf9b2d4da0b88e8a95c26e0cfb2c3b87c293eba76bc0f6d4",
+    "__TEXT_EXEC,__text": "e84df2dc42f49426bd4c687a898d3129d188069f363ad23cd8132c15ef3eb29f",
+    "__DATA_CONST,__const": "7e19a7b7ba6876020e8fc3ddb9b8ca244fdb1175b690b41bd9bb5ffcb1f14a82"
+   },
+   "sha256_text": "3d3f8ccd09adfb43c1a16edfadd65bcad54399dba0b78b584ba6cfdf71784f99"
+  },
+  {
+   "name": "com.apple.driver.AppleFirmwareUpdateKext",
+   "vmaddr": 18446744005111926128,
+   "fileoff": 4394352,
+   "text_end": 4398029,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "816dacd13a3f54dc966fa224bdf3a60efea4062ceb43cf74628189bf919bd6e4",
+    "__TEXT_EXEC,__text": "f499c1db3e902e4278a323209b989a380b8ef6ba42204f44d4ce96f5cc61846c",
+    "__DATA_CONST,__const": "b797ea15f22e4b73d98a0bd87270f4437435a134fca8a86027cc983697b2cc6a"
+   },
+   "sha256_text": "dd3a4875104396218ad899168c616fdb64f156e98d6b9c220dab480dbcb83bd9"
+  },
+  {
+   "name": "com.apple.driver.AppleGPIOCanary",
+   "vmaddr": 18446744005111929808,
+   "fileoff": 4398032,
+   "text_end": 4399766,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3a906bd7e0f7ed580e47100f048e7b5c8f0f6975281c067688a398d6790c98b7",
+    "__TEXT_EXEC,__text": "93f212025163b914b644a3239774c31a93fb2fb8795f0532438a5e4b4a096860",
+    "__DATA_CONST,__const": "3029ba35f542bec70bfb7b2e4b43a899bc175433b4ffcdb2430b47390092552a"
+   },
+   "sha256_text": "78b776d8705ea18592b5a7e9efb9bd91e885802d29142ad2dd6a5fe50a43cbca"
+  },
+  {
+   "name": "com.apple.driver.AppleGPIOICController",
+   "vmaddr": 18446744005111931552,
+   "fileoff": 4399776,
+   "text_end": 4406116,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "083192ebb6982ca3e08ab725784f1c4dcdd4f84bfb9887a1a746942c4affcc60",
+    "__TEXT,__const": "68e6f16d28a21fd9c0be747e1be4fe76a91b09345d0ff0d2178175d669bc1cf3",
+    "__TEXT_EXEC,__text": "19f79a2ef8ffc5d3ffdfff05564033f850a13aab2f8b6004dac808b27c5e8a53",
+    "__DATA_CONST,__const": "ea596647c644adfeb05560a7b9a50ae9c9ad0acd8f109e9f0db77d120a26d26c"
+   },
+   "sha256_text": "348a3415a86c09c8ec4daa41aab75fa8b0f0dd25590345515611bddcbf0faf62"
+  },
+  {
+   "name": "com.apple.driver.AppleGameControllerPersonality",
+   "vmaddr": 18446744005111937904,
+   "fileoff": 4406128,
+   "text_end": 4408898,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "bf8e97e9c3ad4637d1530eb6a4b3e3f7aafa7a3002198e64c3cd7820780c9bd4",
+    "__TEXT_EXEC,__text": "ae77d3624d10a8603ee29ae292fc7ceea1beffb2c1d1747d63de8617608de74e",
+    "__DATA_CONST,__const": "72b541b691b4963611486d3ad248abdc7766fcd5704a9bb8d93c9c39daaad384"
+   },
+   "sha256_text": "dd16d35ed32b72100cc71f983c2e061a7a61e05359a6a4e46c584dfa11fccb6f"
+  },
+  {
+   "name": "com.apple.driver.AppleGenericMultitouch",
+   "vmaddr": 18446744005111940688,
+   "fileoff": 4408912,
+   "text_end": 4450306,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "0d75b835c6ee86093ebf9ac0c1c606f48c24c6b7b588f3ed071f563ca88f63e2",
+    "__TEXT,__const": "08b3febd14db7bc050f639cd8094cfd6df37b79fa9b03a21e6bfdc07b7266cd1",
+    "__TEXT_EXEC,__text": "8b0370d8d1d250d9b22d1646c1b468e4909fbc8075410ce8d4fb2f9699b3592b",
+    "__DATA_CONST,__const": "0e2fec9fe487e338c973cd7ea432728185297175c662cb13c635843e9966d465"
+   },
+   "sha256_text": "dcbc290ad690a06dd360c45389ce972aeb15afeb13d7f27fe16304a1fb349ee9"
+  },
+  {
+   "name": "com.apple.driver.AppleH10PearlCameraInterface",
+   "vmaddr": 18446744005111982096,
+   "fileoff": 4450320,
+   "text_end": 4453859,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "39cc029419cf9a1768f23be60679cd222f5407d3425e71dd2d54a25d42877e40",
+    "__TEXT_EXEC,__text": "692f0c20743e8d2b890f71560e6b8dcbc23f63cc75e360b9f7dca695b4af6892",
+    "__DATA_CONST,__const": "1eed300ac124b51b74383e130a1a1859fe9935ffa4de58f2b96e1f3959280718"
+   },
+   "sha256_text": "9e4ba38503f7a36d847149b8c5970ccc90711c14efc4f6a3946cf9b54e79e07b"
+  },
+  {
+   "name": "com.apple.driver.AppleH11ANEInterface",
+   "vmaddr": 18446744005111985648,
+   "fileoff": 4453872,
+   "text_end": 4779252,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "02446d35b891de1deae666d731f4d21a00dec8db7c58446657eda2ee741df0b8",
+    "__TEXT,__const": "d921ae5b62060a5a41f827b0fa2bea8dc598e3f758c08ffe072043b48f3136e4",
+    "__TEXT_EXEC,__text": "f02ec7f96eb0f0d4030936913dee30d36c92f308493c6dffcba1ad14b54bd95c",
+    "__DATA_CONST,__const": "d1feffe209bd830787468abba44c1c580394290c517ef2bb95ce59aa535dede7"
+   },
+   "sha256_text": "ab692e2bc8d94c5b63a0f510ff2c577be8c3f0877bfb721088ccf48bbc3de0fa"
+  },
+  {
+   "name": "com.apple.driver.AppleH13CameraInterface",
+   "vmaddr": 18446744005112311040,
+   "fileoff": 4779264,
+   "text_end": 5037148,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "30906e88951bc3e60c340c9e45a06afb1eec9d7c89076a2423823ee12d768bec",
+    "__TEXT,__cstring": "5bd1dc0ad245a723c3483fdab7a2df904a8176521434aafdc4f4f15e8c61b6c2",
+    "__TEXT_EXEC,__text": "b6f51d74907c99462891bfb4bd2a017fe360404de9d9aa82791ca2afd7ae007d",
+    "__DATA_CONST,__const": "e78ce4b147ce77a7124e4ef71744cf1d92f41a2c3e175f9e9c4b2b70a402d5be"
+   },
+   "sha256_text": "43314f23e51e555d6f9f145822ecb6518db3a22f727f9a92968f0002f13be357"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDKeyboard",
+   "vmaddr": 18446744005112568928,
+   "fileoff": 5037152,
+   "text_end": 5043540,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "dc93d68399bb80ef35ea0d576f99f62c29c7f886d60d9b60253f78a820c4d06c",
+    "__TEXT,__const": "6e941f78e89fe866214fce812779215207f3c1c50287fb10905eae38055a6931",
+    "__TEXT_EXEC,__text": "84becea60decabf3875a65b6f41e609eefa0caea649ff289e167e7e3d3c31b00",
+    "__DATA_CONST,__const": "e4ef7d47eaebd989004ad4a115fa87f8fb23c68a79c4b80a9d9881053f0e9948"
+   },
+   "sha256_text": "e31347c3ae500b35677d441c4e5869f8979d1f5986392101d3f8f845b08ca169"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransport",
+   "vmaddr": 18446744005112575328,
+   "fileoff": 5043552,
+   "text_end": 5098362,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "683d1f0283675683f2c41fd7f71cb9db11456d4b6c14c80531efcda6bbe39da4",
+    "__TEXT,__cstring": "ed9097a3ea4cd4fc027e21fcd87ed6c74c40d1d0305a5c7321edccd6b93d18c4",
+    "__TEXT_EXEC,__text": "c624a5342482a89bf0eea14a240b95610bebcaa37dc7cb6020f5d4f08fdae0c8",
+    "__DATA_CONST,__const": "451a7983301886f4c98fc64d5317fd76b8b4dcdb6743ced01496820ced7110dd"
+   },
+   "sha256_text": "c8705be7e22b50d7e2b2e8c894a096fab15ce0c372b83b99b12bfee6de84ed6f"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportFIFO",
+   "vmaddr": 18446744005112630144,
+   "fileoff": 5098368,
+   "text_end": 5111271,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3e990d45c83fa01d9bf0c64b79ed7678df3c723614f0f7eccdc3d196fa3073e9",
+    "__TEXT,__cstring": "13cac3a805cc2e15ef711cae6965f61dadc3c32cd6a09add7a5ff364c6bc0205",
+    "__TEXT_EXEC,__text": "01734f7af77c5a7c1432bc4441cc3cdba855e755b6605ac7dbfc1568c02ffbc1",
+    "__DATA_CONST,__const": "146592e8c673024a5334198ace695f4401bc78fd722eefd6136785e0fbc733ec"
+   },
+   "sha256_text": "873556d2584cabad0d7d2cdea878a2182a9f7ae286b13886e9868f8d4e89e9ef"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportMailbox",
+   "vmaddr": 18446744005112643056,
+   "fileoff": 5111280,
+   "text_end": 5125741,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "2da89eb4649891446f2cc981fa8dfe8c0e088527fb8aa412cf0f541834bd017f",
+    "__TEXT,__cstring": "0d6b69455611e83a00c4d7cf938329e0be639cd480e22f3d5f1ce648670c14c1",
+    "__TEXT_EXEC,__text": "442b62faa0ceecca602af3c72257e2b8ff967b717592fff6ee1c3c482d8f34ac",
+    "__DATA_CONST,__const": "047a6f619a02287623748b9223b46378c90697f4c27c98191e57bdd2c4cf7405"
+   },
+   "sha256_text": "5c7a8d474353e7ff3c2d34ad5ba5e39cf5fa90575d27df2dbb8fc96f4cb0e21e"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportSCMCommon",
+   "vmaddr": 18446744005112657520,
+   "fileoff": 5125744,
+   "text_end": 5129023,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b860b395d0f1976a28af9129c0ec1e89ac6b402e1e2a9ac8a84d33bba3d8d17c",
+    "__TEXT_EXEC,__text": "6426db143f52849815f9fee707446e91f2f95fe3509e0b4612871896c00c75df",
+    "__DATA_CONST,__const": "f8314413a3ddfabcacb95233e3f1a942a5b11b8c29be598db802b9786ffff24f"
+   },
+   "sha256_text": "e787199105c9204a01d603f25eac73778fc1d15115c56487a4d0765b75b3042b"
+  },
+  {
+   "name": "com.apple.driver.AppleHIDTransportSPI",
+   "vmaddr": 18446744005112660800,
+   "fileoff": 5129024,
+   "text_end": 5163583,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "f4f5dd6c07c60941b35bb157d1604431b91cc5e27fe86256ca5e4eb3b4a167c5",
+    "__TEXT,__cstring": "bf76144bedd0fc7d5b34fab119442b430e88045d175b3a780144c172caae0e84",
+    "__TEXT_EXEC,__text": "02b76d1c6994fd5116457f8f8a01306f471e2d3fa448bf77243a0fce719177e2",
+    "__DATA_CONST,__const": "003ba3e4614d4d5d89dae69a73cbec8831d8fbf12bd452f8e84331cd636a6494"
+   },
+   "sha256_text": "7e99b142f1a426c09d0a614f0f951f7e652cadded93c909c56a750913db20468"
+  },
+  {
+   "name": "com.apple.driver.AppleHapticsSupportLEAP",
+   "vmaddr": 18446744005112695360,
+   "fileoff": 5163584,
+   "text_end": 5199751,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "442f3341e92687f3d25a71c46035c21505d3cb01533932a650bb7adb6c1948d3",
+    "__TEXT,__cstring": "a1f84d6eb78c4aa8438a8fa6fea1f59382fc4a01a723c029105b6cfddf1d351f",
+    "__TEXT_EXEC,__text": "8dc85708de6e431a80f434d4e4e6de1f592293e849eb536936a3e0912632bef3",
+    "__DATA_CONST,__const": "d0da7ab4908713b2a4eb6c280847600a5d8710021c4d94c938ae936303b0db49"
+   },
+   "sha256_text": "0cb238eda8ff8731e4d45447f0355873260ec0c8422cdf41d54b53afbf958ae4"
+  },
+  {
+   "name": "com.apple.driver.AppleHapticsSupportNVM",
+   "vmaddr": 18446744005112731536,
+   "fileoff": 5199760,
+   "text_end": 5202272,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "5ff2ddafe00bd3feffdf6742d27613bd9b8165d17a97f7a3c65c9a4bbeb94cb0",
+    "__TEXT,__cstring": "e95ef1f37d24111694ee03016791c8e44e3a34377e1b5b3ab8910474c3cafcb3",
+    "__TEXT_EXEC,__text": "33403fcd5f67beb87154516ad686c402cccabc1cb2984b7ad74311066f509a14",
+    "__DATA_CONST,__const": "b3e4a704d697c9a2a16381f7cb29c01a2927b53607fcc85bb6a5bc69e1495133"
+   },
+   "sha256_text": "df46301a53dd6a5934ca446d22b9e13a4a960f468caadf92de6f35461bd70308"
+  },
+  {
+   "name": "com.apple.driver.AppleIDAMInterface",
+   "vmaddr": 18446744005112734048,
+   "fileoff": 5202272,
+   "text_end": 5205551,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d2cb59b4e3e14d0e0842ab25e066e8401e986e1c1e04d67830a2c3380bbae6d7",
+    "__TEXT,__cstring": "5071bf67e5da02f466652dfb9415f45bae9eaa64e851d889fe90a03cbbd16400",
+    "__TEXT_EXEC,__text": "63c80f3e1aef3cf103f229f5b4510d3f0ba925561cd1c214fe5eb8118d5cdedb",
+    "__DATA_CONST,__const": "39c0425a39719b1f62c0f64b0d643235113ad116aab02d222c895889dd223a83"
+   },
+   "sha256_text": "2c5e69739353c7df872747ba21de9026684e54bb70c5b7984aace52341bf314a"
+  },
+  {
+   "name": "com.apple.driver.AppleIDV",
+   "vmaddr": 18446744005112737328,
+   "fileoff": 5205552,
+   "text_end": 5212386,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "0fac4fd4d72dba4d990dc5674621aa475148013c2a64f061a9c83d552f16071a",
+    "__TEXT,__cstring": "8ec854ce07b7916335f126f611c291ddc768b1f3c38bbb074460fb9944312040",
+    "__TEXT_EXEC,__text": "51508b22706653daed0d712d9c561efa904bae8eb70232d46fae3e66f4dea547",
+    "__DATA_CONST,__const": "f51919d2231d5b19cf83ac6d1ee0914e25edf4b9ed26cb031c01836b9fbb37a0"
+   },
+   "sha256_text": "78aecec962cbf7764ec5ff841856918e943587da54458a2c3d14a484c33c7a7c"
+  },
+  {
+   "name": "com.apple.driver.AppleIISController",
+   "vmaddr": 18446744005112744176,
+   "fileoff": 5212400,
+   "text_end": 5217782,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "61e3194b35a85ed4eab1d9db90c39b1bea314c3b9d6b79091daf8b3fc36c64ba",
+    "__TEXT_EXEC,__text": "25b99cd3dcfe0b789acfeca46571021aa6352cde3d0441de718acb1db0d97ca6",
+    "__DATA_CONST,__const": "88017b168d0982ab96ed2f9e4617b451edc5b43c10807e7028dea7430eeeab32"
+   },
+   "sha256_text": "b5818d7c037cf604674a405dc93b29ebbf8d34c0f87e39ca2315b2bf6739f7dd"
+  },
+  {
+   "name": "com.apple.driver.AppleIPAppender",
+   "vmaddr": 18446744005112749568,
+   "fileoff": 5217792,
+   "text_end": 5221168,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c3b37087c0402a2e8b301228f3b6ea8de2d0f88aa5198e9257752637891b9399",
+    "__TEXT,__const": "81c3a337bf8b7341ea7b77820365a4d29fb80609b4ba67298e767975baa2359f",
+    "__TEXT_EXEC,__text": "322085dde916e978af4c626391961f9d075fe4e137ab8e65abec14d480216127",
+    "__DATA_CONST,__const": "6a70d4fb86017aaa4db3d62f2e9614089cacd1592b1cc9a895e824135f4152ff"
+   },
+   "sha256_text": "5e892b3e39d4003a04a84e8f1404ff9dce4f20732c6c1d04e4bbeb5a35402a0f"
+  },
+  {
+   "name": "com.apple.security.AppleImage4",
+   "vmaddr": 18446744005112752944,
+   "fileoff": 5221168,
+   "text_end": 5309417,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "b08e350e005b9f3229cc16b30129ae2c398942baadda2c949bbc3cc6a1eee98a",
+    "__TEXT,__cstring": "76271587de27031830132c575c84f355f3c63192a64c9c2964c4a3adf2822716",
+    "__TEXT_EXEC,__text": "36b2c63aa022ab606906fc34e4a14a416be58850fb97057a113541301d4181df",
+    "__DATA_CONST,__const": "5c02f71e5baf9b0e1df3c83ff6c390fb7b2be6c078b8ef70f0bdd4b3e3ec804a"
+   },
+   "sha256_text": "358d1902ea4f61d886dc13caa818bacfc0be1c4d90222b22c536884325133c48"
+  },
+  {
+   "name": "com.apple.driver.AppleInputDeviceSupport",
+   "vmaddr": 18446744005112841200,
+   "fileoff": 5309424,
+   "text_end": 5326575,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "826a82d29d9a7f671d6ca581aaec562faed4a20294dab1a86c4fa72ada89bbaf",
+    "__TEXT,__const": "2cf8b74e6d8cb09f34e54882faba7c9c25af7dc2b7bbd50d793988b4685a9aa2",
+    "__TEXT_EXEC,__text": "52bab3dfc6601331706d20fd40a06bd445ce50521aa13d1cff6a7750fd23dccc",
+    "__DATA_CONST,__const": "4aaaeaecb6e88b1bb59292730f8d8a7e7712b836433dea83aadb0718ae907860"
+   },
+   "sha256_text": "cda86957e3f07e1f790f85d59d2e4b1e7388a40dbfae68a272d0f08fb81ee854"
+  },
+  {
+   "name": "com.apple.driver.AppleInterruptController",
+   "vmaddr": 18446744005112858352,
+   "fileoff": 5326576,
+   "text_end": 5330060,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "e7877d06d5417dd4036544aeaa797aa17f465b9ef93384dc8a4c2b13b3c540c1",
+    "__TEXT_EXEC,__text": "7a5e663de94b882f204d9d7097c2e34a9151fe3a5f36a1be1105a679c5f5f781",
+    "__DATA_CONST,__const": "351dd5f97361c3f06947d2ea0224a4ce01ab8324100863a63e64cfb67b56d371"
+   },
+   "sha256_text": "5f83001e44728d94b115f74e5b5469cfe0e66fd4f42bd4d4b6ed6487d9a93911"
+  },
+  {
+   "name": "com.apple.driver.AppleJPEGDriver",
+   "vmaddr": 18446744005112861840,
+   "fileoff": 5330064,
+   "text_end": 5398604,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "44d9f4acb7e39a8819ed026584cc4cf9d0a5c5b062a8382bcc9eb4cd7edf180c",
+    "__TEXT,__const": "cb4c1ae9850b775858035e2576192cce93477218b52fc64ac8f968ff42ee216a",
+    "__TEXT_EXEC,__text": "dfbebe83c4c624fd48309539bc5c7259430c6ecb657b2d4bb917a5483fd2f4b4",
+    "__DATA_CONST,__const": "76b1d1b4ee93b0536c5481c0bde2c81d60e005653407f0b70955967794762be9"
+   },
+   "sha256_text": "5cded710594dc4f3ce55c80df6aecd19dd75eee7e79f246eea11164ab345d97f"
+  },
+  {
+   "name": "com.apple.driver.AppleLockdownMode",
+   "vmaddr": 18446744005112930384,
+   "fileoff": 5398608,
+   "text_end": 5419408,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3a4ff707c39eefe4bf6ed3580bb2a4ed4702bc6e085b40799373aa44ff8a6b5e",
+    "__TEXT,__cstring": "29a6281c95b2453979fc2cf530c855d7d4986841806cdf51580da21f1a1704ba",
+    "__TEXT_EXEC,__text": "49656fc4f66cc22dc9aa98a3f276f02a6222ad1642beca8b6038dfc1d6b3e734",
+    "__DATA_CONST,__const": "e66273fe8c56d7789ec0fa99095bf481c83b942921b23d7d4c0b9c02c948a52e"
+   },
+   "sha256_text": "f9a104538548f7be13932c1723ec45c78dfacc9344ad925c2fd8ff5b4a56548a"
+  },
+  {
+   "name": "com.apple.driver.AppleM2ScalerCSCDriver",
+   "vmaddr": 18446744005112951184,
+   "fileoff": 5419408,
+   "text_end": 6372736,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c8372fbf757dbaac4c745291bf5333a8cfcaf46e82f50a510e3f776b721c5393",
+    "__TEXT,__cstring": "c73a72851310a5b057aa32898d3a777734acd13939b7ad1368c2ad3529233aba",
+    "__TEXT_EXEC,__text": "871d27eb89671b9a8e077563181c5a7206118d364a0c30af51de37511f6bbc21",
+    "__DATA_CONST,__const": "2dd18e1df8398b0e593bdf577801cbc21dc7ec0a042792287d436953f9cce975"
+   },
+   "sha256_text": "516f0857d7fcd4bafad4641aca64f52a91f29493b3d3a1468183a10b3747e77e"
+  },
+  {
+   "name": "com.apple.driver.AppleM68Buttons",
+   "vmaddr": 18446744005113904512,
+   "fileoff": 6372736,
+   "text_end": 6396943,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "9ea2759cd3e93007caf410147ee035a9f442c7f482915e8977d62477203cf533",
+    "__TEXT,__const": "b64c68142bda74bb03df95c3a9f77601dad2833a50ae3a5de681a3b7d04c4e26",
+    "__TEXT_EXEC,__text": "3a68368d9a95316622353fc69b6fa03cdc2224311775612ec54c5b3f345a4fde",
+    "__DATA_CONST,__const": "e04722c987cbdf34ddd584a9cb131c7ce53b0e6f9531d1d2ddbcef8c9aca15c8"
+   },
+   "sha256_text": "ada166641b8f228f73caa7ef833171e542fe96ef1c7518ecdeb85d32b082f70f"
+  },
+  {
+   "name": "com.apple.driver.AppleMCA2-T8101",
+   "vmaddr": 18446744005113928720,
+   "fileoff": 6396944,
+   "text_end": 6420910,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "fbec88912d60abe4b454c7693a02e1b1f8e55f1085a3ddb7ed49b46f58394e87",
+    "__TEXT,__const": "82c3efbb21faf30558c8d99fb90de5748a5e284cb8d0a4aa78b8a855bf3c4601",
+    "__TEXT_EXEC,__text": "6ca3574e37d509a07a46f1972a79055551c5fedcb57ba109923debc1adefae6d",
+    "__DATA_CONST,__const": "b86910709706ff87d2ad3488e7c9ed754aa8bf49e17ee95e930e0f1f774805fd"
+   },
+   "sha256_text": "6ed64cb9fa3063610f8d070345d3e6d834aab63543d2a1e5e24a825f87588b41"
+  },
+  {
+   "name": "com.apple.kext.AppleMatch",
+   "vmaddr": 18446744005113952688,
+   "fileoff": 6420912,
+   "text_end": 6422263,
+   "sections": 8,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2d1329095d67064153e7364c7e5d178c9ecd84b19d7049cde88a4beeba690772",
+    "__TEXT_EXEC,__text": "a9f678120a16ad3bb903b8efe61a71e88fab12255d3be50fce010009f67e82f2"
+   },
+   "sha256_text": "e2b3e4b017ce14bf16c2c15c09a61904d3956adb4b0d7ee7d9c63ca62c28be1b"
+  },
+  {
+   "name": "com.apple.driver.AppleMikeyBusAudio",
+   "vmaddr": 18446744005113954048,
+   "fileoff": 6422272,
+   "text_end": 6439719,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "2a083ff2f4706fb5525c840ff166dc8cc48dd83f42597c4edd3d50f830a841d9",
+    "__TEXT,__cstring": "501c48507bbfe77f738528df9cc8dd7d31ae98c0134bbf824f61bfb08300e693",
+    "__TEXT_EXEC,__text": "ef58f980b5e8964916e7e9ed0be16574cb3ab8df9cd9ccadc9a7687f1abedf06",
+    "__DATA_CONST,__const": "e5fdfd7f90ec894656dad2b02b20d1b68daec00dca932dee9ca524a7ad16e750"
+   },
+   "sha256_text": "27aabec91eff2fc0ac3990f0b21378f2820cb0802fb430d8c66b19804e04431c"
+  },
+  {
+   "name": "com.apple.driver.AppleMobileApNonce",
+   "vmaddr": 18446744005113971504,
+   "fileoff": 6439728,
+   "text_end": 6447986,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "79d787b454d14f6304908d3b42228d34c0083f148376a74f0acfe5a137b30dde",
+    "__TEXT,__const": "07f1cbc67c89e33ff3284942704a4f6cda518e3f615526b992a2d432b2b95a3d",
+    "__TEXT_EXEC,__text": "ef8916008e220344ac07d3053f7322c39a2b46fedadca47f458a940792f2823d",
+    "__DATA_CONST,__const": "17c5534cec3c511a25eb30d95a150c37362954850d3405f85e55b2701097bb23"
+   },
+   "sha256_text": "0ed0f3e173e6f725a8984a946a8cff5d61213340201e39dbc99bb932d52e779b"
+  },
+  {
+   "name": "com.apple.driver.AppleMobileDispH13P-DCP",
+   "vmaddr": 18446744005113979776,
+   "fileoff": 6448000,
+   "text_end": 6487328,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3fbbb37ab843bb1f0286730bacdb1dc35f72c767a13f56cee7a8ba6d3525b6b2",
+    "__TEXT,__const": "c85d7d3c4e8608606e8e3c3184df925e61b6708d58cef588634c5ad58e4a63b9",
+    "__TEXT_EXEC,__text": "fddf08f0b95b4f192a485e9644726bf879ba88a00995740f1a2965864604638d",
+    "__DATA_CONST,__const": "0ee4c335083e2f938451f832e50c37babe6fae32ea6be6e66e188f8cf6e7ebb4"
+   },
+   "sha256_text": "b0a0b501d617fe482be47ba7bf1bbcd8425b6cf08bc0fecaf287ad2ce7b499cc"
+  },
+  {
+   "name": "com.apple.driver.AppleMobileFileIntegrity",
+   "vmaddr": 18446744005114019104,
+   "fileoff": 6487328,
+   "text_end": 6543229,
+   "sections": 17,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "8d31299e7064fd1f01fcb8f518b632180af88cf61a251ef8edd6a46fd6a09cff",
+    "__TEXT,__const": "9d21aef965c3c6c1e601b4877887869feab64df9c269abf70cdf7c5fc0a0c1ab",
+    "__TEXT_EXEC,__text": "6c62cb1d0c5b8b444b19223136d7c12d4267104f1ea5daefebfc2e20f0fb084a",
+    "__DATA_CONST,__const": "1be9204a5540f3ab39d9bc3bdc5bf9c85e32b5a02a64a6232a8730e1d51c0484"
+   },
+   "sha256_text": "931e31017ca2624606dc1579d0005c00aa42a5f26b5c2ff89b31ee2ac6be83a3"
+  },
+  {
+   "name": "com.apple.driver.AppleMultiFunctionManager",
+   "vmaddr": 18446744005114075008,
+   "fileoff": 6543232,
+   "text_end": 6554631,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "4516c90ea5f0ac29f3305894b7751fadf97be2b8e38943eba6f8e14acb5aacd4",
+    "__TEXT,__cstring": "85d4a5f08134953bbec1cf4fcc82871dd8cfa056533459d852ead15283409caf",
+    "__TEXT_EXEC,__text": "b13dcb27249dfa69f19ba5dba20f3f943f2f0c2f6e8d9dda16f8f4ba3c6c7f96",
+    "__DATA_CONST,__const": "a86f0aa4c90e42b9a64eeb6c9df8ebdfa3e5bd4d9c2c43a198323d3821c128f9"
+   },
+   "sha256_text": "21bcd753f19b468924c5ba007d13029aa3fbeae4802e3a2cd2dc93f22d7b87d1"
+  },
+  {
+   "name": "com.apple.driver.AppleMultitouchDriver",
+   "vmaddr": 18446744005114086416,
+   "fileoff": 6554640,
+   "text_end": 6580859,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "871407f4e446f642d36f4e2e4edf8ea1da2db0453ea5f99c08d8bbd83cc085fa",
+    "__TEXT,__cstring": "85ef7b051d9fed9318937501ebb8e7404f3de4fed9db994767edfa4fb20ae6f9",
+    "__TEXT_EXEC,__text": "427840918a184dc5e3e6fe1bce9d39deb649a45b9dbd1e6900594063318a7257",
+    "__DATA_CONST,__const": "c234f984db0fd36781be368ca63d91455215826450454878fb1f46a9ebf2c18f"
+   },
+   "sha256_text": "5704176955a7b63015fb9e7de518ee8e0473bccb658f926a2618ab851fa479f9"
+  },
+  {
+   "name": "com.apple.driver.AppleMultitouchSPI",
+   "vmaddr": 18446744005114112640,
+   "fileoff": 6580864,
+   "text_end": 6582856,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "70b992a7d9e59300bd445980f9315dc7796d16f044d3ab5cce07a9c1614ce7bc",
+    "__TEXT,__cstring": "76fbd50f908623ad4abec9d40fd24f490652ab389dfffe818a26d9eeb952f538",
+    "__TEXT_EXEC,__text": "8984ef7b06cffcc283cbfbb0546b6c394c3f808a45dbed9d2176f8256cae919a",
+    "__DATA_CONST,__const": "fde9ceb02a5698086972f10a418e90a144d3afc6b74fec38055dfdc1ce928389"
+   },
+   "sha256_text": "80b5bb8465c9b20d0e3faadc2e22045d3d5c82c2cb51d1a620b0901bf4ab15e3"
+  },
+  {
+   "name": "com.apple.driver.AppleNANDConfigAccess",
+   "vmaddr": 18446744005114114640,
+   "fileoff": 6582864,
+   "text_end": 6584427,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2dc42a1785356f526bd91a4950a6cad12b12958fee6cd418dd3bccb78254c07f",
+    "__TEXT_EXEC,__text": "60c96802f2b7d422f7e588734944cae96cb8717311ee86a887b05ede28f3316b",
+    "__DATA_CONST,__const": "2c69d073acee90980e9ef144da36a02443586b538dd6fe89988d20b4b13cb88f"
+   },
+   "sha256_text": "c4500e806b3dae9825bdfcc2376fc72901aef1263e01361706a304233b98ce9d"
+  },
+  {
+   "name": "com.apple.driver.AppleOLYHAL",
+   "vmaddr": 18446744005114116208,
+   "fileoff": 6584432,
+   "text_end": 6614432,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "247fcbb784ddcfc3315b6bb8a495ba653217b2a2e4947a35b38b65ef9ce606eb",
+    "__TEXT,__cstring": "0adc2aa525847ba1dd84ce5bdc42f10b47ef900cc83137b6eb1a4aac5e023091",
+    "__TEXT_EXEC,__text": "ef119b89d1b8299ef5f5d48864114c6fad20c397a007421ddb2c79d6f6a8bcf4",
+    "__DATA_CONST,__const": "c2d053c20aea3f617ce89c9601fb0c3c211b860662153263d20a62a3ec048242"
+   },
+   "sha256_text": "040846db53bec48ebb24f241a0997688d895ad81bb5880685c2b68bf1ad15020"
+  },
+  {
+   "name": "com.apple.driver.AppleOnboardSerial",
+   "vmaddr": 18446744005114146208,
+   "fileoff": 6614432,
+   "text_end": 6622840,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "52a8b451520599fc17ba5cbe55d23289871567c62e0afedae9261ed38fb4b8f9",
+    "__TEXT,__const": "fbbdfaca3d85e4160079b80226c60b8c4511169d972ce42b8eacdef50008d90c",
+    "__TEXT_EXEC,__text": "b01db65456f6fd8e0f559bc63e37285b85e0ac3ff8a38518973a913c16da4518",
+    "__DATA_CONST,__const": "76ad734b9a0d31cda70b67c0301f19e1fcb320a9e161842567f5e0aaeae0b6c1"
+   },
+   "sha256_text": "77b18ee60a8301f628a2e522e3ac938182cba479540b00d4fb908acf2e60ccdd"
+  },
+  {
+   "name": "com.apple.driver.AppleOrion",
+   "vmaddr": 18446744005114154624,
+   "fileoff": 6622848,
+   "text_end": 6633396,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5ea9e32ab52aa732c3935025c8b2ee509ab55c0d4fb308c292142f16eaa2ec8c",
+    "__TEXT,__const": "62c7d8a5217677d708621ac0005534e047b230e8803772f55ec07a33bc4755c3",
+    "__TEXT_EXEC,__text": "d5f9030b3c9d27fa90ac42189cd4cc79f392cc305938ff4617eb7b43c624fb4c",
+    "__DATA_CONST,__const": "90f1edd2966df095ad7a9225c60a634a71ff3d6b2a8de96d0f43e414bc01a72c"
+   },
+   "sha256_text": "2acb79526ea3a976507bd9023faa283dc0255ef45f10442ddbe155da3c4ac439"
+  },
+  {
+   "name": "com.apple.driver.ApplePIODMA",
+   "vmaddr": 18446744005114165184,
+   "fileoff": 6633408,
+   "text_end": 6637538,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "abd05029126e48d7e3016c597f6f717b6a65eadd4c70b7f3633c90fa2e9c00d2",
+    "__TEXT_EXEC,__text": "03b7a1f1492364dd9c8165f0239b6a066cc8f2c059215f1a3e76bd463956323c",
+    "__DATA_CONST,__const": "f3230dbc644c7b369d4ded12205ae6543d9acd1b794644e49ef5c65163059d69"
+   },
+   "sha256_text": "0d99a145a3906225e7f066657d10ab1d20d75fe6d4ebaa0bb02eec4963b32346"
+  },
+  {
+   "name": "com.apple.driver.ApplePMGR",
+   "vmaddr": 18446744005114169328,
+   "fileoff": 6637552,
+   "text_end": 6705888,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "e67a5adcf723d71064caf0106183d5a999a27fdc123cb34c9e8a07bc2ef0bb98",
+    "__TEXT,__const": "331294cfb5a705b79534db89d5e5e24ddd29053351004afac2035660bcfc1011",
+    "__TEXT_EXEC,__text": "40df135da0d31b5ebc4e8ca4d119a21a5e7e40fd989b10aa597b2a3715b2f0e8",
+    "__DATA_CONST,__const": "c74a780f8199df02df0a0456ff1db1f09c81b308b05c5f2e3d3da0bafa35cf0c"
+   },
+   "sha256_text": "1be3d89716da60aaf128bad7aec2c09726e978daa349869d108399f551b0aa82"
+  },
+  {
+   "name": "com.apple.driver.ApplePMP",
+   "vmaddr": 18446744005114237664,
+   "fileoff": 6705888,
+   "text_end": 6712924,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "4858906d6ffc0cf458f64fee34777c41d2cdd9a10771e351c1df02d9a610ada4",
+    "__TEXT,__cstring": "d814c5bf3c969d35a248263eed5bb42b806ac1de3510b466fcbdb6d41a4e96a5",
+    "__TEXT_EXEC,__text": "ec98f0d706cb19344a75f7175ea3f80b5ca19c24747421f0fb80b5161860ffe2",
+    "__DATA_CONST,__const": "5f213aefb91883fb6bb380ba422d6ab40a9afce202d0e87c5c9856b4625b9b7b"
+   },
+   "sha256_text": "a61329cc26b71ef3f14b3085bfc5e11b33706a949a3c2085f82ea50b8d8a321e"
+  },
+  {
+   "name": "com.apple.driver.ApplePMPFirmware",
+   "vmaddr": 18446744005114244704,
+   "fileoff": 6712928,
+   "text_end": 6715494,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b7023feb502c31ccade74006dbe860ef3ba307264e1a04c064c6b63f6412a157",
+    "__TEXT_EXEC,__text": "b0f42ed98d9bb2aee686b0a1b957638e8c8774f10264b5109876636f731f2442",
+    "__DATA_CONST,__const": "fe20a5322497e6307b94d8fe58524c0106d042c3a9229ee8f1ad9704875bb33b"
+   },
+   "sha256_text": "958fb5f089a1a8073b743316bbb3e72461ef9ea164021315a7d80376453dcdbf"
+  },
+  {
+   "name": "com.apple.driver.ApplePPMCPMS",
+   "vmaddr": 18446744005114247280,
+   "fileoff": 6715504,
+   "text_end": 6801852,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3dce6c7e2daa1423c715b1771399e59cacc0e403c1376e6fef783742ca368023",
+    "__TEXT,__cstring": "b7974f643d81f4cb7e91895d5a4d5cf9851a5220207bbcf15e1844d2af868f04",
+    "__TEXT_EXEC,__text": "67fdf5dae9c4e0fed3f27b4e72102f628a6ee18d9516e2cb67e376a6d68a0ee4",
+    "__DATA_CONST,__const": "7cf06877e3396e99a5665a3a521af4c892ee9ac4962bb33a0cd6943c375bb79c"
+   },
+   "sha256_text": "9d93199cc09a66007d6d2bc84b02b9624ab0f1dc7c1cc1362a85d5bbd9fde599"
+  },
+  {
+   "name": "com.apple.driver.AppleParrot",
+   "vmaddr": 18446744005114333632,
+   "fileoff": 6801856,
+   "text_end": 6803787,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "cb7140d3f4554b2186c645bc205461b63e176ba99bc8019baf74670a8d2f181d",
+    "__TEXT_EXEC,__text": "c20581ab8b9056e69c987368051bde32d1987e57b84caffe094ad433aaefa708",
+    "__DATA_CONST,__const": "579dbf91090b33c50589330610049a1a1e0e4e2a9f314c9083f9157c0d7987c2"
+   },
+   "sha256_text": "8839df61a0b48ac42e11197cfd64ffd14176fd745fa7aa2b4f552c5aa2e4f597"
+  },
+  {
+   "name": "com.apple.driver.ApplePearlSEPDriver",
+   "vmaddr": 18446744005114335568,
+   "fileoff": 6803792,
+   "text_end": 6872374,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "fe7359ab423cdebc3b366c991d608991cac26f2d2807a86fd4b6de3ee2cba745",
+    "__TEXT,__cstring": "538cc54abe621b5ed0de020eb16a7656c03de3eba75af4f5c10f61c2c6f5b7c5",
+    "__TEXT_EXEC,__text": "f572a9eb98bf6875b7b3e83405099bb4c8d37b40329d95e3afa65e1ef5091d33",
+    "__DATA_CONST,__const": "74efcfe1b9431bb8e26f998d773128e55d3176a4096b1f1ee167ce784c7dac0b"
+   },
+   "sha256_text": "7000c80be92205bb6759f8d97df169996d444b2a1c49b705872e417a2a5de3a8"
+  },
+  {
+   "name": "com.apple.driver.ApplePhoneBTM",
+   "vmaddr": 18446744005114404160,
+   "fileoff": 6872384,
+   "text_end": 6894411,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "065e1990ad1357f2309e68d2910710f681ccf2ea8c57603fa2d087a6f6a3baf6",
+    "__TEXT,__const": "45fdba9c0015c7d198601c5b4c275d750fe4ff2a9c7b14fc15ad6521d50ba0fe",
+    "__TEXT_EXEC,__text": "ad6ddc3bf94e14d5fbde805097d05bf0dbed45e7e4ebb49f2d031fbad4f9a595",
+    "__DATA_CONST,__const": "6c060b1b00422e2af36a4ef19632705abfb892a0cdca8bbd96cbf73686035684"
+   },
+   "sha256_text": "915b0d7c96207669a4888204a1e3ef47f3c1a991626a5ed4a71aa193843cb452"
+  },
+  {
+   "name": "com.apple.driver.AppleProxDriver",
+   "vmaddr": 18446744005114426192,
+   "fileoff": 6894416,
+   "text_end": 6900409,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "0858337736da6ace8cd2a8e13bcd07a15563cd4bcb5111b0155d3b3300c25ecc",
+    "__TEXT,__cstring": "f05dc2a60b946b47c7595d79ab14459525ca8ada868c0cccddf31456aad1ca5d",
+    "__TEXT_EXEC,__text": "ea737a34dc4a6ceec2d31848d8c3788418c88218e7bf7b395bec0ff706743478",
+    "__DATA_CONST,__const": "6a85028a5686498d5ca411c6ee2e20f655277f1a6f874d6a82eba68f23e78c86"
+   },
+   "sha256_text": "5353635704aa16dfc1f283b104a42f066d56084d2eb8d92d661b1d017cb30bd7"
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8920XPWM",
+   "vmaddr": 18446744005114432192,
+   "fileoff": 6900416,
+   "text_end": 6903301,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "869fbed75740e26cdef1373feb9d2bd40fc0343af7d44b8ab663056141579834",
+    "__TEXT_EXEC,__text": "2f5fa4d90fca2cbb49c1da27a689c3a2e0afe68af399a1126acfafae762501a2",
+    "__DATA_CONST,__const": "58cfaa111d016848cc4eada49540c7197b5af7f0b9b755909c2e0663068a6279"
+   },
+   "sha256_text": "b4cc796a7d83b1e1ab0dc85f2cb7ed70a765ad62e283700b6b60dfa1db561ef2"
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8940XI2C",
+   "vmaddr": 18446744005114435088,
+   "fileoff": 6903312,
+   "text_end": 6907242,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "605ca8e7ca5f6f8a72fbf9cf96c9752d3aa9358873534d8fcb8f244b669dd27d",
+    "__TEXT,__const": "fa69dd802b18ff5a100ed603abacfbc4b08a25daf0c97c2c81d0d0552617be68",
+    "__TEXT_EXEC,__text": "518a6e6e380c06ff73ccc1f7c1b50d3e24b99536f70309c3066426cf02532cbc",
+    "__DATA_CONST,__const": "8c053cfff73111a2d6f9a874978eceb2ccb5022e298fcd10e6641f87a7a7f652"
+   },
+   "sha256_text": "c9450795315a30623e6a7cbc086d0810e2ef52982490c1002481e84ad440e26f"
+  },
+  {
+   "name": "com.apple.driver.AppleS5L8960XNCO",
+   "vmaddr": 18446744005114439024,
+   "fileoff": 6907248,
+   "text_end": 6909000,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "90343e9f06335048ec5c58780182fb17d30aaf6c973efec898b56ee06708062a",
+    "__TEXT_EXEC,__text": "8afddbe96c0eddd28a7620593cd6ee9b67664cc45929aee17d512e2f2e4cfa10",
+    "__DATA_CONST,__const": "cb6f6b1a44b86368c3b5f996c31af9387449020efda9a6a5897a899b5a65b688"
+   },
+   "sha256_text": "8bc79003fc91e940102ae02a713ab80b1fe3a379833912c1f720f52f47d7814b"
+  },
+  {
+   "name": "com.apple.driver.AppleS8000AES",
+   "vmaddr": 18446744005114440784,
+   "fileoff": 6909008,
+   "text_end": 6915700,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "34fb5c825de7ca4aea6e712f19d439c1da0c92c37b423936c5f618545ca4fa1f",
+    "__TEXT,__cstring": "50b8ded8a15761de0dccbafa35187b78c27dfbc689d66d84dbf8404df366ea09",
+    "__TEXT_EXEC,__text": "4a2152f45eeee82adf306e2828e5bf46b39b4eb441518f3816b4117cec922418",
+    "__DATA_CONST,__const": "f46ef4f4f25c05568e6d35e57fa41badaeb2c1a411d42d23650dd57603a68317"
+   },
+   "sha256_text": "3a88e8ddab78618d260dfb436b5b9cfc4480e92b47671a6b30dcf7abb5fa75a1"
+  },
+  {
+   "name": "com.apple.driver.AppleS8000DWI",
+   "vmaddr": 18446744005114447488,
+   "fileoff": 6915712,
+   "text_end": 6917823,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "4e125379b1f45b803dac3155f493c1b57c9b139776903d845c15e7809946ddcf",
+    "__TEXT,__cstring": "89e6e221cd7f68239fb54ea87b7bdfa753e8a5608487ad74b10382c359789a6c",
+    "__TEXT_EXEC,__text": "8ae24e5643c15198054115eacd9cea51be3e0b16f5fb04447b6d2724b2e9ca95",
+    "__DATA_CONST,__const": "6b1d024cce75805496172fe9d02b2a518f481278084a06f001f82207b59e74a7"
+   },
+   "sha256_text": "fce7946bf7ec1ac4dffecff2481c39a7af5f856eee7f506495a9f7faa8b9f562"
+  },
+  {
+   "name": "com.apple.driver.AppleSART",
+   "vmaddr": 18446744005114449600,
+   "fileoff": 6917824,
+   "text_end": 6922760,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c47dff85f0aa57a0613e882e355f06366ad1fbb77f456d24986320d3d55d3f83",
+    "__TEXT_EXEC,__text": "f220659212438ccc4f5be0703e53af4d6ec84baa7f021acf2f6607cbc56753e2",
+    "__DATA_CONST,__const": "7c3dea432b08f4c5b732d1c8f6a4b0c6570f51d3342c4cf79cf34d4dc57c7d89"
+   },
+   "sha256_text": "c6fe59aeba30573defd46477faca615cae1a737a158f567a89a309cc47337796"
+  },
+  {
+   "name": "com.apple.driver.AppleSEPCredentialManager",
+   "vmaddr": 18446744005114454544,
+   "fileoff": 6922768,
+   "text_end": 7005704,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "64a57e4af64d70f33885e214abc041be8e8ec78461c38c0cfb34c435ea6fbd35",
+    "__TEXT,__const": "37c84051fd67b3ab07b45c8fe982cf08401cfafd4bcc144a463f33232150be98",
+    "__TEXT_EXEC,__text": "2e7e9035a177e891097fd2378a32eb60fff7360c9691ad8e0348a53710f97a5b",
+    "__DATA_CONST,__const": "c7118c78695616dc6c3cc788d8c0449b7920ac123b9024177fda2d8480181256"
+   },
+   "sha256_text": "46f7fa14fd26e0e368127a31026ee25f994caa191d20da80f750ed646c8963d9"
+  },
+  {
+   "name": "com.apple.iokit.AppleSEPGenericTransfer",
+   "vmaddr": 18446744005114537488,
+   "fileoff": 7005712,
+   "text_end": 7010641,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "f3c058ee1531e93ae58e21870ce412b2a87c7e8793000b31ecc7daf3498bbd0d",
+    "__TEXT_EXEC,__text": "7a87920867ac084838857346bb316072023d0e07e3d49f412a4641ff28b03dbb",
+    "__DATA_CONST,__const": "8d69c61cf836827b73a6e73c552d756782fbd1c7cbd94aa5a32e5e90b0be8007"
+   },
+   "sha256_text": "343e849c5fcfd474099bfa37ac6999663b6ff89b1ea51078233b2a47b043af7c"
+  },
+  {
+   "name": "com.apple.driver.AppleSEPKeyStore",
+   "vmaddr": 18446744005114542432,
+   "fileoff": 7010656,
+   "text_end": 7035388,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "978d901a8242642165494f9c549c9c6cc866f1deec977067c421470538315de1",
+    "__TEXT,__const": "cd692497d0cc5058e88b5a8604d6c5db3864d13d1cfdd6226486f5c329297538",
+    "__TEXT_EXEC,__text": "f58e244a2a2905c104bdb1e83fc1ba08168c2d30cadc1f36b84fcdbc03bc2a1e",
+    "__DATA_CONST,__const": "6d058416556b3b5d264c7509f30d3fac306c7044b73d72beb509580a164409cd"
+   },
+   "sha256_text": "1763b03de939a5a8116533358192b91960c4b01addd254c18ee1b4f795545967"
+  },
+  {
+   "name": "com.apple.driver.AppleSEPManager",
+   "vmaddr": 18446744005114567168,
+   "fileoff": 7035392,
+   "text_end": 7165954,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b7e96d10fced21d5ea3ffa13ce5d264c23c86b2ae7a1a2d00f4f1949feced088",
+    "__TEXT,__const": "ffe686afc7066e95368598de357a7b974adc5eb051f3a08e54684a9207de80da",
+    "__TEXT_EXEC,__text": "d98381d5bf01cd2a063e24e3ffc712438062fae31e43e58533237afb636d3eb5",
+    "__DATA_CONST,__const": "ad82494e2213f187a8016d74d5cea9492a811b592957ce5772419df6555c8c65"
+   },
+   "sha256_text": "7bebae2d264598cbdf1c2a2182c96fc7aa22d6cf7625f7d4c7b04b40c8362ce1"
+  },
+  {
+   "name": "com.apple.driver.AppleSMC",
+   "vmaddr": 18446744005114697744,
+   "fileoff": 7165968,
+   "text_end": 7210315,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b002382fcf8989631ff346a8d1ee8381948e33f0fb6ad4a0330c0499500a9b96",
+    "__TEXT,__const": "3253054854271783d7cfedeb2b4f435ac66d52ad00912b4bc126b3b8c7b18f97",
+    "__TEXT_EXEC,__text": "98bbb3dec598782c22b7412c18eb22c49d3dd9d1b19ff550344f3c01892a2a88",
+    "__DATA_CONST,__const": "247c72826e7ae02cd530d3cb6193917448e86f2a5f13255f65bdb3106ed9aa18"
+   },
+   "sha256_text": "bd5b6c30b2a9ff9746590884c088dfac1fa80bb39bcc050af6bf1535eedb7aac"
+  },
+  {
+   "name": "com.apple.driver.AppleSMCWirelessCharger",
+   "vmaddr": 18446744005114742096,
+   "fileoff": 7210320,
+   "text_end": 7228300,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "99785c4946a3183f9ffb86158f0453bc3b33b1d5ca7280e7b028c641b99fb707",
+    "__TEXT,__cstring": "8179ca14e4ab3ae14716bebd419203c86f159c07574b48685d82914bb7d7edb9",
+    "__TEXT_EXEC,__text": "0d2ee19077b1f18174f933a4701700b10181b9d50080b48bdc5f7ae8ab359dae",
+    "__DATA_CONST,__const": "33c443f8a8a2fa634974aee6e4c77d0ce8d1f835a0b763c14f6b74375ef15559"
+   },
+   "sha256_text": "3054f75802098c8926efad0450f127cada5935fa2273c22b8356195fa924cb64"
+  },
+  {
+   "name": "com.apple.driver.AppleSPIMC",
+   "vmaddr": 18446744005114760080,
+   "fileoff": 7228304,
+   "text_end": 7235991,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "eae86f6bbfc4461c9f8999a2bca6199c205973e8eff109a338caf8195dbbfa44",
+    "__TEXT,__cstring": "5ee5923d7e5268f709a9850927c01438bd701dc9db7a0a96dfdbe27f2d3d806e",
+    "__TEXT_EXEC,__text": "fd743f692ce192716779090c7eb98becc653852e80dc45835edf272cf8d75465",
+    "__DATA_CONST,__const": "6815d1237b9e0147d54eb2f0046a6d20a0eb5de5e81792500df0dbd2ffda62e4"
+   },
+   "sha256_text": "505be07b3a71b06a626921ce211b79e086ac764304617ac78e973d15a9343fa8"
+  },
+  {
+   "name": "com.apple.driver.AppleSPMI",
+   "vmaddr": 18446744005114767776,
+   "fileoff": 7236000,
+   "text_end": 7249027,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "31be7660167365fa7c767612c794ab890bf4b38e017cb4d28cbbcb0543eb3f1a",
+    "__TEXT,__cstring": "0cf1667322f2c214ff3e0c91f1ce7650d1cf76a7d1cb0123c1f3dffc61edfa75",
+    "__TEXT_EXEC,__text": "8664dec1bd769149a59801c90b35b06b03a809aa99620d2e74b63903b27ce360",
+    "__DATA_CONST,__const": "ab4fe903a94bcd7fb953b2a9df07e779b6b63e76a5244f628655090edb5b056d"
+   },
+   "sha256_text": "a6ce10c1f5c3dea9332980055266196577155a1526a03c71395ac9244fdc6fc6"
+  },
+  {
+   "name": "com.apple.driver.AppleSPMIPMU",
+   "vmaddr": 18446744005114780816,
+   "fileoff": 7249040,
+   "text_end": 7262062,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "723fef5fbb915eea420b27d167beb5562f8467f96927df2355adc006bcc1c1e6",
+    "__TEXT,__cstring": "6da78b84914cfc759be2131493e3ee2987309b964581757778e6a060be087639",
+    "__TEXT_EXEC,__text": "ee33dd689deb605856135c9642b10761de5ae9b720faec08264d92c77b6b8bbc",
+    "__DATA_CONST,__const": "0a5f1278f8c89d8f6273d3623e4fe45cbb8508d9db14e561addd5f335ecc6b89"
+   },
+   "sha256_text": "73fc4e06ca98daf20221ffc5d70f00701769a2bd715b671f7b100ccdeebd7370"
+  },
+  {
+   "name": "com.apple.driver.AppleSPU",
+   "vmaddr": 18446744005114793840,
+   "fileoff": 7262064,
+   "text_end": 7291864,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "612033af4333cd7c38167dd658738dba8ed07e5bd78a6ba4af8573e9852cf8b4",
+    "__TEXT,__const": "9be63b149fccb82427fa2107dc6ebaef1fa4882006b1fec6ffc3dc4f29f0a045",
+    "__TEXT_EXEC,__text": "942a9224919884edd97c776010824469cc6b7f7ddafe58bfdf12e4f28433f30f",
+    "__DATA_CONST,__const": "4319fef6bc150b9ed630bd6c3fe1f33f09a9986b909f5426edbf0e2c29126609"
+   },
+   "sha256_text": "b36a656aaf576a7852eace8c1936568fbfe6b62028954cee90c1015b6e243cbb"
+  },
+  {
+   "name": "com.apple.driver.AppleSPURose",
+   "vmaddr": 18446744005114823648,
+   "fileoff": 7291872,
+   "text_end": 7310368,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ca5f8e0f92a586f6172e2ed15dd0f5e70aca56cb0c1c057993dfcbbd31b04006",
+    "__TEXT,__cstring": "fe664423e550f7c2b3a15bd7016005741a38682ed581f4b7fae8f5bf129eb692",
+    "__TEXT_EXEC,__text": "599563b8fab78ac138fd534cb661f574b9b33779d22a5509f27ae66f8b366141",
+    "__DATA_CONST,__const": "956070fcb585eefc9e20c59143921bd7fc35734ec9066f77d506cbe0e7b3edaf"
+   },
+   "sha256_text": "35adde3c2d1c3f77bb9f7ede34948180ebdfd616f21aef8b742ac6d49b8ab891"
+  },
+  {
+   "name": "com.apple.driver.AppleSPUSphere",
+   "vmaddr": 18446744005114842144,
+   "fileoff": 7310368,
+   "text_end": 7313203,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "0bf23f3518b57be81bf29c60d9486069bc7e945970a4e6e9423eb7c6b7f78a08",
+    "__TEXT_EXEC,__text": "745a72261e4f3c4287bbd87c24293218436d2c795f36e1a87b06e4742686016e",
+    "__DATA_CONST,__const": "2cb6516cf3d59c4273a2ca27021d1e65121689af85bd378fe8e91b8dd7c98016"
+   },
+   "sha256_text": "1642717ecce18fc1960bba483e1d56fa3611c70abaae9a92ce48d7d386285697"
+  },
+  {
+   "name": "com.apple.driver.AppleSSE",
+   "vmaddr": 18446744005114844992,
+   "fileoff": 7313216,
+   "text_end": 7320960,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2b1577d7a49664fb8b09097de781abcde4539f157e7fc1ec2e52ce0f69b7137a",
+    "__TEXT,__const": "a934f526b4c40be8f52ea1745db68f1f62c8f31c1a65b424ca56c14f8c2e8ed8",
+    "__TEXT_EXEC,__text": "134bd88aa4e326b1e0e69634421002e62368b1540aa24e5247414329873fda92",
+    "__DATA_CONST,__const": "406e165ce377a726102b421f2e3c8973ccf2e3461af038d3f8458a8041c89acf"
+   },
+   "sha256_text": "b4166920c8c20dfd80c58c5d237cdce8c40de4b32a4c21f732ca0746a8716e46"
+  },
+  {
+   "name": "com.apple.driver.AppleSamsungSerial",
+   "vmaddr": 18446744005114852736,
+   "fileoff": 7320960,
+   "text_end": 7322914,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "75cc0d640574309364de10fa06558a67b6070b8f52d6c78e00d9561c5ffb0030",
+    "__TEXT_EXEC,__text": "efbe503f4dfa37e5fe9673efdbc749e0fc6b4c0cc8f55a077ca66b958bcc9f03",
+    "__DATA_CONST,__const": "663497bcfbeb639f4d6993f8af40d3bd37fce1088e5fb913c5341533dab6a934"
+   },
+   "sha256_text": "a297f5ad61ca2733e2760167ae766f168151c07a308c26a8c45e52c9dcf7c43f"
+  },
+  {
+   "name": "com.apple.driver.AppleSerialShim",
+   "vmaddr": 18446744005114854704,
+   "fileoff": 7322928,
+   "text_end": 7324922,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a184f890cc06efa28e24867092559d142043eec0b5e3f7175c841df8a44552a4",
+    "__TEXT_EXEC,__text": "d26342025c329233e8540e2b12773617a67fa5441b8a7a3872b45a304b73ec6e",
+    "__DATA_CONST,__const": "42c42cc66a8042018dfcb4944d9c1a0e9228e6ef67403501591d5db079ddf567"
+   },
+   "sha256_text": "4ffd7c6eabb05bb3d009e30dde7a08137d11710bad2b2baa198511d43450eaae"
+  },
+  {
+   "name": "com.apple.driver.AppleSmartBatteryManagerEmbedded",
+   "vmaddr": 18446744005114856704,
+   "fileoff": 7324928,
+   "text_end": 7381467,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "534797c4a95d984fab1ff1852edb5a43289274f94a27742f118d475d89656ba6",
+    "__TEXT,__const": "178dde95c62e9217ebcf01f7d4a5451fac75e46a88ee3d36a8a40e593fc8f0dc",
+    "__TEXT_EXEC,__text": "5d1732f047b4492110d185ba0ca79534a35c7d99ca8f55c21285fa2c11ac682a",
+    "__DATA_CONST,__const": "3eae8380862759cdbc6f419a62d4bff4d53a3b8e912d6cc2be6b8ccc14859241"
+   },
+   "sha256_text": "7d73742d67568bd00bcae3d664f25849a777c0ea7e02c06c5566f82677999339"
+  },
+  {
+   "name": "com.apple.driver.AppleSmartIO2",
+   "vmaddr": 18446744005114913248,
+   "fileoff": 7381472,
+   "text_end": 7401440,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "e9e033a99ceb876d0966b83879079a5427c3591a576970cf69ec440cf933b22a",
+    "__TEXT,__const": "e54a0f3a1bcaf851999d814c552b9cc066eafb80b6d15ff101ac73c726ee63fb",
+    "__TEXT_EXEC,__text": "5e73299ccdbfe0ff1b8c00a81a4fdb9dccdfe1bd809defb547b6aff66b269a84",
+    "__DATA_CONST,__const": "cea42dd4d7b31d93f8e8980f5803626a08ca189f69337a19549ad8e5bda8fb64"
+   },
+   "sha256_text": "b596093d95e088ff32de5729d4c4db6963ec2b9e944a1f832ea89adb9879fc87"
+  },
+  {
+   "name": "com.apple.driver.AppleStockholmControl",
+   "vmaddr": 18446744005114933216,
+   "fileoff": 7401440,
+   "text_end": 7421440,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "771cc2aaa946c0eae4494bea34c2a5c42b1f060478ba313097c3d14efad8c068",
+    "__TEXT,__const": "a16e2dcb8153cfbc0efc3d304f758f779116a6b74db2d76bb7ece3f8fe3eae17",
+    "__TEXT_EXEC,__text": "d03fd1c47d716e264786e037486e9b476c4b712428cf7d9d71cae213e2ff11f9",
+    "__DATA_CONST,__const": "dfa12266aaab501add275d0f5eaad9263446dbce97c51bbb5cad0a871596bec2"
+   },
+   "sha256_text": "5cd5c3366def4ffa2049bb66fb89fff850796311b0bae45658bbd1c64a3899ad"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBCardReader",
+   "vmaddr": 18446744005114953216,
+   "fileoff": 7421440,
+   "text_end": 7428008,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "13397546d97b225bbe9ee8dd03373e250ba798312d9c9f23b2fc35ab917a14e3",
+    "__TEXT,__const": "841c7feb18c57a5f2e16f28d7e9dcf5d012ed986511e0bc4bc1c30bfbcb5c687",
+    "__TEXT_EXEC,__text": "504d41d08c90dd8c9c37c231506400fa22da9f5c2508bf7263a1bb1087a23a1f",
+    "__DATA_CONST,__const": "d27155d3f7878fbda2a11b9d7d348dd54a23fec7a0374e7ef41c2ec40abe2fd6"
+   },
+   "sha256_text": "4ab64200dd47608c57784b6021478b9a8bce13746317566b00fba9a60bb1b004"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBMassStorageInterfaceNub",
+   "vmaddr": 18446744005114959792,
+   "fileoff": 7428016,
+   "text_end": 7430195,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d003d5c7241f7bb37fe5c49c9819306e1803c213eddfca6caaf67e6439da49d8",
+    "__TEXT,__cstring": "b373877010e43dff0b9631b617c6b0f23826e2e707c44181fc836f99d56da928",
+    "__TEXT_EXEC,__text": "c255d913f03c4e739a4032472c77e42bd89cb1fc3979b9e96f3fad5743be3403",
+    "__DATA_CONST,__const": "6d22718e5d2ac0787543965e8c6ed669cb7c0ed7247e75fccb92557dd2b1ae73"
+   },
+   "sha256_text": "94b0b73a55a7f969b8960888a962206d61d300c601f53ab0b822402d78031bf9"
+  },
+  {
+   "name": "com.apple.driver.AppleT8020DART",
+   "vmaddr": 18446744005114961984,
+   "fileoff": 7430208,
+   "text_end": 7437880,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ed03c7b537ff07c79df55046eaf115df7144fa7020b9d70e289cceb5f8cae8dc",
+    "__TEXT,__cstring": "d404ba6bd682f00efb6d32ab3e8614fd82049d32eeba934183e22d72f488f89c",
+    "__TEXT_EXEC,__text": "36a229bfba8c7e86639355ce012688f0ef521f3cf6eab92fb8e38dde1003a1e3",
+    "__DATA_CONST,__const": "b4036926423ef99c8ef8135c3ce8fe13237b49daf9bf0735470943c420278739"
+   },
+   "sha256_text": "2358411b148c74e4dc35a957df1d3e881433e055ffef844442e51ccd33820791"
+  },
+  {
+   "name": "com.apple.driver.AppleT8030SOCTuner",
+   "vmaddr": 18446744005114969664,
+   "fileoff": 7437888,
+   "text_end": 7440576,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "485871a02a073bbe5ad091146f361a5e45e91b3946746c88659514ba1e41ba70",
+    "__TEXT,__const": "b26657dd20779ab1cd15a8020fbf542ac8183b46d220108d54ca6c0276c1a2e9",
+    "__TEXT_EXEC,__text": "8f377b8b252c855c11d2cd3ffd1c0ee5fdf8a3887066ff89e37e26b3de650d82",
+    "__DATA_CONST,__const": "dff7907bfa67df882aad7129a284930f8a79865d01f1ed13111b216a4bf6c646"
+   },
+   "sha256_text": "27fbf30b44da7b0ddd4456e64e661066e5e8bc5848fb8300d61e44de2e9c9b37"
+  },
+  {
+   "name": "com.apple.driver.AppleT8101",
+   "vmaddr": 18446744005114972352,
+   "fileoff": 7440576,
+   "text_end": 7469759,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "e597eaf145a3c5315d0fe67b3e3a314e334a0cc6a8569291bbd4e7eaeb856184",
+    "__TEXT,__cstring": "37c9c045eb5815cfe2c37ba8f0682a571f9d96b7df81960a8ec9f262032e03cc",
+    "__TEXT_EXEC,__text": "e3d92f61f481d891afdd40478aab8ce6d2b6818c94e12ed16c5c9574932da0e8",
+    "__DATA_CONST,__const": "850f583b47e51b1d1d51bb4fe2a1710b3d2deea43a186cfcbf3f219c0d4a3098"
+   },
+   "sha256_text": "dd1286c106ac7765d586a9b3186b4481cdf71bffd24f80409d6e4ec546572fa0"
+  },
+  {
+   "name": "com.apple.driver.AppleT8101CLPCv3",
+   "vmaddr": 18446744005115001536,
+   "fileoff": 7469760,
+   "text_end": 7487480,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2b86a95e2aeb057831b79612eae0c4f4b4e24f2c80652df3d3d199f2d4da18d5",
+    "__TEXT,__const": "ad9e6d5a7e86dfc02b14cd32e7108e98ab84d734fc6c88f7bcfdaa8ae80fc84a",
+    "__TEXT_EXEC,__text": "38f80f8ec89762ccba944979d1023ece42900ecda6f77db3eb0e5787f9cab224",
+    "__DATA_CONST,__const": "b1ff51cd51c0b822193583824b5e2683d953e0a1ef00a182843b7d6b9c06e14d"
+   },
+   "sha256_text": "6beca11c06d897bab25db2d61aa7f9a44f49bab65e585c6684c0ebd8db1699e6"
+  },
+  {
+   "name": "com.apple.driver.AppleT8101PCIe",
+   "vmaddr": 18446744005115019264,
+   "fileoff": 7487488,
+   "text_end": 7498761,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "03a1f780db279f734563b3d43cf7005a7dd58cabe479a84589122f1fd2c98261",
+    "__TEXT,__const": "629c97fdb41aee30bb489b7244caf302046ffaf205e89df494a429edd49fae15",
+    "__TEXT_EXEC,__text": "f074683a9b58599a453744e18ba9f50323c0e7ef91696846aff3cca3ed88f6cd",
+    "__DATA_CONST,__const": "8132474855a8b999bff39dbdadf3fda30ce8a251b880d0c3d79ed3eea1ef951d"
+   },
+   "sha256_text": "f4062f1f5649c3b5bcc25aaba2202fb9fdeec3c0a2f37e2ee25a748e62248ec4"
+  },
+  {
+   "name": "com.apple.driver.AppleT8101PMGR",
+   "vmaddr": 18446744005115030544,
+   "fileoff": 7498768,
+   "text_end": 7516969,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "e75f6ee3b745e8753cfa7b296946ce999b44c5221f7d438078cee81b7fb2ab13",
+    "__TEXT,__cstring": "374eec6d52f8dae8e3bece6cc4e79ea8a543435695f7153ede8f2d7a4b2edbbd",
+    "__TEXT_EXEC,__text": "47b27b622be46e35a22ee655f89244f3f4cd58ce0d947bfb6ec514fb93097b4f",
+    "__DATA_CONST,__const": "f2b7ef038e9ef8f81ec40a958e06cce8d26dea6745c5c6e2201876635ea5f756"
+   },
+   "sha256_text": "bfb257d6c53e6ee5c8ce6ee9befe8f92e877acf24b40524b33af175fa0663a62"
+  },
+  {
+   "name": "com.apple.driver.AppleTemperatureSensor",
+   "vmaddr": 18446744005115048752,
+   "fileoff": 7516976,
+   "text_end": 7522612,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b20d35a375008f40b6d94370b4703716c5dfd6fe013687849e47663aa58ecab7",
+    "__TEXT,__const": "c8ddb71c03b459f03323accdc3a95482f9f2426009ad966b2bd82eff25562dcf",
+    "__TEXT_EXEC,__text": "d66c292dea152d73a22d9bc0e51c303b56a244424f5ae6f99d41131e771f9877",
+    "__DATA_CONST,__const": "f36fe06b9e2694ef546698f16c8c5c96e9635e6127bfb5e8aad87c526e5cb0a1"
+   },
+   "sha256_text": "a13a373a6193a68a951c95abb6799f3591b0be6e938795199054273fa5f26938"
+  },
+  {
+   "name": "com.apple.driver.AppleTopCaseHIDEventDriver",
+   "vmaddr": 18446744005115054400,
+   "fileoff": 7522624,
+   "text_end": 7531455,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5101c85c68f2a27156a4e2f22773bbf46c297ae72209e883f77c0dc2dc049edf",
+    "__TEXT,__const": "eb3655d59b62fbd4c571ac3ee0549766e6cf7ca8af53c309d43371be240c2899",
+    "__TEXT_EXEC,__text": "250fe39b42702e9bf6b4a54ad5ffa8e306f2447ec9d0068d3afb0a71ba8f0525",
+    "__DATA_CONST,__const": "538ea2a005c6c602c59c3b5ab09b13fb6bfb46cfce5914336adec561090fec2b"
+   },
+   "sha256_text": "58107be14bafd05ebf75123a4acdd01b93f053ccea99ad0e5b39e1059df6c327"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBTopCaseDriver",
+   "vmaddr": 18446744005115063232,
+   "fileoff": 7531456,
+   "text_end": 7533458,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "05f78b06da18d270e713a616b35af7b9b20efb00a5a7a4fecf814d9d161d4118",
+    "__TEXT_EXEC,__text": "fd392694ee254a8d097334377eef38a52963b417cef5d7f4252a737d327989f6",
+    "__DATA_CONST,__const": "f4acb68f668d7419bcb582ea5b71d2000a1f90d75ea1f2470759137c102f584d"
+   },
+   "sha256_text": "55981c786d9cd859a9b53c140ac8a79b8057e96035ee4bb929dbc824cceac8a0"
+  },
+  {
+   "name": "com.apple.driver.AppleTriStar",
+   "vmaddr": 18446744005115065248,
+   "fileoff": 7533472,
+   "text_end": 7550459,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "66a1e769f8c5d19d768fa9df391eadbeecb7af5a989f4da2d1ebf3acf857b1ac",
+    "__TEXT,__cstring": "48e102f51d01ba722611898755b5d6655711ac2bf7707e8d62b7c464e3818e31",
+    "__TEXT_EXEC,__text": "45b953ee22379c2a21490b6668059245a26f444dd03d2ca0bc1fc12609a611fd",
+    "__DATA_CONST,__const": "e48973f9e02c088f4ca60f86244e2d378684471535ef139d938f29ae541915a0"
+   },
+   "sha256_text": "6d0f9fa88465e2584b1dca2fd6479cded1c83e0535c75ac39db78aa92c940027"
+  },
+  {
+   "name": "com.apple.driver.AppleTypeCPhy",
+   "vmaddr": 18446744005115082240,
+   "fileoff": 7550464,
+   "text_end": 7564078,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c31dff301d7f974e2dfb1194f1884cd5a1eac8fa9ae48bb64d110628b3c28c3e",
+    "__TEXT,__const": "919416b2f7c414cfbd1658edf985b631c38108660cf93a3ea9bb7ff586db2244",
+    "__TEXT_EXEC,__text": "02570e26669ed78d9a1825048a169ad6fcf44aa53499f099b7e01ff9c962b489",
+    "__DATA_CONST,__const": "86834fa2da2c12f3793ef240c97766971656d80c1579901788f962133d040199"
+   },
+   "sha256_text": "eb1823e69121f33bb1dda570c81796e8122b4f4be73f4acba7486b9e5c780c2a"
+  },
+  {
+   "name": "com.apple.driver.AppleT8101TypeCPhy",
+   "vmaddr": 18446744005115095856,
+   "fileoff": 7564080,
+   "text_end": 7569387,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "45edc7f8c9541dd125ce895118ae0506fff0669edd2effc0bfa91c5c5362730e",
+    "__TEXT,__cstring": "1c1e4018da9f5d2f8f6eb85dd81c9161b04c30f25e86199815ff794a86f9d855",
+    "__TEXT_EXEC,__text": "3ba0f2afb4472bbcf2cbfcdb253f7703261f80b0dbc8529a38a41ed4d61085a7",
+    "__DATA_CONST,__const": "74f90c4e67b2d4888550ab250b2d6c0193b3061a9a07ffe7d114704b483a262d"
+   },
+   "sha256_text": "2209fc7c9976a76e620c64a895407a720117a11367441cd51eadd54126780e3e"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBAudio",
+   "vmaddr": 18446744005115101168,
+   "fileoff": 7569392,
+   "text_end": 7585824,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a69fefffe627b0749c961ba6c909f207352187a2f1ab9e21606602716bf418a5",
+    "__TEXT,__const": "c2c461f78d2a541193d3beb04382e3e3ab31bef0c2680246177f0e85f923cb55",
+    "__TEXT_EXEC,__text": "302e9cea1108adaa88a8c0c27da9f597c8ea876822f6e845fc84810cc6d06d6c",
+    "__DATA_CONST,__const": "022ac56251680e13e34d6ac29230ab2e2a0a75ea8d9ffae90b7621a5e3a55e6e"
+   },
+   "sha256_text": "ba2707c8328aaa97e779513be374bb23a8daebaebd804b6d628242f7923773b6"
+  },
+  {
+   "name": "com.apple.driver.usb.cdc",
+   "vmaddr": 18446744005115117600,
+   "fileoff": 7585824,
+   "text_end": 7587961,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "ab9dcec789adaf2894d616d92687c425c179b4055d78cd6e74db420a4f109937",
+    "__TEXT_EXEC,__text": "674f255385207bc2f14303aec3a950dbfcd37e214ca8f5eb8e85662ca4c5d413",
+    "__DATA_CONST,__const": "3e03a1995508beb07b4de3322160688d32c255c9adb9076fa941e7686656d85c"
+   },
+   "sha256_text": "31311d83203b292bf83da0568c0c86ca3469d7cc5a599136ad072f97797b5c75"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBCommon",
+   "vmaddr": 18446744005115119744,
+   "fileoff": 7587968,
+   "text_end": 7590919,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7fbee2b54a92e58c03e45f6d4e6efd1fab626cd3b14a0867aec7f3f96fa36dd6",
+    "__TEXT,__const": "743dffb0ade4a0c719f48a4af50bda6c236e9acd075869892ff99baf915690fb",
+    "__TEXT_EXEC,__text": "662dc5124b2b1e70b84550a932a69ff27f50476ce761b1d264d76a485f347356",
+    "__DATA_CONST,__const": "d894a6a6184c9ccf65f3172e971a293493d6a0c1c94006187c51013adba228b1"
+   },
+   "sha256_text": "bb1197a574843f61e95459db310b4d25b70275888a5c9231f2e0d065084e7970"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceAudioController",
+   "vmaddr": 18446744005115122704,
+   "fileoff": 7590928,
+   "text_end": 7593554,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "7aa5d87c27fbbfeb56ce9b1ad11ea82e1e15aef54db2c3e996a8f07b2d5d10dc",
+    "__TEXT,__cstring": "33de66481d6250a27915ba946bbf5c0dbaa2f0ed522576f237fbe1ea2fd57dc2",
+    "__TEXT_EXEC,__text": "f2d70b4951b4a5449e5f44edd0e774b3d47835f40bfadd511ef6be4d0fb8b540",
+    "__DATA_CONST,__const": "e73508f7f7fa80769fb57faf91516b91fadc7aa803f414fa7cc6c878a52566a3"
+   },
+   "sha256_text": "575a02641621c06943f32613fb5c9e7bf3c55471206acf3c0e45fe0954eec32c"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceMux",
+   "vmaddr": 18446744005115125344,
+   "fileoff": 7593568,
+   "text_end": 7600237,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c064182920c2c47f2d007e32363ef1775ed1b4f7eccfebc7bf10a2aa35ad47a4",
+    "__TEXT,__cstring": "756fb1cfae20f1668f6c5ac89e0100e6489c80a8e0dab39e6f9f75950845fe69",
+    "__TEXT_EXEC,__text": "7693e5a5f0766ab28b4df7115055c593998e95a0e8dde64fa154140c6d5979c6",
+    "__DATA_CONST,__const": "ad1019feb6bdcd6588ba019162f25fcc384f6d9c54c3455bc25d4a570e1d00cd"
+   },
+   "sha256_text": "8c2943cce5bb7b5431c0a1eef48b2d8258327eb62d82baed4b0108b7b1e8a0f5"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBDeviceNCM",
+   "vmaddr": 18446744005115132016,
+   "fileoff": 7600240,
+   "text_end": 7606032,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7a4e99671845830478d636aa91a1597c1dbf04c640e0505ff45c11c31c128b83",
+    "__TEXT,__const": "1a03f5f75245c53909e6a6b281258a01c4149fdeb069cd2f9ac9636eccabeb4b",
+    "__TEXT_EXEC,__text": "98e5f56d7440ac760a01d55f641def9e7ea646090cea1d3c01eca602768653fa",
+    "__DATA_CONST,__const": "76c23aa7fef06b3c64fab0a544b6bc5cc296bfaf60ee194308d8dfa94b5a2ef0"
+   },
+   "sha256_text": "9f74324d0e4b30c8e80aa23fae3e8a77db348a2c9649f8eebdb6466b8552acf2"
+  },
+  {
+   "name": "com.apple.driver.usb.cdc.ecm",
+   "vmaddr": 18446744005115137808,
+   "fileoff": 7606032,
+   "text_end": 7608540,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "d4e057c9ee0f38d6d19b64e43f0f257462dea5202298d9cc03523135f787a970",
+    "__TEXT,__const": "35c9737ff1083176e47bdea70ae4b7cdc1113f3bc638f3b47e0c2a6f2b6f9868",
+    "__TEXT_EXEC,__text": "cc2dfac9a17596f26d4d904774a1be83bda06d9ca1ce14c3dd97d6112b10c87a",
+    "__DATA_CONST,__const": "2ba5a9e51a3493adf225da8ffbda5e371aeed263983d9b14f5f38ff19de57495"
+   },
+   "sha256_text": "c6221a938b1331cc35e1ad759a865b9bf58dc23c8fce30a778f5ad39840163b8"
+  },
+  {
+   "name": "com.apple.driver.usb.ethernet.asix",
+   "vmaddr": 18446744005115140320,
+   "fileoff": 7608544,
+   "text_end": 7614384,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "e349fc132b904a353353e908dbf392b54286ca86bde04df89dd3cc19d0c33c7d",
+    "__TEXT,__const": "3dceb53d25228d1c9319f95dc6cf1faddbe64ea91fbc4e56eaf632d966909a11",
+    "__TEXT_EXEC,__text": "aa334420d0887b4665d16686a18edba6f54a2891c025dadc1f8f1c280407930c",
+    "__DATA_CONST,__const": "db66c23ffa9524d4dc5726e94ad11313196db925f3aacd2e6fc3515060d11fec"
+   },
+   "sha256_text": "20ec82d76055aaa4002d9fb1b2967ce812e16cb33cdcfcaa8a7daa057f2f0f9f"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBEthernetDevice",
+   "vmaddr": 18446744005115146160,
+   "fileoff": 7614384,
+   "text_end": 7619074,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "eb7c97039ff070c3cba02b3a52cf1514fde5fe9380250b18399de2cad6e504bf",
+    "__TEXT,__cstring": "cf6258f7a3cefde47dbfe93ec9de6165c36b62003dc8ea0b8d2b4fedaa5bdb76",
+    "__TEXT_EXEC,__text": "d9234e8ff67955e08dafe77cbdbe6d3a069bb928098eac239643235e5b3c42ab",
+    "__DATA_CONST,__const": "e4e1c4630c8652899acda8ccff996a82e108a8b79141e43dd5923a4c54cdbe1c"
+   },
+   "sha256_text": "b379351ad2bfca3200ebd0ba59cba25f1e432330fa74064d54d5c76823055488"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBEthernetHost",
+   "vmaddr": 18446744005115150864,
+   "fileoff": 7619088,
+   "text_end": 7623676,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "ca97c120c7e18d9d77192cf63d4a3191a969a644969b5138a7b979d6c1c1a7c1",
+    "__TEXT_EXEC,__text": "46cab6f94ba5c37a47f82c6fdfd72878069fb754c8ded6f00895b7100ffd2748",
+    "__DATA_CONST,__const": "20160d84e1b28bc132691079f5b0f74b6d6ede11e17b06d7cf78d16b13515ac1"
+   },
+   "sha256_text": "5ac844f35af4addb790518ad88b9b4ea7fb07e0b6b5ec65a2bb9ccdf78845a05"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBMike",
+   "vmaddr": 18446744005115155456,
+   "fileoff": 7623680,
+   "text_end": 7630936,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ee4e2bd0b6686b9f9e844367c96e6374cb3fd5ae9dc356f5d80a4411708c6b8b",
+    "__TEXT,__cstring": "34ed0edee829d18bc4020ea08a2bffffb1fc03bde2330a55ce218a1985166fb3",
+    "__TEXT_EXEC,__text": "79945af88210b1f5687e208c796a9c7d73efdfcb2aeee0f8e4f238f39d500432",
+    "__DATA_CONST,__const": "44a0eb3408a060a5a0a98a3fa94cbbac70e09659bf6cfcfb17bc7e63089adfa5"
+   },
+   "sha256_text": "bd3aaec2127389cab261c4dd2147ec51903f1c0927d8e2ead528ca1635ec936d"
+  },
+  {
+   "name": "com.apple.driver.usb.cdc.ncm",
+   "vmaddr": 18446744005115162720,
+   "fileoff": 7630944,
+   "text_end": 7642170,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "ece36be8ad86cecedea3ea60cd56ec05b01e7df5e788a851b604294094818521",
+    "__TEXT,__const": "191e2e1149d9e540fb4f0ce785ddd8565a05fb6c19a90a6af9e1b8295ecc9828",
+    "__TEXT_EXEC,__text": "95d7718b2e03a50c16f868975dadcb1ffe6ca8985c83b59069e422a466762179",
+    "__DATA_CONST,__const": "01548e324bd7cfdf9da34425325df7465cb86b9e186372ea7c3414db470a77d1"
+   },
+   "sha256_text": "ba959a8c3354c4b0a035201f540b29b1063044b771844a6bcd614a5b4c646949"
+  },
+  {
+   "name": "com.apple.driver.usb.networking",
+   "vmaddr": 18446744005115173952,
+   "fileoff": 7642176,
+   "text_end": 7645399,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "b84633205c69f9cb7efe7f06cd72a2d0725da3d5bccaaffab7cc42ec18382748",
+    "__TEXT,__cstring": "bf78bceaaf8b8298298a0057930cd817bf47d6960935a75b33d5dc16a04334ef",
+    "__TEXT_EXEC,__text": "859109eb9caf9b14a802098e738033206323a6d77b2c549964d5d16a5d853403",
+    "__DATA_CONST,__const": "0a54ca7ddcb5fb8e7a9309b47df46faa26d596d14bbb4d4902e5fe6ec23a339f"
+   },
+   "sha256_text": "abb90384ad733316995cecc036a0afc6fc67350d5b0cff7b412975b2f38304bb"
+  },
+  {
+   "name": "com.apple.driver.AudioDMAController-T8101",
+   "vmaddr": 18446744005115177184,
+   "fileoff": 7645408,
+   "text_end": 7659909,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c21a045b2b7f5123be4d6b86e01b20a3d4a76b2fe8cb0df53fe41990e997a0fc",
+    "__TEXT,__cstring": "8e0c46a61f8d9659dd1879791e095d68ff71e8c5b5b332b28ac7cd14b59b3f81",
+    "__TEXT_EXEC,__text": "890e06452a6ecf562346527d560e5625188713dd34cad849b51213a442373185",
+    "__DATA_CONST,__const": "8d472c3031f249b8ac6f8de2709bffdfe59c7c5abad74381fbd3869a3fc193aa"
+   },
+   "sha256_text": "0f4182b3a472a759326fc6f09e39edcc6b9cc948510ef121d54d00f4462207c9"
+  },
+  {
+   "name": "com.apple.kec.Compression",
+   "vmaddr": 18446744005115191696,
+   "fileoff": 7659920,
+   "text_end": 7661104,
+   "sections": 7,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "1b03ab083d0fb41e44d480f48d5bba181c623c0594bda1aa8ea71a3b67dbf3b1",
+    "__TEXT_EXEC,__text": "4b9e6063aed9c18064567ca11d415b7d2f617a472a5ce8167e2304ef2209eba1",
+    "__DATA_CONST,__const": "834a709ba2534ebe3ee1397fd4f7bd288b2acc1d20a08d6c862dcd99b6f04400"
+   },
+   "sha256_text": "8abcfdd7c9738ac5d49fb7f9e562dd559c7ea05541dd010c75b36291d444f962"
+  },
+  {
+   "name": "com.apple.iokit.CoreAnalyticsFamily",
+   "vmaddr": 18446744005115192880,
+   "fileoff": 7661104,
+   "text_end": 7677079,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "23b6a3221f2321185f0d6c01b687cb374bc5dee13e85a3f283317e6454102b4b",
+    "__TEXT_EXEC,__text": "067c74e3511d37e4809d6cdf6259b8274d8b9decb4a2a428ea9752a18b1a91a9",
+    "__DATA_CONST,__const": "e27a33d6ad5d86b28e957b19e0c5c7136b396e1b7be808a2c0afe47f3afaf398"
+   },
+   "sha256_text": "ddefed6e75d0f20c03144e0b6efd8ebe6140ea52e9b09f4101431594683491e8"
+  },
+  {
+   "name": "com.apple.kext.CoreTrust",
+   "vmaddr": 18446744005115208864,
+   "fileoff": 7677088,
+   "text_end": 7715064,
+   "sections": 9,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ab883f75d24c7e0e77f4a8c5eaa47a8cab09d50ef84ef53db542f09b65649d17",
+    "__TEXT_EXEC,__text": "cd89bc12450d6da4218ffc3a822cd39b6138affd9e356654273e8235382badc9",
+    "__DATA_CONST,__const": "0dfa921e6c88277718a3cee9225439b8d2400da1774a6dae6abd404294bd4497"
+   },
+   "sha256_text": "430a80649d48aff2f9472c7d3b2c5844d205a0e57cdc51a01ffc977d3e7b43a9"
+  },
+  {
+   "name": "com.apple.driver.DCPAVFamilyProxy",
+   "vmaddr": 18446744005115246848,
+   "fileoff": 7715072,
+   "text_end": 7731533,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "b1071b444351ee14b1ec902d43a116ea222875972ebfd838224ba574d1fd9f2f",
+    "__TEXT,__cstring": "30b0911d256e34263a60df6e4fbb155c9e4dcc6b50d8d41fa7ff63fab6cb43aa",
+    "__TEXT_EXEC,__text": "08dee70bbf304d5fbf877e4ed3b75bb108f88055b8e07f461f8304505b5e3f49",
+    "__DATA_CONST,__const": "6f6d019738269b5ffad20deab9eac7487501f21dd96b38f707188fcb1d3940d7"
+   },
+   "sha256_text": "fa54708bcfcb1bb740043b72a9fa1f97694d2d7f07c8cb6eb54a72903854e8cb"
+  },
+  {
+   "name": "com.apple.driver.DCPDPFamilyProxy",
+   "vmaddr": 18446744005115263312,
+   "fileoff": 7731536,
+   "text_end": 7734568,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "58e08a7a2c3df1162415abe07a1a84e7ca9e8562a1be397561f495185a6d7457",
+    "__TEXT,__cstring": "f642b2e5f988fad3656766db4b169967718f93f15c81079bdfd4a24033ef209e",
+    "__TEXT_EXEC,__text": "9909f4723e8547753b3780e8c4c86cd1e3014d9fca82ee008fbcb9e4a36f58cf",
+    "__DATA_CONST,__const": "3d5822c0fb62fe22b34aa4da9be95de67927b7c3283501b002139befd0f22b28"
+   },
+   "sha256_text": "00d919dfce2ad13f3899e386f2e30f52d7e789fc75758c18b1dd800aec507963"
+  },
+  {
+   "name": "com.apple.iokit.IOMIPIFamily",
+   "vmaddr": 18446744005115266352,
+   "fileoff": 7734576,
+   "text_end": 7737255,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "52cf9c6a050eba6a82cae4655a6371326db0dfb186e686d6a6b7720804c57f0e",
+    "__TEXT,__cstring": "040839930294c95142e8df48111fce4216b85705e8b13d4f81e3b05a799e8b07",
+    "__TEXT_EXEC,__text": "1dbf6d622ef309ab41e4eb517f5f82b9e5a0ae19a0adf3e2be771548c6c2c99d",
+    "__DATA_CONST,__const": "2b0a42e73e291070698ab7bb6eb7c3cdcd39286bc9dcab08f207013ab94eebbf"
+   },
+   "sha256_text": "77825cbeca4cfc66a53db85cab470e1c863d38221fb22cdbf4a970e3d17e8966"
+  },
+  {
+   "name": "com.apple.EXBrightCalibrationConsumer",
+   "vmaddr": 18446744005115269040,
+   "fileoff": 7737264,
+   "text_end": 7740951,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c35af8d758d324ee2d6ea384432d84b8726cd0e4e35a30b0a106be967673abae",
+    "__TEXT,__cstring": "2018a756ef41f00b1ae43319c1d8bdd3d1b8869e4bbc9586f58a2c266d746479",
+    "__TEXT_EXEC,__text": "7bc3fd64cdd114ed3d13481e071834248eaf050d7d8eb20304adb52e6bd84251",
+    "__DATA_CONST,__const": "384f5c56d2b18b7c75fe3e28d0c0a08d3e5efde46146128c17c1af65555bf74e"
+   },
+   "sha256_text": "4915980ba090a98cf814892e62b72b411588b0cf86138fe4f33cd3dfef502146"
+  },
+  {
+   "name": "com.apple.driver.ExclavesAudioKext",
+   "vmaddr": 18446744005115272736,
+   "fileoff": 7740960,
+   "text_end": 7766322,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "a460604d6ec8b5087c4fabd0ca54d0729e91089209b6162d93f9b4969998d537",
+    "__TEXT,__cstring": "69be99188e08e5ead3b81311055b5c194f52dd8f115202fb766e0e400d327e3f",
+    "__TEXT_EXEC,__text": "54e2688846b12d60296cdd9bd45880138834194ae9d98cb2600074b2ffeb7c9d",
+    "__DATA_CONST,__const": "a875668df9d0e94f8e65b09d7c30d47c3bdcaf75d8f4dfa6bddf13a260eb9f0d"
+   },
+   "sha256_text": "0ea6ae2bf97859111f26ea34103b30229ed8d3cd8c1c0db65a40581c91775dc0"
+  },
+  {
+   "name": "com.apple.driver.FairPlayIOKit",
+   "vmaddr": 18446744005115298112,
+   "fileoff": 7766336,
+   "text_end": 8046224,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a3f0bac563cc14204c20909fd423a00a0cbc587b7d5d9b168bdd86c548deca39",
+    "__TEXT,__const": "9bb512e3c506b91e4d4b73def61ad6f0b1c4d0b8afab0999fbc95b0a45c82e6d",
+    "__TEXT_EXEC,__text": "ff426f7b9b8644eb61e25614c570894238d0087cfc1af62f313fec22481405fe",
+    "__DATA_CONST,__const": "24464d2841ba439defbf626dea43d11a6e0c2567c8dee1a1f110a9c0d3213c8d"
+   },
+   "sha256_text": "08fefd2f4d348abd01f7fdc31014b82790e5ded8d17fe2e3ce4d0af7326c68a5"
+  },
+  {
+   "name": "com.apple.driver.IISAudioIsolatedStreamECProxy",
+   "vmaddr": 18446744005115578000,
+   "fileoff": 8046224,
+   "text_end": 8049960,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c97e363193af5a23eaa354ef82a17124098b3aad6d689e0c5f11be3e19165dd7",
+    "__TEXT_EXEC,__text": "d3c8d00dd737830adcc5bb99472a77eaaddbf2721ba9121e198e02c493f48a7e",
+    "__DATA_CONST,__const": "873def1d2dba8f8cf8159578e647b7c37976b3a1af99b888966ef0d02a69410c"
+   },
+   "sha256_text": "3bbbd48ca58461a9bfbe0b84f3e18d8f28765a3138e772061c48e536fcb01f14"
+  },
+  {
+   "name": "com.apple.iokit.IOAVFamily",
+   "vmaddr": 18446744005115581744,
+   "fileoff": 8049968,
+   "text_end": 8201300,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "1db2bc4b9b64f066f4cf826735c660c5064a03e86ebd87477573967584e9eeb9",
+    "__TEXT,__const": "5ac77b265c1c716677886122fc5d71145446a1352cee8dcedaff78743b2b017e",
+    "__TEXT_EXEC,__text": "af121e8f9a36e838af6568d624c385faf325ead3753ad6b262ce5edb2abeb088",
+    "__DATA_CONST,__const": "0e4e91e84d5c28e281bb9d7c32958e56bb90ec16d8b15b26f7ac9ae461b11908"
+   },
+   "sha256_text": "af8bc7a3b451e9357e6825c90e62ca2e6a8d3431d05dd67cac55442516c6f04f"
+  },
+  {
+   "name": "com.apple.iokit.IOAccessoryManager",
+   "vmaddr": 18446744005115733088,
+   "fileoff": 8201312,
+   "text_end": 8347822,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "0eda24c1de74c3a2ef749c9bfa4414e2f4df6c2d427a3c968e1108fe875bdee1",
+    "__TEXT,__cstring": "0c6e9f3b9e6fb9765b0301d944af567179e4dbce14b16d1064d2de5fe17270ac",
+    "__TEXT_EXEC,__text": "1d89529cdb33a0e61a72d60ca53e2693571e9e0de7e81af528bd5c9f3970b13d",
+    "__DATA_CONST,__const": "81f28bb843a30cf19c71aa575fee00254fbe256f02b4901b6e0e37da8b83bdf8"
+   },
+   "sha256_text": "cd9942dcb40617193bcd8bbc132dd848f785933d783eec6eca222538108e38af"
+  },
+  {
+   "name": "com.apple.iokit.IOAccessoryPortUSB",
+   "vmaddr": 18446744005115879600,
+   "fileoff": 8347824,
+   "text_end": 8350937,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "f640f1b0bb6e9285e9ae05f931da3188bcf25e97dcfd41b1d3e4297376dd5263",
+    "__TEXT_EXEC,__text": "50dc58dbdef3f8723d792d89077b99aacd24104d6e6cd3a87e400b1045da81ee",
+    "__DATA_CONST,__const": "92517c9c031b220180b65e415bed5a83f826991e592af4743fe64cf39aca0aae"
+   },
+   "sha256_text": "e911282e0c985d705459f0a766ad02e23f8a8d1dee34e2f6e12110ae4f016298"
+  },
+  {
+   "name": "com.apple.iokit.IOAudio2Family",
+   "vmaddr": 18446744005115882720,
+   "fileoff": 8350944,
+   "text_end": 8353488,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "1ea641f355239e600116956d5cb9faa3e028db2483eab06f2e96ec895bc41e45",
+    "__TEXT,__const": "b879df4d9f3440cb8c3527dd1a3777209d1d22615d7e54e9e5187e9a1ca0c33a",
+    "__TEXT_EXEC,__text": "836cb12cd25015cba87249b673e76aa2f957c7e5c7315d159137210d21939592",
+    "__DATA_CONST,__const": "de5f67171332324a7a7d3f945ac51751bf4643250647634357a0d0b0cb0f1799"
+   },
+   "sha256_text": "d80e25486dcd1be5aac8310d5e1ab8ee2b1291145e3353dec4bf32805fe2affb"
+  },
+  {
+   "name": "com.apple.driver.IOAudioCodecs",
+   "vmaddr": 18446744005115885264,
+   "fileoff": 8353488,
+   "text_end": 8365592,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b203ab7d89e410cd8a7ea48a7f69e4d5e8e83d303033d1faf2b80f83a1929d58",
+    "__TEXT,__const": "48a570c70dcb33c5d7a0ca9a2dd4da9064fb1815ea6d7e112c47d5e0657141b5",
+    "__TEXT_EXEC,__text": "3062d1f0c898fa4075bf69dc1a07cf34b5c97d997b6b25ff25be4a16c19c4dd3",
+    "__DATA_CONST,__const": "c3c5dac04065c11fb58f39023c2b495eb597865070f6b8c7a4bcf75fdea9f9d2"
+   },
+   "sha256_text": "6b7e500b5b47f523dd91a89428a31b6f2efe1616c4a04ea6cdd64bbe81fd8152"
+  },
+  {
+   "name": "com.apple.iokit.IOBiometricFamily",
+   "vmaddr": 18446744005115897376,
+   "fileoff": 8365600,
+   "text_end": 8376912,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "bd18cf860fc73da198748f05a8f9798b8af8afc24b660766dafbebb34bdd4677",
+    "__TEXT,__const": "1f498f5bb126122ed80d9b66c60dcd09d1f711124d85386f3f110b7e55187e08",
+    "__TEXT_EXEC,__text": "4b5c075648cfb05a6fa5d84f181e1ae93b14056f9cccc99a51e91a4d132a8af1",
+    "__DATA_CONST,__const": "e9da350a3762b7ee4cb6deedaf1b2e0a28f377e014b630acbf0f7a59f524eb87"
+   },
+   "sha256_text": "95fe460e0ae406e88b596d65f3785e9b0394e9e94915e8a3ac6099009c47ccd7"
+  },
+  {
+   "name": "com.apple.iokit.IOCECFamily",
+   "vmaddr": 18446744005115908688,
+   "fileoff": 8376912,
+   "text_end": 8379526,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "a20702995cfdd6d8a5f8975cf75a4b231dd5082df184f4c148a4ce11c6df1e83",
+    "__TEXT_EXEC,__text": "93571a721a2cf16f5e75f5fda15399112bc1c2070e97bd59f7b684329a90fae1",
+    "__DATA_CONST,__const": "a3468943451aaacfceee4961c425e4dd059f9d496560fc87a35a11eb745e3951"
+   },
+   "sha256_text": "77e27d6f8b1367ec77418ca377cc034895f9a8b43184c17dd015b88fb0994d09"
+  },
+  {
+   "name": "com.apple.iokit.IOCryptoAcceleratorFamily",
+   "vmaddr": 18446744005115911312,
+   "fileoff": 8379536,
+   "text_end": 8382543,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "44d85240f468e5b88e62b5f95d228e65459bc34b711c6b4e94fdf111a31dd6f4",
+    "__TEXT,__cstring": "0dce802ca958f45695d9d2031188218f29308e5d25f7c3c3ed03c93817302196",
+    "__TEXT_EXEC,__text": "9aec9401a132b7d65b06bf2e55b93f0e4725fa5e532b143697ae459eccc370a0",
+    "__DATA_CONST,__const": "a51e873742e6c84808304e66175acb88515d1090a56df9e7433edf38db3cd224"
+   },
+   "sha256_text": "8b0b75ccf334ecfbc07a7f91182f7ea19d9bc07e109479c40267b635088322e6"
+  },
+  {
+   "name": "com.apple.driver.IODARTFamily",
+   "vmaddr": 18446744005115914320,
+   "fileoff": 8382544,
+   "text_end": 8392176,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "818f6081414d02b485b35fc84160c433d694c82a380a67cd29a3af82ee8dc58d",
+    "__TEXT,__const": "4d240ab9629dd811f6f542c58416d84f1f85b271371cbb19eeea278d7ec42055",
+    "__TEXT_EXEC,__text": "3f9e99b3a13d18a79885491157fc33e8a53388d491f4e234e090d62106c4eae4",
+    "__DATA_CONST,__const": "7986f369f784be339ebb5c6b83b37f8e332cca3c66bd0ecbeccd38a2b4307b45"
+   },
+   "sha256_text": "3a7653c95982a9162667dc98d495a91047923f15d37158dc92bd21e6efbd6d99"
+  },
+  {
+   "name": "com.apple.iokit.IODisplayPortFamily",
+   "vmaddr": 18446744005115923952,
+   "fileoff": 8392176,
+   "text_end": 8470704,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "6b9910c8530d1b852af74ff049d65979fa24d87ce1cb7088f284a0f2e3e2fd99",
+    "__TEXT,__const": "4640dadc895c624f3465e7ad08cd861fc29409ce4b9b029a200de0efbc721c1c",
+    "__TEXT_EXEC,__text": "321629a2293d813ffa09e22e1cab96a7030959bf4c0b0209b1ffaa53f6a74b99",
+    "__DATA_CONST,__const": "9e31e3684212750ab01d69845896a31e5ea1778f684f47242d46af42ef16a4b4"
+   },
+   "sha256_text": "ed2ca83c4c641d3ccf7edc17fd705e3f6beeb7250e45f94f8f20c871e38693db"
+  },
+  {
+   "name": "com.apple.iokit.IOGPUFamily",
+   "vmaddr": 18446744005116002480,
+   "fileoff": 8470704,
+   "text_end": 8519324,
+   "sections": 17,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "511d96a7dea9f07c0f21e0abdcba995ce6f496a873d9d822f0fe57e2412cb801",
+    "__TEXT,__const": "700087fbd09f1eb70adb9b94351edf4264a8b934295fa8264a54dcbfb15d644e",
+    "__TEXT_EXEC,__text": "77e3c5a9fadc2e51ff3fc801eeec397287d5dedc697cbda8ae747b915acdca4e",
+    "__DATA_CONST,__const": "8be537338147f795d32e1c5f7e9405d8fc31079077dfd35f3d41848e1795ca53"
+   },
+   "sha256_text": "03dfef17479f583f247c523a9a772fcbe5bddf2c2dadeaa8a34ed17343abad76"
+  },
+  {
+   "name": "com.apple.iokit.IOGameControllerFamily",
+   "vmaddr": 18446744005116051104,
+   "fileoff": 8519328,
+   "text_end": 8533588,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "8ac690c50ee5b0abff83b0bd38a1d1b9232e3e6b709117ad373542e490163196",
+    "__TEXT,__cstring": "1008513f9d4c1058cd96cee6e3f6c67769a0e01059237e15e89e23db6d87440f",
+    "__TEXT_EXEC,__text": "f14fc0006656f95a7528fab8f8703f669febdc92f799dc70f5cf04356ccf4786",
+    "__DATA_CONST,__const": "d5a2c3051edfa225bb73cacbb0bacb9a64a57738b4df13760902384a270b8fe5"
+   },
+   "sha256_text": "709d3b5b7232a57eca052c88e409597e307813ef842697cd3d9d1434b9dbca54"
+  },
+  {
+   "name": "com.apple.iokit.IOHDCPFamily",
+   "vmaddr": 18446744005116065376,
+   "fileoff": 8533600,
+   "text_end": 8558847,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "8691d8c65fd7c2670648c2ced6f93d0c29f7dcb2480aa1293121fb23a1395751",
+    "__TEXT,__cstring": "06b684a668f3a92bd9ee2d0c0f68b7c4abc18ab78057c494fb5e6ebc54f48700",
+    "__TEXT_EXEC,__text": "ad5e6015a579278f224cd42918b4ee92e28be32db995bc194c67e893cdb7f8d5",
+    "__DATA_CONST,__const": "d8f759e068a456ab331e9a0f858cace5342e2eaf80d1d3d91c8927e778c7849c"
+   },
+   "sha256_text": "1ec3c4b37cdf50b095ff1c95d89fffd36f02792d27c47ed270b1ee1697791752"
+  },
+  {
+   "name": "com.apple.driver.DiskImages",
+   "vmaddr": 18446744005116090624,
+   "fileoff": 8558848,
+   "text_end": 8563920,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c153a029594c920cf629e0b273fe173955fe9f47c0f9a186a660d45beb32a45d",
+    "__TEXT_EXEC,__text": "26806b956dc4917d01c910c17ac7f55a0ff290cd874a81f92a73f3e4c796cd92",
+    "__DATA_CONST,__const": "6a55250dd8dcfe71d0aaae4083843ff8ceae9648c7d519949ff15a73de59d4c1"
+   },
+   "sha256_text": "6a9ecdc95c0055ab7491825921311ab18c14271b241df62b3a9fd1f62dab2d74"
+  },
+  {
+   "name": "com.apple.driver.DiskImages.FileBackingStore",
+   "vmaddr": 18446744005116095696,
+   "fileoff": 8563920,
+   "text_end": 8566087,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "ef4097f995a2af33eb31599bb6844f37d4c3057ff7a9fd1285ab72b4cca9405d",
+    "__TEXT,__cstring": "7ef54ca301b4b2ea250245b8553f1088793b1cbe625cf951f62e3a63ddfc9ce9",
+    "__TEXT_EXEC,__text": "aa68de47cc7e19ac2dfa1d27176e916e4a1e9f672ec9689a36972dc121e5aaf3",
+    "__DATA_CONST,__const": "0067b7a0e5dccb7c9eb26f3eb220a20b19075da902a23aa1c4b3f6bbf9033065"
+   },
+   "sha256_text": "56c648345256b18d4b4c7a6208b4ba69c62cfa5e067dab7eed3a4bcf051e5aba"
+  },
+  {
+   "name": "com.apple.driver.DiskImages.KernelBacked",
+   "vmaddr": 18446744005116097872,
+   "fileoff": 8566096,
+   "text_end": 8568570,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7eda36d8b93f500da874603584147b02c98f409a44e44da253cbbe6dcead5dc5",
+    "__TEXT_EXEC,__text": "f79ae2ada54d9d41e737e6be0c276ce877cf41667bca2a152a5797afad43e2ea",
+    "__DATA_CONST,__const": "ab28b732fee5029d1766ea382dc59eab2aeac9330a31d3eb168cbc42d1ed232b"
+   },
+   "sha256_text": "1f868d4d530cc2fa0ee86f2185483f7ad3f3204f0dbaa52bd368a75e0f3a8923"
+  },
+  {
+   "name": "com.apple.driver.DiskImages.RAMBackingStore",
+   "vmaddr": 18446744005116100352,
+   "fileoff": 8568576,
+   "text_end": 8570272,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "920f13243ed9f12725e6cf94c26477b551c1f77a30e21cf98f58a3c2edca711b",
+    "__TEXT_EXEC,__text": "29addebc695a631480119e40c60c82464e51d0b7f3755e17c41567e5a5c36315",
+    "__DATA_CONST,__const": "9d8d85c90fe8c4e7f6a37cba8c3b8b5f9cb84deb97b2feb329610aea28d0f17a"
+   },
+   "sha256_text": "56f1ed193d0798e3542d72e32ff9543263e1384578a0bfb3a162f26d95f33dc3"
+  },
+  {
+   "name": "com.apple.driver.DiskImages.ReadWriteDiskImage",
+   "vmaddr": 18446744005116102048,
+   "fileoff": 8570272,
+   "text_end": 8571840,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "9fee6dd0178dc35c701761c1e9df3099b1d8a98654b091ff2e3b4c41a610177e",
+    "__TEXT_EXEC,__text": "19c389bd6c107d45fccb0407d2bba04f7ddc257ec45edfb1ee70ee381362eb7d",
+    "__DATA_CONST,__const": "0f4de2b5872698b3bcb64535a9c448bc196df990bb38522069aba925c6e06c47"
+   },
+   "sha256_text": "299ed4ab9566c4992c03072fed9f45ee2764221ff846aa8fc436ebca8c9c56b1"
+  },
+  {
+   "name": "com.apple.driver.DiskImages.UDIFDiskImage",
+   "vmaddr": 18446744005116103616,
+   "fileoff": 8571840,
+   "text_end": 8586624,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "f1326469fdbcbeaadf470842da459b007ad0fbc49d4a716ae9838b856e5c292e",
+    "__TEXT,__cstring": "a926797b141db5d83f6cb763130db3f52a71ed3a7a4e2a35cc9da9ca505f6079",
+    "__TEXT_EXEC,__text": "cebf377b07d1f5d07d234218a43377d758e260f88ff546254480d3fa8c18688c",
+    "__DATA_CONST,__const": "db3eef085ef15dd95da1ae53ab1d8f4759af1689cc5518b1346836604a0d5569"
+   },
+   "sha256_text": "3fa10d84dd63dee045e70dfc0817630e9b9923e789682391a6bb2d2a9b564e66"
+  },
+  {
+   "name": "com.apple.iokit.IOHIDFamily",
+   "vmaddr": 18446744005116118400,
+   "fileoff": 8586624,
+   "text_end": 8623148,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "fc02aea66e9783dc72738cc21d14c5492729d28bb36be7c208e675950be17ff5",
+    "__TEXT,__const": "a1a0ddc7a32098403276a9743f19532b557594a648b6eeb23df5e53911806c34",
+    "__TEXT_EXEC,__text": "168bc5553c7354d985b4607f5c9c7ff469705a35a83ef36d86e1f58a1da2f9a5",
+    "__DATA_CONST,__const": "61cd0d57ea34f10ef89c489a2a37cd0565f4115853f40501b45eb26a8cba2a42"
+   },
+   "sha256_text": "e5ccc900f02b93826291077014061070faeb610571dd6a08adf635f00b08641c"
+  },
+  {
+   "name": "com.apple.driver.IOHIDPowerSource",
+   "vmaddr": 18446744005116154928,
+   "fileoff": 8623152,
+   "text_end": 8628007,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "e597eaf145a3c5315d0fe67b3e3a314e334a0cc6a8569291bbd4e7eaeb856184",
+    "__TEXT,__cstring": "5059fa83b528bbbcee9f2014d5e396a1307e4ee2bdf248d2830cc08f0db3aca2",
+    "__TEXT_EXEC,__text": "8422f58fbf07e8c7a94b459b30f1a65dde5e5e5f770d4da1f364a6b84c5aa815",
+    "__DATA_CONST,__const": "58c5aea264ff3e5c18dcceca6c65697b70cd80d85f6c6106fcc37d7c722bc915"
+   },
+   "sha256_text": "223ca3e73e641e0945377d4e2c5b7711a82e39a3baf33b29d1d9e2003b4b2af5"
+  },
+  {
+   "name": "com.apple.iokit.IOMikeyBusFamily",
+   "vmaddr": 18446744005116159792,
+   "fileoff": 8628016,
+   "text_end": 8635528,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "733ca4e465a64753aa5952f780ca65d897dab8019c024f32703cd60803a050c6",
+    "__TEXT,__const": "731faac0647be5675ea4d7ede82b5e3a05dd72db652a763b015fa0739e3057a2",
+    "__TEXT_EXEC,__text": "e7e1094c70da77e2a9e28f94989d6251d555571a7434345f75b441ea32ce9439",
+    "__DATA_CONST,__const": "e58dcc746daae507ee4b319eb823adceb7ec4a8ce65864932295fdc89d47fe91"
+   },
+   "sha256_text": "ce51092726ae6570beb67cacae16dbfd1e56251dd56304759144a8cf0f2578df"
+  },
+  {
+   "name": "com.apple.iokit.IOMobileGraphicsFamily-DCP",
+   "vmaddr": 18446744005116167312,
+   "fileoff": 8635536,
+   "text_end": 8675944,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "4c44497ceae531c9932b4886fc9adc5bf2a924320239df56b2b0a2730e232185",
+    "__TEXT,__const": "7243393fa3aa85a83d81486703ec063ff8bd545adf6f81c4554f8260d8c85302",
+    "__TEXT_EXEC,__text": "e540b1563c6637ae85685f7c93074e5114b2116361faa953fd68542f43603fe7",
+    "__DATA_CONST,__const": "60ea8ed200ef203fa18830ca50f7287943d2ddeb06a83bb3f493bf8e68bdd3d3"
+   },
+   "sha256_text": "8dc1e3b473fdd7b447ca1f6a8016152716308b2d1ffde0caf4ba341de6d54935"
+  },
+  {
+   "name": "com.apple.iokit.IOMobileGraphicsFamily",
+   "vmaddr": 18446744005116207728,
+   "fileoff": 8675952,
+   "text_end": 8717892,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3c9a35e84155b78e43f316d8dc9e41b934bf04a2b48c3e84b96ed49c494d9382",
+    "__TEXT,__const": "9b05fb7dc7647ffc869bed903d55d43f497b564e4bfd77a172bec9baf8cc75dd",
+    "__TEXT_EXEC,__text": "79108915adbe7c169862c31def985f9d0712b772bdc690ceedf80f094c9b0586",
+    "__DATA_CONST,__const": "968bcdf7345537486b2ce317ca0a40d0d12d6884599993c37a110210b3cb670c"
+   },
+   "sha256_text": "98673cecce4e4408058506f5b6d67d5fd86b31398482386db80bb79d051125c8"
+  },
+  {
+   "name": "com.apple.iokit.IONVMeFamily",
+   "vmaddr": 18446744005116249680,
+   "fileoff": 8717904,
+   "text_end": 8788272,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "f6e08d26b713b9f1ff3fee43b444828decafb188aea22a80e510ebca28be7b0b",
+    "__TEXT,__const": "bc7638774a38f8a3be2b4f1b7d759d2bd7add5f059fd352fdf33f89fe4dc015e",
+    "__TEXT_EXEC,__text": "4204aeb2bbeb9bf2027a48cd40878bbca92a323fd88e8e23236117be385480cc",
+    "__DATA_CONST,__const": "090b4344047487118ab1e67cf14bde28c986b3105b4ce2f73f55d8ba76c17644"
+   },
+   "sha256_text": "2638466e7325f7e4272f722f00eba34c2e070ba91d1cdf55dc5fac1295bdabf8"
+  },
+  {
+   "name": "com.apple.iokit.IONetworkFamily",
+   "vmaddr": 18446744005116320048,
+   "fileoff": 8788272,
+   "text_end": 8789871,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "f7be7ce0e6e9392e37ac7f10c08b434ceb26312930cce20cbeb9a44c3405ff42",
+    "__TEXT_EXEC,__text": "a5119c32a11577f409c1c178b2021950e29a03b68c29b031149611b0dbb7a26c",
+    "__DATA_CONST,__const": "6e719143cc2eb74e1c0b4dfd6c1ba478c76629fe7a8dcf21dee7bb6bf1a9072f"
+   },
+   "sha256_text": "eff080f7fb5e0c655343150d020ee5826078cf0cbd91b89a047ea8656dab5427"
+  },
+  {
+   "name": "com.apple.iokit.IONetworkingFamily",
+   "vmaddr": 18446744005116321648,
+   "fileoff": 8789872,
+   "text_end": 8796148,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "09f003f0f916168bc987a8519ce38fc5ce876544ab4d602794f0e29b00221da1",
+    "__TEXT,__const": "bfc312b2f52b5e1486a4fccca06f67709e8a1d3e4060280fd88a7c9730042982",
+    "__TEXT_EXEC,__text": "00e3f2070f43d6c97c7ffa882a7e3c1c4a0e0ee484bbfbbec7c5348f59f050d8",
+    "__DATA_CONST,__const": "8a8062e553fa18277ec28cadbe85def5d8857823f42c7962d47636b205d4c47f"
+   },
+   "sha256_text": "86022d123b62381d6f72737d3e535e4fc97d85062cce60259ad48338c05d1b75"
+  },
+  {
+   "name": "com.apple.iokit.IOPCIFamily",
+   "vmaddr": 18446744005116327936,
+   "fileoff": 8796160,
+   "text_end": 8852906,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c73dd6523a1b567aba912a90413b156a1243078cb80db139a67288d62f63360c",
+    "__TEXT,__cstring": "c77561066229ee4e39c9c7fbbe2a68fc5450a694993d191c4ac1427f8ba5e930",
+    "__TEXT_EXEC,__text": "f2623a3d63a840b5015548d632d58b40283fd576f5cdfa59a0e66045df404e88",
+    "__DATA_CONST,__const": "ff2187983324e082e40b28aaf8bfa5e28eede584ed5418a55a6783ad22d538b9"
+   },
+   "sha256_text": "bb9e834a958d0385d79b21c467a6085cd031d904b60de5a3c6cfdb6c3481a02e"
+  },
+  {
+   "name": "com.apple.iokit.IOPortFamily",
+   "vmaddr": 18446744005116384688,
+   "fileoff": 8852912,
+   "text_end": 8852912,
+   "sections": 3,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT_EXEC,__text": "489cd543a1f3c291756f8d7306a346f9778631b98dd8d0de466f461de0ce4a03"
+   },
+   "sha256_text": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "name": "com.apple.iokit.IOReportFamily",
+   "vmaddr": 18446744005116401072,
+   "fileoff": 8869296,
+   "text_end": 8872795,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "6eef7a31a560fcfa22b26f9d89829f484d6a78fc63253d3def2cb19af48554b3",
+    "__TEXT_EXEC,__text": "c10a9319bc04930d9d84611b1737b978a34c957e8fb337c619e6fcc13928051a",
+    "__DATA_CONST,__const": "3bcf1f8f1fbb4fc36dbf3414f25e67f19e4d65b54538e15b60179ae29c234106"
+   },
+   "sha256_text": "8731119e955c5b8695c6cf246e515bd0e962c2f654bfce368be3bb002e95ca54"
+  },
+  {
+   "name": "com.apple.iokit.IOSCSIArchitectureModelFamily",
+   "vmaddr": 18446744005116404576,
+   "fileoff": 8872800,
+   "text_end": 8880797,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "db0e8127b830caa27dd57d75e4b0024aac3f9a4d477600e55902ad23ff67ff9b",
+    "__TEXT,__cstring": "b6bf84d146676e52d4cdc0acf2b100ecd80f4a7c212db7f44940243c5d563bf6",
+    "__TEXT_EXEC,__text": "bd54c5ff2dfaf92d530f395cb7dfe6f3442409e790adb0175346422522ee9c63",
+    "__DATA_CONST,__const": "ebbdd13b532e9fbecc04a724f2320f01d377cc5e8ad17347c53a95f9b12e4141"
+   },
+   "sha256_text": "17f028b56a6e8ecfb0779d09ecea707dca15725277da68415e5cbf518d26e101"
+  },
+  {
+   "name": "com.apple.iokit.IOSCSIBlockCommandsDevice",
+   "vmaddr": 18446744005116412576,
+   "fileoff": 8880800,
+   "text_end": 8886930,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "3c58b4310903d6f5bcc15df38d01555377a80b9a6b51fb3a829a24d7bd8c9563",
+    "__TEXT_EXEC,__text": "805b998812765c0485a827c82494ccb722aa8ebcef6fffcb1249b555577c19ea",
+    "__DATA_CONST,__const": "2ae39e6a1b0c6924d05268bc3663057cf11c721a7adc3db52252ad6dc1960f6e"
+   },
+   "sha256_text": "f371d525cc163148b563da0fb4ec29717bd8af074eaf105438f05cc34e5ab54f"
+  },
+  {
+   "name": "com.apple.iokit.IOSerialFamily",
+   "vmaddr": 18446744005116418720,
+   "fileoff": 8886944,
+   "text_end": 8890336,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "1a87a2c8137c3eb6661f499f064a5358bdaceeeb2f60a5a19dc24959f6141549",
+    "__TEXT,__cstring": "a5afca26486084844ac263eb27ef9f793256b817d126f9d315e9831b59766e58",
+    "__TEXT_EXEC,__text": "749d694143d2094caf6c6ca3cacab4222d64b7d874d907173f187b31884f7163",
+    "__DATA_CONST,__const": "e7fbe3e1df62f4fc380dba979de53c8a72b9a6e4efb396a6885e303a987c0df4"
+   },
+   "sha256_text": "8c45ed3fd87e319e325be637341d4a3c64cbc3fa357272d914bd5194e6cbd21d"
+  },
+  {
+   "name": "com.apple.iokit.IOSkywalkFamily",
+   "vmaddr": 18446744005116422112,
+   "fileoff": 8890336,
+   "text_end": 8914416,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "de676372728e1bd7d2841e955e5e5f6702bfdbe137b6d7efb6196050821dc619",
+    "__TEXT,__const": "cf0e28081c0aaf884f88b90c7cafc2426763b1295c73cfa457394bd9c84b1b8a",
+    "__TEXT_EXEC,__text": "e060b64022b0d773feb81ca6f5525372a16850648c0bb5f57009b3914632bdb5",
+    "__DATA_CONST,__const": "84c2d303188a06054bd24182caca309e68870e7d740b36cee79d0965e1a0c88b"
+   },
+   "sha256_text": "1e14ec177ac79a56fa6f815b781568be774513ca1c885551947cb108d0b141f4"
+  },
+  {
+   "name": "com.apple.driver.IOSlaveProcessor",
+   "vmaddr": 18446744005116446192,
+   "fileoff": 8914416,
+   "text_end": 8916214,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "65667841c1f3091f9b2ddd9f38434695406439e53ed1628ed4069788f42c4148",
+    "__TEXT_EXEC,__text": "bb8b30cf082e13a7bef2761d5c77784abad32249bbfb543d63b4dac822326adb",
+    "__DATA_CONST,__const": "536a523894186f3ffcf96545defaa9d2e3f639af1c793e6179d45fb3b43fc0e1"
+   },
+   "sha256_text": "9def9bf52788a356191f0427c156d61557e9eb69edd29524eb89ae21975f4654"
+  },
+  {
+   "name": "com.apple.iokit.IOSlowAdaptiveClockingFamily",
+   "vmaddr": 18446744005116448000,
+   "fileoff": 8916224,
+   "text_end": 8919520,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b789631e3d05b269f49046b47a85fb3e099b3b74c2fa5f0cc0d6c9dd25498b7a",
+    "__TEXT_EXEC,__text": "7e7776c6ec82ecfab54973f5f9ad0e6249f40d0f7b30999149b345e3f76fe3b3",
+    "__DATA_CONST,__const": "c3a55a0866154380f3ac8f57007a6b96447c7d3e7e594399d7fe8cbbf3a2e8e9"
+   },
+   "sha256_text": "bb76db805f86cd11ba7690b0187e16d8ca912561597f5c807fa7db55f2443bbd"
+  },
+  {
+   "name": "com.apple.iokit.IOStorageFamily",
+   "vmaddr": 18446744005116451296,
+   "fileoff": 8919520,
+   "text_end": 8927760,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "97b445785947e382ec044245234faa404040d486a28c936072ca7c0fd75f6e3f",
+    "__TEXT,__const": "7b735c0decf9ec391da78bd3bbf68950290f1045de599e4e1d00f50b400eb402",
+    "__TEXT_EXEC,__text": "f078ea201a49dbc19e7d6e19543f0354c21a7caf145630d4dd6d203c1e7af893",
+    "__DATA_CONST,__const": "29bfb9fcb336bc3fa89597196e88fa6cd817126a33810fcd8fd0fb681f9ddff0"
+   },
+   "sha256_text": "02764bc375158dcc682e1d9c129eeaa6971e1fa5a235fe50f45236fc22d0d3de"
+  },
+  {
+   "name": "com.apple.iokit.IOStreamFamily",
+   "vmaddr": 18446744005116459536,
+   "fileoff": 8927760,
+   "text_end": 8929652,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "035fb2c17b6dab93db6ba458cc7fe413b6e54ca4df67e6c39c545e644c9d00ea",
+    "__TEXT,__cstring": "a5d0eea2455b44985259489567c77681583a5700ac0e1d9f5927304af807bab6",
+    "__TEXT_EXEC,__text": "e66e201eff7b7e08b7297b5aaa38da8b1c52a9f55992717bbf0f969a3b7fefce",
+    "__DATA_CONST,__const": "eb6a8a5c4a1b11562f40d4bd9dc2f0848079d9019bf8c044eeb90ede44687506"
+   },
+   "sha256_text": "49349ec0cd4e50be8321f1eef79aff808ca9918b100131dd62d42244ca1e193d"
+  },
+  {
+   "name": "com.apple.iokit.IOSurface",
+   "vmaddr": 18446744005116461440,
+   "fileoff": 8929664,
+   "text_end": 8959024,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "60fa2d8c6cd3f11d1670f2760f8f63050faedb696ee78a4033f68d06d188fcf1",
+    "__TEXT,__const": "6641709bd889cfa452cebd6b1db3765153ea162a2e20f500ed58dc91f751d8d4",
+    "__TEXT_EXEC,__text": "fa33728d521e3d791c560adcda7ce59c572297d18f4328fbb5572012661d5448",
+    "__DATA_CONST,__const": "ef0c00b0ebeecd91ccf9353801282a8a1b600d4ecc561b29e07a40300f7b7086"
+   },
+   "sha256_text": "49217b0c6c1282db4b3273cd3f7076dcaddb3918b414192ae46d82643e28a06a"
+  },
+  {
+   "name": "com.apple.IOTextEncryptionFamily",
+   "vmaddr": 18446744005116490800,
+   "fileoff": 8959024,
+   "text_end": 8961207,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "2c4b62ef9d6fe03f4813aad46e05115956b2d3cc08f4ad4087d3ae1c2c1896d3",
+    "__TEXT_EXEC,__text": "b79b6bf35b45fff70d8b62d51af504fe11b87dd3d896596d0b2ece5fc4c41b41",
+    "__DATA_CONST,__const": "61b1a1ac3a041d31e5c027fa22673eb089fac0cdb282651857c239329fbe21f9"
+   },
+   "sha256_text": "950f01c6e25cc9c9c99bdd1829b1cfbf657dd59eae60138b733cf0b2d9ab26aa"
+  },
+  {
+   "name": "com.apple.iokit.IOTimeSyncFamily",
+   "vmaddr": 18446744005116492992,
+   "fileoff": 8961216,
+   "text_end": 9015512,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "6fd9803ac4fe22c3192f0b71c20546ff0b2794154c60d27b8f60d0f97300c173",
+    "__TEXT,__const": "0374f1ed9e3a847c756289199b6a08fe2f97f4e3001e69827957bddff0e23120",
+    "__TEXT_EXEC,__text": "c6c196a4de44c2f42a0e74d147f749f92984786af709a489a1d47736f5c0e3e4",
+    "__DATA_CONST,__const": "444793675b6e272dce5966672aaf212b9bab49ba9da980c3be0a7aac5df5a804"
+   },
+   "sha256_text": "80ad5291dd0112696a280e3aad742fa6947233b8e85db6bfe20e3daff958a9d2"
+  },
+  {
+   "name": "com.apple.iokit.IOUSBDeviceFamily",
+   "vmaddr": 18446744005116547296,
+   "fileoff": 9015520,
+   "text_end": 9040060,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "95a2a3c638b421b160570c41682efd26a76b80df1a9681c0f43f14d5ff93dc68",
+    "__TEXT,__const": "893d93049c5aa335676d7a2f6bd30953636d3fb2e93737f83995de2ebbb489e3",
+    "__TEXT_EXEC,__text": "bc7ff49228b38146d07a750852ae6fc7e8ad757857ae1bc3a60a56342a8cfc3a",
+    "__DATA_CONST,__const": "96083af9445be4cba8720f05fd68f3e3f0d75117201b148bc69d26785ad1b285"
+   },
+   "sha256_text": "678e3669d8b558bf76b5f20a8324558fc3473e6e54c2e484684f6fda2fa8d0cf"
+  },
+  {
+   "name": "com.apple.driver.AppleT7000USBOTGDevice",
+   "vmaddr": 18446744005116571840,
+   "fileoff": 9040064,
+   "text_end": 9059895,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "fbb443a58318119547136d29a6200ae6d97849eb1dfaeaff5620a14f3b713ef2",
+    "__TEXT,__cstring": "30b8397f561eafd0f03f0babf8ff1a91b54f1549e9c0bbbef98b84db6dbe0a2b",
+    "__TEXT_EXEC,__text": "553dae8d247c85d11da316945d40e67d36b791bb06ecbc26d730cbf4d517e716",
+    "__DATA_CONST,__const": "094295444470a5e86ff2124bf4a4c0295cab724fdf5aeef85be832068bc948b0"
+   },
+   "sha256_text": "c4ecdf651de5d4e395c5808944e5223a91da942e8bfaa3c09624c6e395b20ab6"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBXDCI",
+   "vmaddr": 18446744005116591680,
+   "fileoff": 9059904,
+   "text_end": 9094652,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "878c58c16e4bbbdec84c6113706d011689a3990fec9e287a8c2cdbe6e6865008",
+    "__TEXT,__const": "0c44048ec05c90432a4e1f233731889a746a9f13f0b83feb645ed48a1d4ee4db",
+    "__TEXT_EXEC,__text": "bf69b80f37f6bdc639abd5d0d6ebfbae53095b309784c824d29d0321d583c9f2",
+    "__DATA_CONST,__const": "e80a94a8a1ec56908c6e6743686a7547f2cae02359793c070d7cc3db5e70be3d"
+   },
+   "sha256_text": "b793dfc6145f528556b83b3baf185764c6cf1b6410584ecdf51894db9d8cf8fd"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBXDCIARM",
+   "vmaddr": 18446744005116626432,
+   "fileoff": 9094656,
+   "text_end": 9154226,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "b04417cb70f1ce972eff3b35ea9755225c9f5230a5d3a64c4a8cf2f5fa82d4aa",
+    "__TEXT,__cstring": "a91d540f710aded3e7e870286fa820c5195746ee91ed06b17ae438fd56b95658",
+    "__TEXT_EXEC,__text": "67d5b99127b6ad5ba6e085332ac0f3581f2a3f5b6547747ce353f009d4b568ed",
+    "__DATA_CONST,__const": "05d9b54e48b54b87e659c768c872bfbb3dec5b3b72d71711592b80f33176ccf5"
+   },
+   "sha256_text": "eaa70f7bd07e399b56b057196cb8ea6d21ee6f58c185b781fb03110800eb9ed2"
+  },
+  {
+   "name": "com.apple.iokit.IOUSBHostFamily",
+   "vmaddr": 18446744005116686016,
+   "fileoff": 9154240,
+   "text_end": 9240280,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "951ab852fea462b802f0841c2ff920beccf53618a43f9075e2e74447a07f7609",
+    "__TEXT,__const": "ca39681dafc9ad27bb6d24e6af7001a98e73c193b753db9b8dac2c75a76dc2e0",
+    "__TEXT_EXEC,__text": "caec6a80eea92aa40a9a7599c8a3a063ade298b68acec4796009875da03dfa02",
+    "__DATA_CONST,__const": "c4890191eb3b76bc7785b2338905dfa083eb1f5dab9ef0add395ee76245fb09c"
+   },
+   "sha256_text": "1df8bcf3da5052720e8776272facb0b9da04b4dbcbb6627d33da60a2446e4670"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleSynopsysUSBXHCI",
+   "vmaddr": 18446744005116772064,
+   "fileoff": 9240288,
+   "text_end": 9295402,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "b7e8d92bdf376e330c243697f0e00d9459d5ce16dc0b56444e0e9da361a1ff11",
+    "__TEXT,__const": "38add930d761d2c384d6b90caebf0f214c3922674eee7964e122931ea06b6412",
+    "__TEXT_EXEC,__text": "4e67df8a0c070b4d1a397a8590a8c08df29ae3d8e7c3f18424c9dd1f511e89f1",
+    "__DATA_CONST,__const": "41b78e1ca2c6510984b0e569b38aba65f92722ab1b525b3ecd4a8be7ce6ed948"
+   },
+   "sha256_text": "dbce51a3a1789ffcef9233420bbde602fe5d2ed01fd09bb9d1e57e5bf9e1dd21"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostCompositeDevice",
+   "vmaddr": 18446744005116827184,
+   "fileoff": 9295408,
+   "text_end": 9298583,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "c411ad9dde46d42e63b66a7c49a5e85178dc2930ebbfd17af7b648586783dfe8",
+    "__TEXT_EXEC,__text": "ca8784ea98417d556519143b4b0dbd8eedcfa17bbc694d7d0d6fa982cb3fae48",
+    "__DATA_CONST,__const": "85b80e9ddf9477f9f340625a0bfa2ab3432d09995a2d91952a20a502be417168"
+   },
+   "sha256_text": "6193d0a7ac615f023708d521514bcdf22d08bbb227e345b3b4452d156a627fc0"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostDeviceSupport",
+   "vmaddr": 18446744005116830368,
+   "fileoff": 9298592,
+   "text_end": 9300467,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "86347fdc6dfcc1d003275bf18d48a9f4d6ac2363c76248425544dc4d5f3d1c1e",
+    "__TEXT_EXEC,__text": "fa89d872f5cafa94b7bea643679ccdd43c7b7d0d33d48a10c91e6525ef0a12bc",
+    "__DATA_CONST,__const": "5b7f7f4da99b87ed636c5bf458afe3e1f0a009036a4f7fc41fd15bd72a0a9f87"
+   },
+   "sha256_text": "7db0e8e08638e86af53509141717c0e65b24f5aa4ca68fbe2d0f86844438997d"
+  },
+  {
+   "name": "com.apple.driver.AppleUSBHostMergeProperties",
+   "vmaddr": 18446744005116832256,
+   "fileoff": 9300480,
+   "text_end": 9302193,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "dfadadc8ea12ada2280b87e10e732caedb74c315550aabc0a5f34d436d237cfb",
+    "__TEXT_EXEC,__text": "6f34c66b9eebde7f8e0ee8ed89ad4be014fed27fa3bb79a50dc4e6e8e68e19b5",
+    "__DATA_CONST,__const": "e2d79f36e409f48fd15f38edb17a8a5a1200dfbc74194232fe0167557b59ff0c"
+   },
+   "sha256_text": "d02bb368e77f8884b0e5d4571f0d114dea1e1bcf0ec6d9b68f7518d3f9d9af3b"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostPacketFilter",
+   "vmaddr": 18446744005116833984,
+   "fileoff": 9302208,
+   "text_end": 9306793,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "12eaa6e530c01a30640003819e4b44c284d298fe49c574983d0a7fe23ef61193",
+    "__TEXT,__cstring": "e6d47528e8973c1b9c60a6c931c473f4ef775a141bf672ac5bd2ffef25e7ede9",
+    "__TEXT_EXEC,__text": "0692c255577852c6bd90fb06a2f5fb0625884ffa0287fb96c8c414091aaf32c7",
+    "__DATA_CONST,__const": "88769343752da4507d661052fcb08e52df9d3d79138a4d8bfd26823fc94537d5"
+   },
+   "sha256_text": "497d722fecb92c2c78e50e3c55c76b18002c040df31566d897a2b10c1eb82b9c"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHostiOSDevice",
+   "vmaddr": 18446744005116838576,
+   "fileoff": 9306800,
+   "text_end": 9310378,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3e990d45c83fa01d9bf0c64b79ed7678df3c723614f0f7eccdc3d196fa3073e9",
+    "__TEXT,__cstring": "3e235d323f5d3e04ce7216a9437fba8393115d637c1442f19fdfcbca597fd556",
+    "__TEXT_EXEC,__text": "ec78c53d18f0929562734a8bc8461964dc39dc4967798d301f281b2b40f98a29",
+    "__DATA_CONST,__const": "97c19d272a9c5788228deffa10ede6378c38fd234cb85ebf78b5e617d1ea2949"
+   },
+   "sha256_text": "24776bd2bd1d9081d6324519c6f82d108002d95734cb5624412bb4074670cdad"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBHub",
+   "vmaddr": 18446744005116842160,
+   "fileoff": 9310384,
+   "text_end": 9327944,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "e755ce1532255e05bf6f858fabf74ed2e5c50ed5b53d99d7d67825dc4e2977a6",
+    "__TEXT,__const": "b0dd165527acb7657505c68c3ddc09f991da4fed4d1f24c40e3bcf7210691eed",
+    "__TEXT_EXEC,__text": "f22b612f6b10cb5c42f2dd7193cc155d688da4b58bf0efd8601c5290e4aafc1d",
+    "__DATA_CONST,__const": "931b20f4935b3b3ed4801599f9460a0a00c251d6c875b43e53122e0c46e0498b"
+   },
+   "sha256_text": "681d7e3c64bd8be7bce7152430a99d480afb8d16f06fecd51e9880fc20a1b2fc"
+  },
+  {
+   "name": "com.apple.driver.usb.AppleUSBXHCI",
+   "vmaddr": 18446744005116859728,
+   "fileoff": 9327952,
+   "text_end": 9372900,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "664985416f6bcb8c522bfd59def80d0374a23046b4f04374acacc14cf9726125",
+    "__TEXT,__const": "856fca76bc377c19506fd1f2b205f9a7b71f5af85e5446d5eddbdfacb9c1a95a",
+    "__TEXT_EXEC,__text": "755005d1994420f5d4e1b0f11892949cf421e8f83b3ae67fd599238a896c8d34",
+    "__DATA_CONST,__const": "457a293fed2a2c31e24c98b65b7ff33ad1774506deb9616ecb483ad3335240d6"
+   },
+   "sha256_text": "9b9a529a115cf30fb364e48c71cf2bc29bc04d5cdea31251f7524ef19f592504"
+  },
+  {
+   "name": "com.apple.driver.usb.IOUSBHostHIDDevice",
+   "vmaddr": 18446744005116904688,
+   "fileoff": 9372912,
+   "text_end": 9379723,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "758ee5dece4ed540f54eed9806709be9efa6630a64bdeb6106b90374f412441e",
+    "__TEXT_EXEC,__text": "7b8e8d324fc4f581388437b86c1933505361199aa97221467c3928b60f316fe4",
+    "__DATA_CONST,__const": "c29286c386fd94e8236c893fc73b3400f14c472ea3331f64b32afc76b35cda43"
+   },
+   "sha256_text": "317da8966dab29178aac55532f72bece865432d07bcaae0da0cdbfb9e404de8f"
+  },
+  {
+   "name": "com.apple.iokit.IOUSBMassStorageDriver",
+   "vmaddr": 18446744005116911504,
+   "fileoff": 9379728,
+   "text_end": 9392456,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "379f723106ac974abf69667d150bc46fe3bffaec4651bc05fc6c9512a3913729",
+    "__TEXT,__const": "f1683ea70455738ebeade77446e90e7405a331f99455ac71fa79b0e2f93d9e53",
+    "__TEXT_EXEC,__text": "b05236c255de0dea7bdf756a8fdd4a73e698c7f2d125f2b9f2de01ee478ea22f",
+    "__DATA_CONST,__const": "cf1556dc45b2271299217fa251fa8965ccc45d0c5df534a14d1ce84889b68f4b"
+   },
+   "sha256_text": "ee5b2a91c0c85851c54d00522346dc18edb041ea9e8e93e722463489451de858"
+  },
+  {
+   "name": "com.apple.iokit.IOUserEthernet",
+   "vmaddr": 18446744005116924240,
+   "fileoff": 9392464,
+   "text_end": 9397329,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "d9ff32c2a0b4256a7df3cd98e3438821d7846cb1d0c175c59b2edc8d798a8e39",
+    "__TEXT,__cstring": "60f557be5333ffcdb2ba7754a2fe147f766f2059f8cfe86530508014a1f171dd",
+    "__TEXT_EXEC,__text": "0963eecb800e1bc612cbaf5206f08bcd4414791b0ecc4fef575304a0c9e71949",
+    "__DATA_CONST,__const": "f5b3718d60b82ec94c6e3bfe87065991de6fca6312b84ace0c245b82e12aa46b"
+   },
+   "sha256_text": "c3df21e15c08ede5fe33a9ad7603c63e8b0240c37f8fb4b735e77288fd459068"
+  },
+  {
+   "name": "com.apple.plugin.IOgPTPPlugin",
+   "vmaddr": 18446744005116929120,
+   "fileoff": 9397344,
+   "text_end": 9542130,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7e0f929e08bcb08ef9cb6ee692494bc8a766d671c5a89431e04cb5ad8f73d29c",
+    "__TEXT,__const": "88e1b7b6082434d3f4b5cb85443c8b916080e932481bed8ca396701badec81fa",
+    "__TEXT_EXEC,__text": "a627c4a1851fdd3342e6be76b2f8094a8b6e9e6bea24b4b6cc3a2e47fa3d1c48",
+    "__DATA_CONST,__const": "edbcff8d88692b59763825eb5f528f9ca0f4674b06adccb53d0621406f2b37d2"
+   },
+   "sha256_text": "d3b3ab5bbbe863858c06088d63f3cff25c6c0b981cb434d1a1b9bcf2f10c89aa"
+  },
+  {
+   "name": "com.apple.security.Image4",
+   "vmaddr": 18446744005117073920,
+   "fileoff": 9542144,
+   "text_end": 9589792,
+   "sections": 13,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "cce4a0bfb8902a071d6ff553a2fc61bd713d45ca18ff5a06653110b1275006b7",
+    "__TEXT,__const": "cf3dabd10a4b4a36136eb2e3d1442048c096b42641c0aa26aaea4c7e322c70bc",
+    "__TEXT_EXEC,__text": "85322a579a2bbbc2c94f05622273dcaf4b2c110aecc956d588240f30e5e5d994",
+    "__DATA_CONST,__const": "2781097f18aa7d2881be341434449c16a06b1fba3eb475e01396a5cab1a7c629"
+   },
+   "sha256_text": "2d6a99d545ce256f9d91695e2e29f46f000a26cd2e30ca3eea43c2900c461a7a"
+  },
+  {
+   "name": "com.apple.nke.l2tp",
+   "vmaddr": 18446744005117121568,
+   "fileoff": 9589792,
+   "text_end": 9594040,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "5a4fa09f2dce660dfc87ffad9177275b63419e588824aae665a1fcd956a92f5a",
+    "__TEXT,__const": "75ef76f7b7a78b4309cd7ab4d3f429fc7a65d446b28d4e7d5ff6c9b49079c7fd",
+    "__TEXT_EXEC,__text": "f2cd75109e4955d8eb1f83740f728fdae518b870f07019a3e13f0541d3cbf216"
+   },
+   "sha256_text": "80bbe238cc7f1c4e2f5c03ae35468d666140456890a1aefc6e6eb6df8c8f3b8b"
+  },
+  {
+   "name": "com.apple.nke.ppp",
+   "vmaddr": 18446744005117125824,
+   "fileoff": 9594048,
+   "text_end": 9602608,
+   "sections": 11,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "238962d089a3e5e435ef526170c2b0e1529cc584e9d2340a9bf445cfb0e4f822",
+    "__TEXT,__const": "4ae8a9cecf398c0f92198f789e7feb77b2624074262ce93d0fa567891114e583",
+    "__TEXT_EXEC,__text": "6d16e4b103de1c752050eb99c2d3a1ac8a3542f9cfadfd7b0227ce5afc3b0d56",
+    "__DATA_CONST,__const": "1ea0d23d4a613d9d340baef460ddc9fed775c9e193738769a8822b85138ef3b5"
+   },
+   "sha256_text": "418ba70544d5356040228003ed1ed34943f5089a91e7f6b3291a88ec3e5b4273"
+  },
+  {
+   "name": "com.apple.driver.RTBuddy",
+   "vmaddr": 18446744005117134384,
+   "fileoff": 9602608,
+   "text_end": 9652360,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "86abab2959cce7630ab1463629e9260176f9f9ef5f9837e0cc5b163df3d18ba6",
+    "__TEXT,__const": "ff58b41497af8c4816ccc55d95d261f2b6be96133934204f67e454591de53472",
+    "__TEXT_EXEC,__text": "d735c44453caf05a21e8b68177bf6fda450d40f337e44983a933c526a1b89af8",
+    "__DATA_CONST,__const": "c1ee9ddd8c0ca07b4082e25005922096afbc9c37bd85a41ca243347790c1050e"
+   },
+   "sha256_text": "fc56795ac663ea298729bdca06b82aba18d0f816b4117e8650ac638cdaa44d09"
+  },
+  {
+   "name": "com.apple.security.sandbox",
+   "vmaddr": 18446744005117184144,
+   "fileoff": 9652368,
+   "text_end": 11728538,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3b78528b8c7b3bad0a4387e50155b03fc17ae32ef0041ef4db1bac8b24d6e9a1",
+    "__TEXT,__cstring": "92db736239e30e17f0dfde7164b955a715db022c265bf7bf82bcd3694ed18da0",
+    "__TEXT_EXEC,__text": "a67fc4f923d16205e51b001f953525007f62e226e8e2a5867432ffbfa585595f",
+    "__DATA_CONST,__const": "6544a990cd6b56f97b1c95fce9daca9d02611f56e63e19049b6c5590dd15382c"
+   },
+   "sha256_text": "0b546c9421c600b90795c247b216498d72be1e8dfda874c82394fe4801d08d33"
+  },
+  {
+   "name": "com.apple.driver.VideoProcessing",
+   "vmaddr": 18446744005119260320,
+   "fileoff": 11728544,
+   "text_end": 11731228,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "3e990d45c83fa01d9bf0c64b79ed7678df3c723614f0f7eccdc3d196fa3073e9",
+    "__TEXT,__cstring": "7c2eb277e2bbd411f83532e3dccc01115cfc9883f519980abe84df0acf823166",
+    "__TEXT_EXEC,__text": "3be568e9cad693dd26a0822e084a3fe5c1ba251dc7e0bf111eda03eb955345b2",
+    "__DATA_CONST,__const": "072e7975904c46de76539ac0b019c9feeac22e820b33b41d99241a5209896d7c"
+   },
+   "sha256_text": "80c9aec0f3c7334d8c3c27d7d979b6094f85f30bc5f969ded3e6e908576fd6f3"
+  },
+  {
+   "name": "com.apple.filesystems.apfs",
+   "vmaddr": 18446744005119263008,
+   "fileoff": 11731232,
+   "text_end": 12063889,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "0f3e3afe80b8bd911cb31eb40cafeee7f03a8293c876c177a39453cac7142c6c",
+    "__TEXT,__cstring": "8547b51cff36e42bd52ab47d7bd8d4a6816fa4a1ec017699c9ee82bf5ccf54a4",
+    "__TEXT_EXEC,__text": "48f05923d6662bf0f9637dd367459233c859e267fd7d8c5038c0e8f678493e57",
+    "__DATA_CONST,__const": "2f8f0abf0f30cd06c0a3f345bcb53b3533a479708cb1bc70d0e5482d415ad451"
+   },
+   "sha256_text": "7b69db4a9fc17e948584bd9473e3ed6029838f97873a18308accda66e317ccbe"
+  },
+  {
+   "name": "com.apple.driver.corecapture",
+   "vmaddr": 18446744005119595680,
+   "fileoff": 12063904,
+   "text_end": 12092692,
+   "sections": 15,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "c2385c75333b3266e531be9252db0cef3fd540e7d0108c8abbb988a529246296",
+    "__TEXT,__cstring": "7bc9f6becf4b71d41bf4b5c0208c62085238d45934991e6519293d6d28095f4f",
+    "__TEXT_EXEC,__text": "0797a72d19a2e7a71445af81eb14b7247bdc605321d563056e18341eb41af083",
+    "__DATA_CONST,__const": "98c58e3768a8b622c2abd71c255628851198490e89dbc86b4627133c68a719a7"
+   },
+   "sha256_text": "6917a723aa5a4bc350de053bc0625e68923b34f8148e36fe9d1c511bf0c297b3"
+  },
+  {
+   "name": "com.apple.kec.corecrypto",
+   "vmaddr": 18446744005119624480,
+   "fileoff": 12092704,
+   "text_end": 12178064,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "65756d7cb79b46710812e8862a8e46dfcc41dff854966a0ce9922ca057f674c9",
+    "__TEXT,__const": "4a31058aaae2445842efc0c8cff36f7d77e9d628d4aa3348929429283c3f6a78",
+    "__TEXT_EXEC,__text": "9aa19154c0dd0b9c57ba629a8b10243b14a3f5231636e84910334f06f82d4161",
+    "__DATA_CONST,__const": "d1ff5a3640df370fb1f1b19a21318995155637b2fb5eb18c41e6a494912776aa"
+   },
+   "sha256_text": "c7c645ad6e716f1b000cf20d406f070470720e2f973f859a85606721dca031b8"
+  },
+  {
+   "name": "com.apple.filesystems.lifs",
+   "vmaddr": 18446744005119709840,
+   "fileoff": 12178064,
+   "text_end": 12199768,
+   "sections": 16,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "7762bf0ecfcc32b8610d3b6f0ae08a8d31653379d56ddd15ac4a56561afbbd34",
+    "__TEXT,__const": "250b7333db6c7e195edb097bc290e81bc7a02047ceda55cdce07633ed16f9b94",
+    "__TEXT_EXEC,__text": "aa27e3e93566a182131328485d5f411ee5492b38a2eb275e4fb4537ec41d6a56",
+    "__DATA_CONST,__const": "a1c61ff674001f1a4904560a7b25b5a801560bde67714f3951eed53e696ac146"
+   },
+   "sha256_text": "df7eb4969280999fee2c7e80166c03b56d41c89fd2fa6d6951af1c3ee1b921ed"
+  },
+  {
+   "name": "com.apple.driver.mDNSOffloadUserClient-Embedded",
+   "vmaddr": 18446744005119731552,
+   "fileoff": 12199776,
+   "text_end": 12206042,
+   "sections": 14,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__const": "9124341bb31fb36177a94442c1440e41d4516b1e129cf2ce6d51b49890e36ce7",
+    "__TEXT,__cstring": "7ed95717ca46aeeeed1fd192ad9b118a5a527e3ac183559902b3e5e7de430385",
+    "__TEXT_EXEC,__text": "c5519075accf916c35ab1c70f169932355b1393bed018c7c87744cb18c3d2036",
+    "__DATA_CONST,__const": "2c8c279f1d15d4b20d8615a89c0bb2a325d32363804ff226dbc8db92a42d37de"
+   },
+   "sha256_text": "eedb7077da06689c36250d55431934c5445ff7594da8bd8fd234ad9c345aa3a3"
+  },
+  {
+   "name": "com.apple.filesystems.tmpfs",
+   "vmaddr": 18446744005119737824,
+   "fileoff": 12206048,
+   "text_end": 66044200,
+   "sections": 12,
+   "segment_names": [
+    "__TEXT",
+    "__TEXT_EXEC",
+    "__DATA",
+    "__DATA_CONST",
+    "__LINKEDIT"
+   ],
+   "hashes": {
+    "__TEXT,__cstring": "d4c5a211ffc4515476802242d99d471bcb2ec08b22088ebc76554876c66084c1",
+    "__TEXT,__const": "fc40452d77d60a409ffd0d68ff18b5bd0d661f04ce86f605ad2a2a8443998704",
+    "__TEXT_EXEC,__text": "87d66ee3faa135d749782e69dfb2a877bd67df0cd2b8864275f26c9c77789586",
+    "__DATA_CONST,__const": "7bec4364b6aa89516b0484349d652ba5bcda4f8ce210fcf8e84aeca63e24ba3d"
+   },
+   "sha256_text": "b77f5dbd090c85fee45a695dac02aaf18e2f6d0dc5007deac1ec8b666fa1893e"
+  }
+ ]
+}
